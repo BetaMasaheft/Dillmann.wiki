@@ -8,6 +8,8 @@
 | DIC5| Browse Dillmann's lexicon by citation in entry | center | |done|
 | [DIC6](https://github.com/SChAth/ScAthiop/wiki/DIC6)| extract information from different languages | center | |done|
 
+| [DIC7](DIC7)| integrate data from other dictionaries | center | ||
+
 
 # Roadmap
 Current steps done
