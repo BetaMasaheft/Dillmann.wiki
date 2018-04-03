@@ -169,13 +169,13 @@ TraCES en masqal part of n. pr. (personal name) vid. e.g. ገብረ፡ መስቀ
 
  Add a new “Sense” to Dillmann for instance when:
 
-1.     you find a word with a different or new meaning/use (see below ex. 6), new PoS (see ex. 7), alternative forms, etc.
+1.     you find a word with a different or new meaning/use (see below ex. 10), new PoS (see ex. 11), alternative forms, etc.
 
 2. if Dillmann does not provide elements like: transcription, PoS    (especially for personal and place names), etc.
 
 3.  if you want to give a cross Reference to other lemmata
 
-4.  in general, if you want to write any kind of comment with additional or peculiar information (see ex. 8).
+4.  in general, if you want to write any kind of comment with additional or peculiar information (see ex. 12).
 
 N.B. Write the transcription of the word as first element, followed (in case) by the alternative forms, PoS, Morphological Informations,Translation, Bibliography, Reference (see above I.1., a-g \#).
 
