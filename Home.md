@@ -45,13 +45,16 @@ Morpohological information of the lemma (for the abbreviations see table ?? in t
 ##### **Leslau dictionary.**
  If you report the translation given by the dictionary “Comparative dictionary of Geʿez” (Leslau, 1987):
 
--   write the translation at end of TraCES entry between
+-   Write the translation at end of TraCES entry between
     &lt;L&lt;… &gt;L&gt;. The information will be displayed as “**L**) …. ”
     (see ex. 4).
 
--   in the Bibliography (tag from Zotero Library), after the page write
+-   Write, as first element, the lemma in fidal followed by the transcription.
+
+-   In the Bibliography (tag from Zotero Library), after the page write
     also the column: [Leslau 1987,
     471**a**](https://www.zotero.org/groups/ethiostudies/items/tag/bm:leslau1987dic).
+
 
 #### f)  **Bibliography**
 
