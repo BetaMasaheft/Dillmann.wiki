@@ -29,7 +29,7 @@ Follow the abbreviations used already in Dillmann (see “PoS” in the “Guide
  Some cases:
 
 -   For a “**n. pr**.”, you need to specify if it is a “personal name”,    “place name”, “ethnic group”, “city”, “town” “river”, “mountain”, “lake” “regiment name”, etc. Write first the abbreviation “n. pr.” and, after, in round brackets, the extended part of speech in English, e.g.: “n. pr. (personal name)”,  “n. pr. (place name)”.
--   For a “**subst.**”, or a “**n.**” (= nomen), you can specify e.g. if  it is “role name”, “regiment name”, “plant name” etc.
+-   For a “**subst.**”, or a “**n.**” (= nomen), you can specify e.g. if  it is “role name”, “military unit”, “plant” etc.
 -   For an “**adv.**” (= “adverbium”) , you can specify if it is an   “Interrogative Adverb”, as it is done in the TraCES annotation  (see Tagset).
 
 #### d)  (In case) **Morphological information**
