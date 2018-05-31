@@ -28,8 +28,8 @@ Follow the abbreviations used already in Dillmann (see “PoS” in the “Guide
 
  Some cases:
 
--   For a “**n. pr**.”, you need to specify if it is a “personal name”,    “place name”, “ethnic group”, “city”, “town” “river”, “mountain”, “lake” “regiment name”, etc. Write first the abbreviation “n. pr.” and, after, in round brackets, the extended part of speech in English, e.g.: “n. pr. (personal name)”,  “n. pr. (place name)”.
--   For a “**subst.**”, or a “**n.**” (= nomen), you can specify e.g. if  it is “role name”, “military unit”, “plant” etc.
+-   For a “**n. pr**.”, you need to specify if it is a “personal name”, “place name”, “ethnic group”, “city”, “town” “river”, “mountain”, “lake” “military unit”, etc. Write first the abbreviation “n. pr.” and, after, in round brackets, the extended part of speech in English, e.g.: “n. pr. (personal name)”,  “n. pr. (place name)”.
+-   For a “**subst.**”, or a “**n.**” (= nomen), you can specify e.g. if  it is “rank”, “military unit”, “plant” etc.
 -   For an “**adv.**” (= “adverbium”) , you can specify if it is an   “Interrogative Adverb”, as it is done in the TraCES annotation  (see Tagset).
 
 #### d)  (In case) **Morphological information**
@@ -40,7 +40,7 @@ Morpohological information of the lemma (for the abbreviations see table ?? in t
 
  If you give an English translation and the translation as it is in the edition used, write first the English one and write the second one between ‘…’.
 
- Translations given by other dictionaries should be written at end, after all other informations about the lemma. You may use also ; to separate it. A translation from Leslau should be given as follows.
+ Translations given by other dictionaries should be written at the end, after all other information about the lemma. You may also use ; to separate it. A translation from Leslau should be given as follows.
 
 ##### **Leslau dictionary.**
  If you report the translation given by the dictionary “Comparative dictionary of Geʿez” (Leslau, 1987):
@@ -64,6 +64,7 @@ Morpohological information of the lemma (for the abbreviations see table ?? in t
 
  N.B. The syntax above \[page, 50:3; 51:3-4; 52:6\] is used for
  editions (like “Marrassini1993AmdaSeyon”) where the text edited, as well as the translation, is written only on one column. In case of editions where the text is written with another structure, as e.g. on two columns, the syntax shoud be different. See, for instance, the syntax used for the edition Bezold 1905, \[page,15a l. 7 (ed.)\], where it is given also the indication of the column “a” or “b” and for the line is used “l.” (see ex. 4).
+If footnotes are assigned to each chapter and start anew, refer to them in the following way: 5/1 (e.g., footnote of chapter 5 number 1). 
 
  To specify whether the lemma (or a passage) is from the text edited or from the translation, write in the syntax “(ed.)” (for the text) and  “(tr.)” (for the translation) after the number of the page and lines; e.g.: “[Bezold 1905, 12
  (tr.)](https://www.zotero.org/groups/ethiostudies/items/tag/bm:Bezold1905KebraN)”; “[Marrassini 1993, 68:5 (ed.); 69   (tr.)](https://www.zotero.org/groups/ethiostudies/items/tag/bm:Marrassini1993AmdaSeyon)”.
