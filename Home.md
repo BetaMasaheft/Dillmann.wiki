@@ -27,11 +27,11 @@ Follow the abbreviations used already in Dillmann (see “PoS” in the “Guide
 Selected cases:
 
 -   For a “**n. pr**.”, you need to specify if it is a “personal name”, “place name”, “ethnic group”, “city”, “town” “river”, “mountain”, “lake” etc. Write first the abbreviation “n. pr.” and, afterwards, in round brackets, the specification in English, e.g.: “n. pr. (personal name)”,  “n. pr. (place name)”.
--   For a “**subst.**”, or a “**n.**” (= nomen), you can specify e.g. if  it is “rank”, “military unit”, “plant” etc.
--   For an “**adv.**” (= “adverbium”) , you can specify if it is an  “Interrogative Adverb”, as it is done in the TraCES annotation  (see Tagset).
+-   For a “**subst.**”, you can specify e.g. if it is “rank”, “military unit”, “plant” etc.
+-   For an “**adv.**” (= “adverbium”), you can specify if it is an  “Interrogative Adverb”, as it is done in the TraCES annotation  (see Tagset).
 
 #### d)  (In case) **Morphological information**
-Morphological information can be provided for the lemma (for the abbreviations see table ?? in the Guidelines). For instance, for a  “**n.”**, you can write after it information like: “Acc.”   (accusative case) “fem.” (feminine) “Pl.” (plural), etc. If of the lemma you want to write the plural, provide the fidal of the lemma at plural with the transcription (see ex. 4).
+Morphological information can be provided for the lemma (for the abbreviations see table ?? in the Guidelines). For instance, for a  “**subst.”**, you can, subsequently, give information such as: “Acc.” (accusative case) “fem.” (feminine) “Pl.” (plural) etc. If of the lemma you want to write the plural, provide the fidal of the lemma at plural with the transcription (see ex. 4).
 
 #### e)  (In case) **Translation**
  The translation can be optional and given in more then one language:  e.g. an English translation and the translation as it is in the edition used (ex. 5). You may also report translations given by other dictionaries.
