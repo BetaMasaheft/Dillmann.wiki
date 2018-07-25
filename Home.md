@@ -36,8 +36,8 @@ Morphological information can be provided for the lemma (for the abbreviations s
 #### e)  (In case) **Translation**
 The translation is optional (but very much welcomed) and can be given in more then one language: e.g. an English translation and a translation as it occurs in the edition used (ex. 5). You may also report translations given by other dictionaries.
 The English translation is to preceed any other translations. Attribute the translation to the author/editior of the source material by putting it within ‘…’. The signs are placed outside the pointy brackets, e.g. ‘>it>bello>’.
-In case you or the author/editor of the source are not certain about the translation of a lemma you can hedge it by adding the following expressions: ‘(most) probably’ (ex.6), ‘sth like’ (ex. 7), ‘?’ (ex. 8). Give a comma after ‘?’ to make it clear that it belongs to the translation. Note that the hedges are placed outside the symbols of translation. 
-If you don't know the meaning of the word say ‘unknown meaning’, ‘unknown meaning in the present sentence’ (ex. 9). 
+In case you or the author/editor of the source are not certain about the translation of a lemma you can hedge it by adding the following expressions: ‘(most) probably’ (ex. 6), ‘sth like’ (ex. 7), ‘?’ (ex. 8). Give a comma after ‘?’ to make it clear that it belongs to the translation. Note that the hedges are placed outside the symbols of translation. 
+If you don't know the meaning of the word say ‘unknown meaning’, ‘unknown meaning in the present context’ (ex. 9). 
 
 Translations copied from other dictionaries are to be written at the end, after all other information about the lemma. You may also use ; to separate it from the main part. A translation taken from Leslau is be given as follows:
 
