@@ -4,36 +4,34 @@
 ## I.1. For lemma composed of a single word:
 
 ### Lemma
- Write a single **Lemma** without the two dots **፡** after it. The two dots are written only after each single fidal word within the entry.
+Write a single **Lemma** without the two dots **፡** after it. The two dots are written only after each single fidal word within the entry.
 ### Source
- As **Source** always select “TraCES”. Then, you will be asked to specify the language which you want to use as the language of the entry; it is always English. For translation of a lemma and any other fidal word provided within the entry you can use the language of the source material. For instance, if the quotation is taken from a French edition, you specify the language of the translation as French. 
+As **Source** always select “TraCES”. Then, you will be asked to specify the language which you want to use as the language of the entry; it is always English. For translation of a lemma and any other fidal word provided within the entry you can use the language of the source material. For instance, if the quotation is taken from a French edition, you specify the language of the translation as French. 
 
 ### Contents
-  The entry should contain, in sequence and without comma or any other punctation marks in between, the following elements (a-g):
+The entry should contain, as a running text and without a comma or any other punctation sign inbetween, the following elements (a-g):
 
 #### a)  **Transcription of the lemma**
 
- For the transcription of Gǝʿǝz words use TraCES system.
-
- Transcribe the lemma with the first letter small (see ex. 1); for a personal name, if we give an example of a specific person bearing that name, transcribe it with the first letter in capital (see ex. 2).
+For the transliteration of words written in the Ethiopic script use the TraCES system.
+Start the transliteration of a lemma with a small-case letter (see ex. 1); for a personal name, if we give an example of a specific person bearing that name, transliterate it with the first letter capitalized (see ex. 2).
 
 #### b)  (In case) **Other variants of the lemma**
 
-Write (within the entry) the variant of the lemma after the lemma
- transcribed, separetad by a comma; of the variant, give the fidal and the transcription (see ex. 3).
+Write (within the entry) any variant of the lemma after the transliteration of the lemma, separated by a comma; for the variant, give the fidal version and transliteration (see ex. 3).
 
 #### c)  **PoS (Part of Speech)**
 
-Follow the abbreviations used already in Dillmann (see “PoS” in the “Guidelines”): for example, for Common Noun use “subst” (= “substantivum”) and for Personal and Place names “n. pr.” (= “nomen proprium”).
+Follow the abbreviations used already in Dillmann (see “PoS” in the “Guidelines”): for example, for Common Noun use “subst.” (= “substantivum”) and for Personal and Place names “n. pr.” (= “nomen proprium”).
 
- Some cases:
+Selected cases:
 
--   For a “**n. pr**.”, you need to specify if it is a “personal name”, “place name”, “ethnic group”, “city”, “town” “river”, “mountain”, “lake” “military unit”, etc. Write first the abbreviation “n. pr.” and, after, in round brackets, the extended part of speech in English, e.g.: “n. pr. (personal name)”,  “n. pr. (place name)”.
+-   For a “**n. pr**.”, you need to specify if it is a “personal name”, “place name”, “ethnic group”, “city”, “town” “river”, “mountain”, “lake” etc. Write first the abbreviation “n. pr.” and, afterwards, in round brackets, the specification in English, e.g.: “n. pr. (personal name)”,  “n. pr. (place name)”.
 -   For a “**subst.**”, or a “**n.**” (= nomen), you can specify e.g. if  it is “rank”, “military unit”, “plant” etc.
--   For an “**adv.**” (= “adverbium”) , you can specify if it is an   “Interrogative Adverb”, as it is done in the TraCES annotation  (see Tagset).
+-   For an “**adv.**” (= “adverbium”) , you can specify if it is an  “Interrogative Adverb”, as it is done in the TraCES annotation  (see Tagset).
 
 #### d)  (In case) **Morphological information**
-Morpohological information of the lemma (for the abbreviations see table ?? in the Guidelines). For instance, for a  “**n.”**, you can write after it information like: “Acc.”   (accusative case) “fem.” (feminine) “Pl.” (plural), etc. If of the lemma you want to write the plural, provide the fidal of the lemma at plural with the transcription (see ex. 4).
+Morphological information can be provided for the lemma (for the abbreviations see table ?? in the Guidelines). For instance, for a  “**n.”**, you can write after it information like: “Acc.”   (accusative case) “fem.” (feminine) “Pl.” (plural), etc. If of the lemma you want to write the plural, provide the fidal of the lemma at plural with the transcription (see ex. 4).
 
 #### e)  (In case) **Translation**
  The translation can be optional and given in more then one language:  e.g. an English translation and the translation as it is in the edition used (ex. 5). You may also report translations given by other dictionaries.
