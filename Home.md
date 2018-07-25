@@ -14,7 +14,7 @@ The entry should contain, as a running text and without a comma or any other pun
 #### a)  **Transcription of the lemma**
 
 For the transliteration of words written in the Ethiopic script use the TraCES system.
-Start the transliteration of a lemma with a small-case letter (see ex. 1); for a personal name, if we give an example of a specific person bearing that name, transliterate it with the first letter capitalized (see ex. 2).
+Start the transliteration of a lemma with a small-case letter (see ex. 1); for a personal name, if you give an example of a specific person bearing that name, transliterate it with the first letter capitalized (see ex. 2).
 
 #### b)  (In case) **Other variants of the lemma**
 
@@ -24,21 +24,20 @@ Write (within the entry) any variant of the lemma after the transliteration of t
 
 Follow the abbreviations used already in Dillmann (see “PoS” in the “Guidelines”): for example, for Common Noun use “subst.” (= “substantivum”) and for Personal and Place names “n. pr.” (= “nomen proprium”).
 
-Selected cases:
+Specific cases:
 
 -   For a “**n. pr**.”, you need to specify if it is a “personal name”, “place name”, “ethnic group”, “city”, “town” “river”, “mountain”, “lake” etc. Write first the abbreviation “n. pr.” and, afterwards, in round brackets, the specification in English, e.g.: “n. pr. (personal name)”,  “n. pr. (place name)”.
 -   For a “**subst.**”, you can specify e.g. if it is “rank”, “military unit”, “plant” etc.
 -   For an “**adv.**” (= “adverbium”), you can specify if it is an  “Interrogative Adverb”, as it is done in the TraCES annotation  (see Tagset).
 
 #### d)  (In case) **Morphological information**
-Morphological information can be provided for the lemma (for the abbreviations see table ?? in the Guidelines). For instance, for a  “**subst.”**, you can, subsequently, give information such as: “Acc.” (accusative case) “fem.” (feminine) “Pl.” (plural) etc. If of the lemma you want to write the plural, provide the fidal of the lemma at plural with the transcription (see ex. 4).
+Morphological information can be provided for the lemma (for the abbreviations see table ?? in the Guidelines). For instance, for a  “**subst.”**, you can, subsequently, give information such as: “Acc.” (accusative case) “fem.” (feminine) “Pl.” (plural) etc. To give the plural form of the lemma, write it in fidal in the plural form and transliterate it (see ex. 4).
 
 #### e)  (In case) **Translation**
- The translation can be optional and given in more then one language:  e.g. an English translation and the translation as it is in the edition used (ex. 5). You may also report translations given by other dictionaries.
+The translation is optional (but very much welcomed) and can be given in more then one language: e.g. an English translation and a translation as it occurs in the edition used (ex. 5). You may also report translations given by other dictionaries.
+The English translation is to preceed any other translations. Attribute the translation to the author/editior of the source material by putting it within ‘…’. The signs are placed outside the pointy brackets, e.g. ‘>it>bello>’.
 
- If you give an English translation and the translation as it is in the edition used, write first the English one and write the second one between ‘…’.
-
- Translations given by other dictionaries should be written at the end, after all other information about the lemma. You may also use ; to separate it. A translation from Leslau should be given as follows.
+Translations copied from other dictionaries are to be written at the end, after all other information about the lemma. You may also use ; to separate it from the main part. A translation taken from Leslau is be given as follows:
 
 ##### **Leslau dictionary.**
  If you report the translation given by the dictionary “Comparative dictionary of Geʿez” (Leslau, 1987):
