@@ -36,6 +36,8 @@ Morphological information can be provided for the lemma (for the abbreviations s
 #### e)  (In case) **Translation**
 The translation is optional (but very much welcomed) and can be given in more then one language: e.g. an English translation and a translation as it occurs in the edition used (ex. 5). You may also report translations given by other dictionaries.
 The English translation is to preceed any other translations. Attribute the translation to the author/editior of the source material by putting it within ‘…’. The signs are placed outside the pointy brackets, e.g. ‘>it>bello>’.
+In case you or the author/editor of the source are not certain about the translation of a lemma you can hedge it by adding the following expressions: ‘(most) probably’ (ex.6), ‘sth like’ (ex. 7), ‘?’ (ex. 8). Give a comma after ‘?’ to make it clear that it belongs to the translation. Note that the hedges are placed outside the symbols of translation. 
+If you don't know the meaning of the word say ‘unknown meaning’, ‘unknown meaning in the present sentence’ (ex. 9). 
 
 Translations copied from other dictionaries are to be written at the end, after all other information about the lemma. You may also use ; to separate it from the main part. A translation taken from Leslau is be given as follows:
 
@@ -79,7 +81,7 @@ Abbreviation of the text with the number of    the sentence, or chapter, etc. wh
 ### Cross reference
 For a cross reference to another lemma in  Dillmann, use “**vid**.” + **lemma in fidal** (see exs. 3, 5); in  case, write other words, as “e.g.” or “also”, between “vid.” and the  lemma: “vid. e.g. ገብረ፡ መስቀል፡”.
 
-### Examples 1-5 (copied from pdf and with link):
+### Examples 1-5 (copied from pdf and with a link):
 
 #### 1.  ፈጠጋር፡
 
@@ -101,7 +103,7 @@ For a cross reference to another lemma in  Dillmann, use “**vid**.” + **lemm
 
 #### 4.  ርሡእ፡
 
- ርሡእ TraCES en rǝśuʾ subst. Pl. ርሡኣን፡ rǝśuʾān bejahrt, Greis ‘auch nach den Sawāsu durch ያረጅ፡ der gealterte erklärt (G.)’ Bezold 1905, xxiva; Kebr. Nag. 50,6 Bezold 1905, 54a l. 6; 67b l. 23; 87b l. 23; 88a l. 2; 115b l. 9 (ed.) L) ርሡእ፡ rǝśuʾ (Lt), ርሱእ፡rǝsuʾ (T), ርሱዕ፡rǝsuʿ (Lt) old, old man, advanced in age Leslau 1987, 475b
+ርሡእ TraCES en rǝśuʾ subst. Pl. ርሡኣን፡ rǝśuʾān bejahrt, Greis ‘auch nach den Sawāsu durch ያረጅ፡ der gealterte erklärt (G.)’ Bezold 1905, xxiva; Kebr. Nag. 50,6 Bezold 1905, 54a l. 6; 67b l. 23; 87b l. 23; 88a l. 2; 115b l. 9 (ed.) L) ርሡእ፡ rǝśuʾ (Lt), ርሱእ፡rǝsuʾ (T), ርሱዕ፡rǝsuʿ (Lt) old, old man, advanced in age Leslau 1987, 475b
 
  <http://betamasaheft.eu/Dillmann/lemma/L807c7a0603ba4808b969b119f942987f>
 
@@ -110,6 +112,14 @@ For a cross reference to another lemma in  Dillmann, use “**vid**.” + **lemm
 ውድምዓላ TraCES en wǝdǝmʿālā n. pr. (personal name) ʻWedemʿ ālāʼ Marrassini 1993, 62:19 (ed.) Chron. Am. 40 vid. also ውድም፡, ዓላ፡
 
 <http://betamasaheft.eu/Dillmann/lemma/Ld8946627940e4e10a98eb22400959c95>
+#### 6. ጽልሑት፡
+<http://betamasaheft.eu/Dillmann/lemma/L98fe4ad37174422c969bc7b28673f28a>
+#### 7. ገዘወ፡ 
+<http://betamasaheft.eu/Dillmann/?mode=none&q=sth.%20like&id=Laea1230a01554af78b05608b3f61b7c4>
+#### 8. ሐሴቦናዊ፡ 
+<http://betamasaheft.eu/Dillmann/lemma/Le019e8f29d984e7c9054afe3ca2b33b4>
+#### 9. ባቢል
+<http://betamasaheft.eu/Dillmann/lemma/L8c8302c9361e45d481c9f40321b2920b>
 
 ## **I.2.** **For personal and place names composed of two (or more) words**:
 
