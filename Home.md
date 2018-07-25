@@ -4,9 +4,9 @@
 ## I.1. For lemma composed of a single word:
 
 ### Lemma
- Write the single **Lemma** without the two dots **፡** after it.  Instead, write the two dots after each single fidal word within the  entry.
+ Write a single **Lemma** without the two dots **፡** after it. The two dots are written only after each single fidal word within the entry.
 ### Source
- As **Source** select “TraCES” and not “Dillmann”. Then, you will be asked to specify the language which you want to use in the entry, which can be different from the language of the specific translation of the lemma, or of other fidal words provided within the entry, and from the quotation from the sources used.
+ As **Source** always select “TraCES”. Then, you will be asked to specify the language which you want to use as the language of the entry; it is always English. For translation of a lemma and any other fidal word provided within the entry you can use the language of the source material. For instance, if the quotation is taken from a French edition, you specify the language of the translation as French. 
 
 ### Contents
   The entry should contain, in sequence and without comma or any other punctation marks in between, the following elements (a-g):
