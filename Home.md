@@ -4,12 +4,12 @@
 ## I.1. For lemma composed of a single word:
 
 ### Lemma
-Write a single **Lemma** without the two dots **፡** after it. The two dots are written only after each single fidal word within the entry.
+Write a single **Lemma** without the two dots **፡** after it. The two dots should be written after each single fidal word  within the entry.
 ### Source
-As **Source** always select “TraCES”. Then, you will be asked to specify the language which you want to use as the language of the entry; it is always English. For translation of a lemma and any other fidal word provided within the entry you can use the language of the source material. For instance, if the quotation is taken from a French edition, you specify the language of the translation as French. 
+As **Source** always select “TraCES”. Then, you will be asked to specify the language which you want to use as the language of the entry; it is always English. For translation of a lemma and any other fidal word provided within the entry use the language of the source material. For instance, if the quotation is taken from a French edition, you specify the language of the translation as French. 
 
 ### Contents
-The entry should contain, as a running text and without a comma or any other punctation sign inbetween, the following elements (a-g):
+The entry should contain, as a running text without any punctuation sign inbetween (but there are exceptions, see further on), the following elements (a-g):
 
 #### a)  **Transcription of the lemma**
 
@@ -31,55 +31,53 @@ Specific cases:
 -   For an “**adv.**” (= “adverbium”), you can specify if it is an  “Interrogative Adverb”, as it is done in the TraCES annotation  (see Tagset).
 
 #### d)  (In case) **Morphological information**
-Morphological information can be provided for the lemma (for the abbreviations see table ?? in the Guidelines). For instance, for a  “**subst.”**, you can, subsequently, give information such as: “Acc.” (accusative case) “fem.” (feminine) “Pl.” (plural) etc. To give the plural form of the lemma, write it in fidal in the plural form and transliterate it (see ex. 4).
+Some morphological information can be provided for a lemma (for the abbreviations see table ?? in the Guidelines). For instance, for a  “**subst.”**, you can, just after it, give information such as: “Acc.” (accusative case) “fem.” (feminine) “Pl.” (plural) etc. To give the plural form of the lemma, write it in fidal in the plural form and transliterate it (see ex. 4).
 
 #### e)  (In case) **Translation**
-The translation is optional (but very much welcomed) and can be given in more then one language: e.g. an English translation and a translation as it occurs in the edition used (ex. 5). You may also report translations given by other dictionaries.
+The translation is optional (but very much welcome) and can be given in more then one language: e.g. an English translation and a translation as it occurs in the edition used (ex. 5). You may also report translations given by other dictionaries.
 The English translation is to preceed any other translations. Attribute the translation to the author/editior of the source material by putting it within ‘…’. The signs are placed outside the pointy brackets, e.g. ‘>it>bello>’.
-In case you or the author/editor of the source are not certain about the translation of a lemma you can hedge it by adding the following expressions: ‘(most) probably’ (ex. 6), ‘sth like’ (ex. 7), ‘?’ (ex. 8). Give a comma after ‘?’ to make it clear that it belongs to the translation. Note that the hedges are placed outside the symbols of translation. 
-If you don't know the meaning of the word say ‘unknown meaning’, ‘unknown meaning in the present context’ (ex. 9). 
 
-Translations copied from other dictionaries are to be written at the end, after all other information about the lemma. You may also use ; to separate it from the main part. A translation taken from Leslau is be given as follows:
+In case you or the author/editor of the source are not certain about the translation of a lemma you can hedge it by adding the following expressions: ‘(most) probably’ (ex. 6), ‘sth like’ (ex. 7), ‘?’ (ex. 8). Give a comma after ‘?’ to make it clear that it belongs to the translation. Note that the hedges are placed outside the symbols of translation. 
+If you don't know the meaning of the word say ‘unknown meaning’, ‘unknown meaning in the present context’ (ex. 9). These expressions should be separated from the preceeding and the following string by a comma. 
+
+Translations copied from other dictionaries are to be written at the end, after all other information about the lemma. You may also use ; to separate it from the main part. A translation taken from Leslau's “Comparative dictionary of Geʿez” is to be given as follows:
 
 ##### **Leslau dictionary.**
- If you report the translation given by the dictionary “Comparative dictionary of Geʿez” (Leslau, 1987):
+ Copy the translation given by Leslau's “Comparative dictionary of Geʿez” (1987) in the following way:
 
 -   Write the translation at end of TraCES entry between
     &lt;L&lt;… &gt;L&gt;. The information will be displayed as “**L**) …. ”
     (see ex. 4).
 
--   Write, as first element, the lemma in fidal followed by the transcription.
+-   Write, as the first element, the lemma in fidal followed by the transcription.
 
--   In the Bibliography (tag from Zotero Library), after the page write
-    also the column: [Leslau 1987,
-    471**a**](https://www.zotero.org/groups/ethiostudies/items/tag/bm:leslau1987dic).
+-   In the Bibliography (tag from Zotero Library) provide a page number a column (a, b):
+   [Leslau 1987, 471**a**](https://www.zotero.org/groups/ethiostudies/items/tag/bm:leslau1987dic).
 
 
 #### f)  **Bibliography**
 
- The Bibliography contains the title of the edition or of the source used (tag from Zotero Library) with the number of the pages, lines, or column, etc.
+The Bibliography contains the title of the source used (tag from Zotero Library) with the page number, line, column (if applicable), etc.
 
- The information about Bibliography is, partly, already present in the guidelines (see “Bibliography”). Here, concerning the indication of the pages, it is said to use the synthax “\[page, 50:3; 51:3-4; 52:6\]bm:…” , in which: the number of the page is given after the comma and the number of the line after the colon; for a range of lines (e.g., when a word starts on a line and ends on the following one) it is used the hyphen; a sequence of citation range (different lines on the same page or different pages of the edition where the word is attested) is separated with the semicolumn. After the bm: write the title of the source which must be a unique Tag from Zotero Library.
+Information about Bibliography is, partly, already present in the guidelines (see “Bibliography”). Here, concerning the indication of the pages, it is said to use the syntax “\[page, 50:3; 51:3-4; 52:6\]bm:…” , in which: the number of the page is given after the comma and the number of the line after the colon; for a range of lines (e.g., when a word starts on a line and ends on the following one) it hyphen is used; a sequence of citation range (different lines on the same page or different pages of the edition where the word is attested) is separated with the semicolumn. After the bm: write the title of the source which must be a unique Tag from Zotero Library.
 
- N.B. The syntax above \[page, 50:3; 51:3-4; 52:6\] is used for
- editions (like “Marrassini1993AmdaSeyon”) where the text edited, as well as the translation, is written only on one column. In case of editions where the text is written with another structure, as e.g. on two columns, the syntax shoud be different. See, for instance, the syntax used for the edition Bezold 1905, \[page,15a l. 7 (ed.)\], where it is given also the indication of the column “a” or “b” and for the line is used “l.” (see ex. 4).
+ N.B. The syntax above \[page, 50:3; 51:3-4; 52:6\] is used for editions (like “Marrassini1993AmdaSeyon”) where the text edited, as well as the translation, is written only on one column. In case of editions where the text is written with another structure, as e.g. on two columns, the syntax shoud be different. See, for instance, the syntax used for the edition Bezold 1905, \[page,15a l. 7 (ed.)\], where it is given also the indication of the column “a” or “b” and for the line is used “l.” (see ex. 4).
 If footnotes are assigned to each chapter and start anew, refer to them in the following way: 5/1 (e.g., footnote of chapter 5 number 1). 
 
- To specify whether the lemma (or a passage) is from the text edited or from the translation, write in the syntax “(ed.)” (for the text) and  “(tr.)” (for the translation) after the number of the page and lines; e.g.: “[Bezold 1905, 12
- (tr.)](https://www.zotero.org/groups/ethiostudies/items/tag/bm:Bezold1905KebraN)”; “[Marrassini 1993, 68:5 (ed.); 69   (tr.)](https://www.zotero.org/groups/ethiostudies/items/tag/bm:Marrassini1993AmdaSeyon)”.
+ To specify whether the lemma (or a passage) is from the text edited or from the translation, write in the syntax “(ed.)” (for the text) and  “(tr.)” (for the translation) after the page and line number; e.g.: “[Bezold 1905, 12
+(tr.)](https://www.zotero.org/groups/ethiostudies/items/tag/bm:Bezold1905KebraN)”; “[Marrassini 1993, 68:5 (ed.); 69   (tr.)](https://www.zotero.org/groups/ethiostudies/items/tag/bm:Marrassini1993AmdaSeyon)”.
 
 #### g)  (In case) **Reference**
-Abbreviation of the text with the number of    the sentence, or chapter, etc. where the word occurs.
+Abbreviation of the text with the sentence or chapter number etc., where the word occurs.
 
 ### Comment
- To report a specific **comment** which refers to the lemma, given in a note in the source/edition used, you can write it between rounded  brackets (…), immediately after the word commented, or at the end of the entry, after semicolon ;. Write always the relative Bibliography of the note from where the comment is taken.
+A **comment** referring to the lemma, given in a footnote in the source used, should be copied immediately after all the basic information about the lemma has been provided. Write the comment between round brackets (…) and within single quotation marks, ‘….’. Provide the relative bibliography.
 
 ### Quotation
- To mark off a word or a phrase directely quoted, use    ‘….’; for quotation within the quotation use “…”. A comment of
-    Dillmann editor within a quotation should be written within {…}.
+To signal a quoted word or phrase , use  ‘….’; for quotation within the quotation use “…”. If you want to add your own remark within any quotation put it within curly brackets {…}.
 
 ### Cross reference
-For a cross reference to another lemma in  Dillmann, use “**vid**.” + **lemma in fidal** (see exs. 3, 5); in  case, write other words, as “e.g.” or “also”, between “vid.” and the  lemma: “vid. e.g. ገብረ፡ መስቀል፡”.
+For a cross reference to another lemma in Dillmann, use “**vid**.” + **lemma in fidal** (see exs. 3, 5); if needed, write other words, such as “e.g.” and “also”, between “vid.” and the lemma: “vid. e.g. ገብረ፡ መስቀል፡”.
 
 ### Examples 1-5 (copied from pdf and with a link):
 
