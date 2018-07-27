@@ -45,13 +45,13 @@ Translations copied from other dictionaries are to be written at the end, after 
 ##### **Leslau's dictionary.**
  Copy the translation given by Leslau's “Comparative dictionary of Geʿez” (1987) in the following way:
 
--   Write the translation at end of TraCES entry between
+-   Write the translation at the end of TraCES entry between
     &lt;L&lt;… &gt;L&gt;. The information will be displayed as “**L**) …. ”
     (see ex. 4).
 
--   Write, as the first element, the lemma in fidal followed by the transcription.
+-   First write the lemma in fidal and then transliterate it.
 
--   In the Bibliography (tag from Zotero Library) provide a page number a column (a, b):
+-   In the Bibliography (tag from Zotero Library) provide a page number and a column (a, b):
    [Leslau 1987, 471**a**](https://www.zotero.org/groups/ethiostudies/items/tag/bm:leslau1987dic).
 
 
