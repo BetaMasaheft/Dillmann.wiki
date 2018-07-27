@@ -42,7 +42,7 @@ If you don't know the meaning of the word say ‘unknown meaning’, ‘unknown 
 
 Translations copied from other dictionaries are to be written at the end, after all other information about the lemma. You may also use ; to separate it from the main part. A translation taken from Leslau's “Comparative dictionary of Geʿez” is to be given as follows:
 
-##### **Leslau dictionary.**
+##### **Leslau's dictionary.**
  Copy the translation given by Leslau's “Comparative dictionary of Geʿez” (1987) in the following way:
 
 -   Write the translation at end of TraCES entry between
