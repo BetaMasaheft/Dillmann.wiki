@@ -1,7 +1,7 @@
 
 # I.  How to create a new entry
 
-## I.1. For lemma composed of a single word:
+## I.1. For a single-word lemma:
 
 ### Lemma
 Write a single **Lemma** without the two dots **፡** after it. The two dots should be written after each single fidal word  within the entry.
