@@ -6,7 +6,7 @@
 ### Lemma
 Write a single **Lemma** without the two dots **፡** after it. The two dots should be written after each single fidal word  within the entry.
 ### Source
-As **Source** always select “TraCES”. Then, you will be asked to specify the language which you want to use as the language of the entry; it is always English. For translation of a lemma and any other fidal word provided within the entry use the language of the source material. For instance, if the quotation is taken from a French edition, you specify the language of the translation as French. 
+As **Source** always select “TraCES”. Then, specify English as the language of the entry. For translation of a lemma and any other fidal word provided within the entry use the language of the source material. For instance, if the quotation is taken from a French edition, you specify the language of the translation as French. 
 
 ### Contents
 The entry should contain, as a running text without any punctuation sign inbetween (but there are exceptions, see further on), the following elements (a-g):
