@@ -76,8 +76,8 @@ A **comment** referring to the lemma, given in a footnote of the source, should 
 ### Quotation
 To signal a quoted word or phrase , use  ‘….’; for quotation within the quotation use “…”. If you want to add your own remark within any quotation put it within curly brackets {…}.
 
-### Cross reference
-For a cross reference to another lemma in Dillmann, use “**vid**.” + **lemma in fidal** (see exs. 3, 5); if needed, write other words, such as “e.g.” and “also”, between “vid.” and the lemma: “vid. e.g. ገብረ፡ መስቀል፡”.
+### Cross-reference
+For a cross-reference to another lemma in Dillmann, use “**vid**.” + **lemma in fidal** (see exs. 3, 5); if needed, write other words, such as “e.g.” and “also”, between “vid.” and the lemma: “vid. e.g. ገብረ፡ መስቀል፡”.
 
 ### Examples 1-5 (copied from pdf and with a link):
 
@@ -133,9 +133,9 @@ In the entry provide all information extracted from the text:
 
 <http://betamasaheft.eu/Dillmann/lemma/L9db555b4672341b0a6ca4932ea56d8c4>
 
-In case one of the components of the composit Lemma already exists in Dillmann, give, within this same entry, a cross   reference to that word, using “**vid.**” + **the word in fidal** (see again ex. “ገብረ፡ መስቀል፡“ above).
+In case, one of the components of the composit Lemma already exists in Dillmann, give, within this same entry, a cross-   reference to that word, using “**vid.**” + **the word in fidal** (see again ex. “ገብረ፡ መስቀል፡“ above).
 
-Under the already existing lemma, add a new Source for TraCES and write there a cross reference to the new Lemma (represented by the whole composit word). Within the entry, after the transliteration of the lemma (not present in Dillmann), write “**part of n. pr. (personal name)**” and give the cross reference by writing: “vid.” + New Lemma or “vid.” + e.g. New Lemma.
+Under the already existing lemma, add a new Source for TraCES and write there a cross reference to the new Lemma (represented by the whole composit word). Within the entry, after the transliteration of the lemma (not present in Dillmann), write “**part of n. pr. (personal name)**” and give the cross-reference by writing: “vid.” + New Lemma or “vid.” + e.g. New Lemma.
 
 #### 7. ገብር፡
 
@@ -151,9 +151,9 @@ TraCES en masqal part of n. pr. (personal name) vid. e.g. ገብረ፡ መስቀ
 
 ## **I.3. For role names composed of two (or more) words:**
 
-When the components are in the nominal phrase (e.g. Construct State),  don’t create a new unique lemma with both words (as we do for personal and place names, like “Gabra Masqal”, “Takla Haymanot”), but edit each word of the nominal phrase as a separate lemma,  giving a cross reference to the other one with “vid.”
+If the components are in the construct state, don’t create a new unique lemma with both words (as we do for personal and place names, like “Gabra Masqal”, “Takla Haymanot”), but insert each component as a separate lemma, giving a cross-reference to the other one with “vid.”
 
- If a word of the phrase is already in Dillmann Source, under it, add a new TraCES Source; if there is nothing already existing in Dillmann, for each word of the nominal phrase, create a New Lemma.
+If one of the components of the construct state is already in Dillmann, add a new TraCES Source underneath; if none of them exists in Dillmann, creat a new lemma for each component.
 
  #### 9. ጸሐፈ፡ላም፡
 
@@ -168,21 +168,21 @@ When the components are in the nominal phrase (e.g. Construct State),  don’t c
 
  <http://betamasaheft.eu/Dillmann/lemma/Lc711c52780b9499ca93e01c724911bee>
 
- If the two words which compose the role name are not in a nominal phrase, we have reconsider the case in a different way (still to define).
+If the two words which compose the role name are not in the construct state, we have to find another way of inserting them (still to define).
 
-# II.  To add a new TraCES Source to an already existing lemma
+# II.  Adding a new TraCES Source to an already existing lemma
 
- Add a new “Sense” to Dillmann for instance when:
+Add a new “Meaning” to Dillmann when, for instance:
 
 1.     you find a word with a different or new meaning/use (see below ex. 10), new PoS (see ex. 11), alternative forms, etc.
 
-2. if Dillmann does not provide elements like: transcription, PoS    (especially for personal and place names), etc.
+2. if Dillmann does not provide elements like: transcription, PoS (especially for personal and place names), etc.
 
-3.  if you want to give a cross Reference to other lemmata
+3.  if you want to give a cross-reference to other lemmata
 
-4.  in general, if you want to write any kind of comment with additional or peculiar information (see ex. 12).
+4.  in general, if you want to write any kind of comment with additional information (see ex. 12).
 
-N.B. Write the transcription of the word as first element, followed (in case) by the alternative forms, PoS, Morphological Informations,Translation, Bibliography, Reference (see above I.1., a-g \#).
+N.B. Write the transliteration of the word as the first element, followed (in case) by the alternative forms, PoS, Morphological Information,Translation, Bibliography, Reference (see above I.1., a-g \#).
 
 Don’t assign any part of speech, if Dillmann already provides it in the Dillmann Source.
 
