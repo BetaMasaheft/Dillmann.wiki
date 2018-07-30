@@ -9,7 +9,7 @@ Write a single **Lemma** without the two dots **፡** after it. The two dots sho
 As **Source** always select “TraCES”. Then, specify English as the language of the entry. For translation of a lemma and any other fidal word provided within the entry use the language of the source material. For instance, if the quotation is taken from a French edition, you specify the language of the translation as French. 
 
 ### Contents
-The entry should contain, as a running text without any punctuation sign inbetween (but there are exceptions, see further on), the following elements (a-g):
+The entry should contain, as a running text without any punctuation sign in-between (but there are exceptions, see further on), the following elements (a-g):
 
 #### a)  **Transliteration (transcription) of the lemma**
 
