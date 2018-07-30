@@ -11,9 +11,9 @@ As **Source** always select “TraCES”. Then, specify English as the language 
 ### Contents
 The entry should contain, as a running text without any punctuation sign inbetween (but there are exceptions, see further on), the following elements (a-g):
 
-#### a)  **Transcription of the lemma**
+#### a)  **Transliteration (transcription) of the lemma**
 
-For the transliteration of words written in the Ethiopic script use the TraCES system.
+For transliterating words written in the Ethiopic script use the TraCES system.
 Start the transliteration of a lemma with a small-case letter (see ex. 1); for a personal name, if you give an example of a specific person bearing that name, transliterate it with the first letter capitalized (see ex. 2).
 
 #### b)  (In case) **Other variants of the lemma**
