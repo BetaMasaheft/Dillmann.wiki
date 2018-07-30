@@ -18,11 +18,11 @@ Start the transliteration of a lemma with a small-case letter (see ex. 1); for a
 
 #### b)  (In case) **Other variants of the lemma**
 
-Write (within the entry) any variant of the lemma after the transliteration of the lemma, separated by a comma; for the variant, give the fidal version and transliteration (see ex. 3).
+Write (within the entry) any variant of the lemma after the transliteration of the lemma; separate the variant by a comma, give the fidal version and transliteration (see ex. 3).
 
 #### c)  **PoS (Part of Speech)**
 
-Follow the abbreviations used already in Dillmann (see “PoS” in the “Guidelines”): for example, for Common Noun use “subst.” (= “substantivum”) and for Personal and Place names “n. pr.” (= “nomen proprium”).
+Follow the abbreviations used in Dillmann (see “PoS” in the “Guidelines”): for example, for Common Noun use “subst.” (= “substantivum”) and for Personal and Place names “n. pr.” (= “nomen proprium”).
 
 Specific cases:
 
@@ -61,17 +61,17 @@ The Bibliography contains the title of the source used (tag from Zotero Library)
 
 Information about Bibliography is, partly, already present in the guidelines (see “Bibliography”). Here, concerning the indication of the pages, it is said to use the syntax “\[page, 50:3; 51:3-4; 52:6\]bm:…” , in which: the number of the page is given after the comma and the number of the line after the colon; for a range of lines (e.g., when a word starts on a line and ends on the following one) it hyphen is used; a sequence of citation range (different lines on the same page or different pages of the edition where the word is attested) is separated with the semicolumn. After the bm: write the title of the source which must be a unique Tag from Zotero Library.
 
- N.B. The syntax above \[page, 50:3; 51:3-4; 52:6\] is used for editions (like “Marrassini1993AmdaSeyon”) where the text edited, as well as the translation, is written only on one column. In case of editions where the text is written with another structure, as e.g. on two columns, the syntax shoud be different. See, for instance, the syntax used for the edition Bezold 1905, \[page,15a l. 7 (ed.)\], where it is given also the indication of the column “a” or “b” and for the line is used “l.” (see ex. 4).
+ N.B. The syntax above \[page, 50:3; 51:3-4; 52:6\] is used for editions (like “Marrassini1993AmdaSeyon”) where the text edited, as well as the translation, is written only on one column. In case of editions where the text is written with another structure, as e.g. in two columns, the syntax should be different. See, for instance, the syntax used for the edition Bezold 1905, \[page,15a l. 7 (ed.)\], where it is given also the indication of the column “a” or “b” and for the line is used “l.” (see ex. 4).
 If footnotes are assigned to each chapter and start anew, refer to them in the following way: 5/1 (e.g., footnote of chapter 5 number 1). 
 
- To specify whether the lemma (or a passage) is from the text edited or from the translation, write in the syntax “(ed.)” (for the text) and  “(tr.)” (for the translation) after the page and line number; e.g.: “[Bezold 1905, 12
+To specify whether a lemma (or a passage) is from the edited text or from the translation, write in the syntax “(ed.)” (for the text) and  “(tr.)” (for the translation) after the page and line number; e.g.: “[Bezold 1905, 12
 (tr.)](https://www.zotero.org/groups/ethiostudies/items/tag/bm:Bezold1905KebraN)”; “[Marrassini 1993, 68:5 (ed.); 69   (tr.)](https://www.zotero.org/groups/ethiostudies/items/tag/bm:Marrassini1993AmdaSeyon)”.
 
 #### g)  (In case) **Reference**
 Abbreviation of the text with the sentence or chapter number etc., where the word occurs.
 
 ### Comment
-A **comment** referring to the lemma, given in a footnote in the source used, should be copied immediately after all the basic information about the lemma has been provided. Write the comment between round brackets (…) and within single quotation marks, ‘….’. Provide the relative bibliography.
+A **comment** referring to the lemma, given in a footnote of the source, should be copied immediately after all basic information about the lemma. Write the comment between round brackets (…) and within single quotation marks, ‘….’. Provide a neccessary bibliography.
 
 ### Quotation
 To signal a quoted word or phrase , use  ‘….’; for quotation within the quotation use “…”. If you want to add your own remark within any quotation put it within curly brackets {…}.
@@ -122,14 +122,10 @@ For a cross reference to another lemma in Dillmann, use “**vid**.” + **lemma
 ## **I.2.** **For personal and place names composed of two (or more) words**:
 
 ### Lemma
-  As lemma write all the elements. Write the two dots ፡ only after the
-    first word or after the words in between. The last word should
-    be without.
+As lemma write all the components. Write the two dots ፡ only between the words (not at the end). 
 
- In the entry write all the elements extracted from the text:
-**transcription**, (in case) **alternative variants**, **part of
- speech**, (in case) **morphological informations**, (in case)
- **translation**, (in case) **a specific example of a person (or a place)** with that name trascribed with first letter in capital, then  **Bibliography** and **Reference**.
+In the entry provide all information extracted from the text:
+**transcription**, (in case) **alternative variants**, **part of speech**, (in case) **morphological information**, (in case) **translation**, (in case) **a specific example of a person (or a place)** with that name trasliterated with first letter in capital,  **Bibliography** and **Reference**.
 
 #### 6. ገብረ፡ መስቀል፡
 
@@ -137,9 +133,9 @@ For a cross reference to another lemma in Dillmann, use “**vid**.” + **lemma
 
 <http://betamasaheft.eu/Dillmann/lemma/L9db555b4672341b0a6ca4932ea56d8c4>
 
-  In case one of the words composing the New Lemma is already existing    in Dillmann, write, within the entry for the New Lemma, a cross   reference to that word, using “**vid.**” + **the word in fidal** (see again the ex. “ገብረ፡ መስቀል፡“ above).
+In case one of the components of the composit Lemma already exists in Dillmann, give, within this same entry, a cross   reference to that word, using “**vid.**” + **the word in fidal** (see again ex. “ገብረ፡ መስቀል፡“ above).
 
- Under the already existing lemma, add a new Source for TraCES and, within it, write a cross reference to the New Lemma (represented by all the elements composing the name). Within the entry, after the transcription of the lemma (not present in Dillmann), write “**part of n. pr. (personal name)**” and give the cross reference writing: “vid.” + the New Lemma or “vid.” + e.g. the New Lemma.
+Under the already existing lemma, add a new Source for TraCES and write there a cross reference to the new Lemma (represented by the whole composit word). Within the entry, after the transliteration of the lemma (not present in Dillmann), write “**part of n. pr. (personal name)**” and give the cross reference by writing: “vid.” + New Lemma or “vid.” + e.g. New Lemma.
 
 #### 7. ገብር፡
 
@@ -155,7 +151,7 @@ TraCES en masqal part of n. pr. (personal name) vid. e.g. ገብረ፡ መስቀ
 
 ## **I.3. For role names composed of two (or more) words:**
 
- When the elements are in a nominal phrase (e.g. Construct State),  don’t create a new unique lemma with both words (as we do for   personal and place names, like “Gabra Masqal”, “Takla Haymanot”), but edit each word of the nominal phrase as a separeted lemma,  giving a cross reference to the other one with “vid.”
+When the components are in the nominal phrase (e.g. Construct State),  don’t create a new unique lemma with both words (as we do for personal and place names, like “Gabra Masqal”, “Takla Haymanot”), but edit each word of the nominal phrase as a separate lemma,  giving a cross reference to the other one with “vid.”
 
  If a word of the phrase is already in Dillmann Source, under it, add a new TraCES Source; if there is nothing already existing in Dillmann, for each word of the nominal phrase, create a New Lemma.
 
