@@ -38,7 +38,7 @@ The translation is optional (but very much welcome) and can be given in more the
 The English translation is to preceed any other translations. Attribute the translation to the author/editior of the source material by putting it within ‘…’. The signs are placed outside the pointy brackets, e.g. ‘>it>bello>’.
 
 In case you or the author/editor of the source are not certain about the translation of a lemma you can hedge it by adding the following expressions: ‘(most) probably’ (ex. 6), ‘sth like’ (ex. 7), ‘?’ (ex. 8). Give a comma after ‘?’ to make it clear that it belongs to the translation. Note that the hedges are placed outside the symbols of translation. 
-If you don't know the meaning of the word say ‘unknown meaning’, ‘unknown meaning in the present context’ (ex. 9). These expressions should be separated from the preceeding and the following string by a comma. 
+If you don't know the meaning of the word say ‘meaning unknown’, ‘meaning unknown in the present context’ (ex. 9). These expressions should be separated from the preceeding and the following string by a comma. 
 
 Translations copied from other dictionaries are to be written at the end, after all other information about the lemma. You may also use ; to separate it from the main part. A translation taken from Leslau's “Comparative dictionary of Geʿez” is to be given as follows:
 
