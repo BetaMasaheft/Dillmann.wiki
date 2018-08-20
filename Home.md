@@ -114,6 +114,7 @@ If you need to give a reference to a Biblical text from the Old Testament use th
 
 <http://betamasaheft.eu/Dillmann/lemma/Ld8946627940e4e10a98eb22400959c95>
 #### 6. ጽልሑት፡
+TraCES en ṣǝlḥut subst., probably a type of plant, አንበረ፡ ሐሠረ፡ ወክርዳድ፡ ወጽልሑተ፡ ‘pose paglia, erbaccia e ṣelḥut’ Marrassini 2003, 91 (ed), Marrassini 2003, 32 (tr) (‘Qui ጽልሑት፡, «frode, perfidia» in Leslau 1987, 555, mentre qui occorrerebbe il nome di una erbaccia. Esiste ጽልሐት፡ «fuliggine, nerofumo» in Strelcyn 1968, 45, 59, 229 (am. ṭelat).’ Marrassini 2003, 32 n. 159)
 <http://betamasaheft.eu/Dillmann/lemma/L98fe4ad37174422c969bc7b28673f28a>
 #### 7. ገዘወ፡ 
 <http://betamasaheft.eu/Dillmann/?mode=none&q=sth.%20like&id=Laea1230a01554af78b05608b3f61b7c4>
