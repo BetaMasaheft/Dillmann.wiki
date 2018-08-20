@@ -79,6 +79,9 @@ To signal a quoted word or phrase , use  ‘….’; for quotation within the qu
 ### Cross-reference
 For a cross-reference to another lemma in Dillmann, use “**vid**.” + **lemma in fidal** (see exs. 3, 5); if needed, write other words, such as “e.g.” and “also”, between “vid.” and the lemma: “vid. e.g. ገብረ፡ መስቀል፡”.
 
+### Reference to a Biblical text
+If you need to give a reference to a Biblical text from the Old Testament use the numeration of chapters and verses as in Dillmann's edition. Link: https://www.tau.ac.il/~hacohen/Biblia.html
+
 ### Examples 1-5 (copied from pdf and with a link):
 
 #### 1.  ፈጠጋር፡
