@@ -163,7 +163,7 @@ In the entry provide all information extracted from the text:
 
 <http://betamasaheft.eu/Dillmann/lemma/L9db555b4672341b0a6ca4932ea56d8c4>
 
-In case, one of the components of the composit Lemma already exists in Dillmann, give, within this same entry, a cross-   reference to that word, using “**vid.**” + **the word in fidal** (see again ex. “ገብረ፡ መስቀል፡“ above).
+If one of the components of the composit Lemma already exists in Dillmann, give, within this same entry, a cross-   reference to that word, using “**vid.**” + **the word in fidal** (see again ex. “ገብረ፡ መስቀል፡“ above).
 
 Under the already existing lemma, add a new Source for TraCES and write there a cross reference to the new Lemma (represented by the whole composit word). Within the entry, after the transliteration of the lemma (not present in Dillmann), write “**part of n. pr. (personal name)**” and give the cross-reference by writing: “vid.” + New Lemma or “vid.” + e.g. New Lemma.
 
