@@ -4,12 +4,13 @@
 ## I.1. For a single-word lemma:
 
 ### Lemma
-Write a single **Lemma** without the two dots **፡** after it. The two dots should be written after each single fidal word  within the entry.
+Write a single **Lemma** without the two dots **፡** after it. 
+The two dots should be written after each single fidal word within the entry.
 ### Source
-As **Source** always select “TraCES”. Then, specify English as the language of the entry. For translation of a lemma and any other fidal word provided within the entry use the language of the source material. For instance, if the quotation is taken from a French edition, you specify the language of the translation as French. 
+As **Source** always select “TraCES”. Then, specify English as the language of the entry. For translation of a lemma and any other fidal word provided within the entry use the language of the source material. For instance, if a quotation is taken from a French edition, you specify the language of the translation as French. 
 
 ### Contents
-The entry should contain, as a running text without any punctuation sign in-between (but there are exceptions, see further on), the following elements (a-g):
+The entry should contain, as a running text without any punctuation sign in-between (but there are exceptions, see further on), the following components (a-g):
 
 #### a)  **Transliteration (transcription) of the lemma**
 
@@ -22,25 +23,26 @@ Write (within the entry) any variant of the lemma after the transliteration of t
 
 #### c)  **PoS (Part of Speech)**
 
-Follow the abbreviations used in Dillmann (see “PoS” in the “Guidelines”): for example, for Common Noun use “subst.” (= “substantivum”) and for Personal and Place names “n. pr.” (= “nomen proprium”).
+Follow the abbreviations used in Dillmann (see “PoS” in the “Guidelines”): for example, for common noun use “subst.” (= “substantivum”) and for personal and place names “n. pr.” (= “nomen proprium”).
 
 Specific cases:
 
 -   For a “**n. pr**.”, you need to specify if it is a “personal name”, “place name”, “ethnic group”, “city”, “town” “river”, “mountain”, “lake” etc. Write first the abbreviation “n. pr.” and, afterwards, in round brackets, the specification in English, e.g.: “n. pr. (personal name)”,  “n. pr. (place name)”.
 -   For a “**subst.**”, you can specify e.g. if it is “rank”, “military unit”, “plant” etc.
--   For an “**adv.**” (= “adverbium”), you can specify if it is an  “Interrogative Adverb”, as it is done in the TraCES annotation  (see Tagset).
+-   For an “**adv.**” (= “adverbium”), you can specify if it is an “Interrogative Adverb”, as it is done in the TraCES annotation (see Tagset).
 
 #### d)  (In case) **Morphological information**
 Some morphological information can be provided for a lemma (for the abbreviations see table ?? in the Guidelines). For instance, for a  “**subst.”**, you can, just after it, give information such as: “Acc.” (accusative case) “fem.” (feminine) “Pl.” (plural) etc. To give the plural form of the lemma, write it in fidal in the plural form and transliterate it (see ex. 4).
 
 #### e)  (In case) **Translation**
 The translation is optional (but very much welcome) and can be given in more then one language: e.g. an English translation and a translation as it occurs in the edition used (ex. 5). You may also report translations given by other dictionaries.
-The English translation is to preceed any other translations. Attribute the translation to the author/editior of the source material by putting it within ‘…’. The signs are placed outside the pointy brackets, e.g. ‘>it>bello>’.
+The English translation should precede any other translations. Attribute the translation to the author/editior of the source material by putting it within ‘…’. The signs are placed outside the pointy brackets, e.g. ‘>it>bello>’.
 
 In case you or the author/editor of the source are not certain about the translation of a lemma you can hedge it by adding the following expressions: ‘(most) probably’ (ex. 6), ‘sth like’ (ex. 7), ‘?’ (ex. 8). Give a comma after ‘?’ to make it clear that it belongs to the translation. Note that the hedges are placed outside the symbols of translation. 
-If you don't know the meaning of the word say ‘meaning unknown’, ‘meaning unknown in the present context’ (ex. 9). These expressions should be separated from the preceeding and the following string by a comma. 
+If your translation is taken from a specific source, provide the bibliography (ex. 9)
+If you don't know the meaning of the word, say ‘meaning unknown’, ‘meaning unknown in the present context’ (ex. 10). These expressions should be separated from the preceding and the following string by a comma. 
 
-Translations copied from other dictionaries are to be written at the end, after all other information about the lemma. You may also use ; to separate it from the main part. A translation taken from Leslau's “Comparative dictionary of Geʿez” is to be given as follows:
+Translations copied from other dictionaries should be written at the end, after all other information about the lemma. You may also use ; to separate it from the main part. A translation taken from Leslau's “Comparative dictionary of Geʿez” is to be given as follows:
 
 ##### **Leslau's dictionary.**
  Copy the translation given by Leslau's “Comparative dictionary of Geʿez” (1987) in the following way:
@@ -86,7 +88,7 @@ If you need to give a reference to a Biblical text from the Old Testament use th
 
 #### 1.  ፈጠጋር፡
 
- ፈጠጋር፡ TraCES en faṭagār n. pr. (place name) Marrassini 1993, 52:10 (ed.) Chron. Am. 7
+ፈጠጋር፡ TraCES en faṭagār n. pr. (place name) Marrassini 1993, 52:10 (ed.) Chron. Am. 7
 
 <http://betamasaheft.eu/Dillmann/lemma/Lad3dc79d474e4db2a5c5fd0fd9391783>
 
@@ -98,30 +100,53 @@ If you need to give a reference to a Biblical text from the Old Testament use th
 
 #### 3.  ዛር፡
 
- ዛር፡ TraCES en zār , ዘር፡ zar part of n. pr. (place name) vid. e.g. ብቁል፡ ዛር፡
+ዛር፡ TraCES en zār , ዘር፡ zar part of n. pr. (place name) vid. e.g. ብቁል፡ ዛር፡
 
- <http://betamasaheft.eu/Dillmann/lemma/Lad3a0f7a49cf4b92a1626200e954385c>
+<http://betamasaheft.eu/Dillmann/lemma/Lad3a0f7a49cf4b92a1626200e954385c>
 
 #### 4.  ርሡእ፡
 
 ርሡእ TraCES en rǝśuʾ subst. Pl. ርሡኣን፡ rǝśuʾān bejahrt, Greis ‘auch nach den Sawāsu durch ያረጅ፡ der gealterte erklärt (G.)’ Bezold 1905, xxiva; Kebr. Nag. 50,6 Bezold 1905, 54a l. 6; 67b l. 23; 87b l. 23; 88a l. 2; 115b l. 9 (ed.) L) ርሡእ፡ rǝśuʾ (Lt), ርሱእ፡rǝsuʾ (T), ርሱዕ፡rǝsuʿ (Lt) old, old man, advanced in age Leslau 1987, 475b
 
- <http://betamasaheft.eu/Dillmann/lemma/L807c7a0603ba4808b969b119f942987f>
+<http://betamasaheft.eu/Dillmann/lemma/L807c7a0603ba4808b969b119f942987f>
 
 #### 5.  ውድምዓላ፡
 
 ውድምዓላ TraCES en wǝdǝmʿālā n. pr. (personal name) ʻWedemʿ ālāʼ Marrassini 1993, 62:19 (ed.) Chron. Am. 40 vid. also ውድም፡, ዓላ፡
 
 <http://betamasaheft.eu/Dillmann/lemma/Ld8946627940e4e10a98eb22400959c95>
+
 #### 6. ጽልሑት፡
-TraCES en ṣǝlḥut subst., probably a type of plant, አንበረ፡ ሐሠረ፡ ወክርዳድ፡ ወጽልሑተ፡ ‘pose paglia, erbaccia e ṣelḥut’ Marrassini 2003, 91 (ed), Marrassini 2003, 32 (tr) (‘Qui ጽልሑት፡, «frode, perfidia» in Leslau 1987, 555, mentre qui occorrerebbe il nome di una erbaccia. Esiste ጽልሐት፡ «fuliggine, nerofumo» in Strelcyn 1968, 45, 59, 229 (am. ṭelat).’ Marrassini 2003, 32 n. 159)
+
+ጽልሑት፡ TraCES en ṣǝlḥut subst., probably a type of plant, አንበረ፡ ሐሠረ፡ ወክርዳድ፡ ወጽልሑተ፡ ‘pose paglia, erbaccia e ṣelḥut’ Marrassini 2003, 91 (ed), Marrassini 2003, 32 (tr) (‘Qui ጽልሑት፡, «frode, perfidia» in Leslau 1987, 555, mentre qui occorrerebbe il nome di una erbaccia. Esiste ጽልሐት፡ «fuliggine, nerofumo» in Strelcyn 1968, 45, 59, 229 (am. ṭelat).’ Marrassini 2003, 32 n. 159)
 
 <http://betamasaheft.eu/Dillmann/lemma/L98fe4ad37174422c969bc7b28673f28a>
+
 #### 7. ገዘወ፡ 
+
+ገዘወ TraCES en gazawa v. sth. like decay ወሶበ፡ ነጸሮ፡ አባ፡ እንጦንስ፡ ለአባ፡ ሳሙኤል፡ ከመ፡ ገዘወ፡ ወማሰነ፡ ኵሉ፡ ሥጋሁ፡ እምብዝኃ፡ ረኃብ፡ ወጽምእ፡ ‘Quand abbā Antoine vit que tout le corps d’abbā Sāmu’ēl était ... et corrompu par l’excès de la faim et de la soif’ Colin 1990, 14 l. 2-4 (ed.), Colin 1990, 11 l. 30-31 - 12 l. 1 (tr.) (‘Ce terme ... doit avoir un sens proche de
+celui de {vid.}ማሰነ፡ («être corrompu») qui le suit immédiatement’ Colin 1990, 11 n. 37)
+
 <http://betamasaheft.eu/Dillmann/?mode=none&q=sth.%20like&id=Laea1230a01554af78b05608b3f61b7c4>
+
 #### 8. ሐሴቦናዊ፡ 
+
+ሐሴቦናዊ TraCES en ḥasebonāwi adj. of Heshbon ?, እስመ፡ ክብር፡ ሐሴቦናዊ፡ ውእቱ፡ ‘car elles sont une gloire {ḥasebonāwi}’ Colin 2010, 144 (532) l. 35-36 (ed.); 145 (533) l. 38 (tr.) (‘L’adjectif (ሐሴቦናዊ፡) qui qualifie le mot «gloire» m’est
+inconnu.’ Colin 2010, 145 (533) n. 12).
+
 <http://betamasaheft.eu/Dillmann/lemma/Le019e8f29d984e7c9054afe3ca2b33b4>
-#### 9. ባቢል
+
+#### 9. በል
+
+TraCES en በል፡ bal v. 2SgM Imper. ‘come on!, well then!, so then!’ Kane 1990, 1096a, በሉ፡ ትፍኡ፡ ዘበላዕክሙ፡ ‘Su, sputate quel che avete mangiato’ Marrassini 2003, 86 (ed), Marrassini 2003, 30 (tr)
+ 
+<http://betamasaheft.eu/Dillmann/lemma/L3b4d830677ef46c0beaf9f1c172d2d24>
+
+#### 10. ባቢል
+
+TraCES en bābil subst., meaning unknown in the present context, ወይኩን፡ ሩጸትከ፡ ከማሁ፡ ዘእንበለ፡ ድምፅ፡ ወስርር፡ እምሥራቅ፡ እስከ፡ ምዕራብ፡ እምሰሜን፡ እስከ፡ ደቡብ፡ እምድር፡ እስከ፡ ባቢል፡ ነፋስ፡ ‘e la tua corsa sia come quello, senza rumore; vola dall’oriente, dal settentrione al meridione, dalla terra fino al vento bābil’ Marrassini 2003, 62 (ed), Marrassini 2003, 22 (tr); ሰሪሮ፡ ከመ፡ ንስር።
+ወዓዲመ፡ በሰረገላ፡ ባቢል፡ ነፋስ፡ ‘volando come un’aquila, e inoltre su un carro di vento bābil’ Marrassini 2003, 114 (ed), Marrassini 2003, 39 (tr)
+
 <http://betamasaheft.eu/Dillmann/lemma/L8c8302c9361e45d481c9f40321b2920b>
 
 ## **I.2.** **For personal and place names composed of two (or more) words**:
