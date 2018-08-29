@@ -106,7 +106,7 @@ If you need to give a reference to a Biblical text from the Old Testament use th
 
 #### 4.  ርሡእ፡
 
-ርሡእ TraCES en rǝśuʾ subst. Pl. ርሡኣን፡ rǝśuʾān bejahrt, Greis ‘auch nach den Sawāsu durch ያረጅ፡ der gealterte erklärt (G.)’ Bezold 1905, xxiva; Kebr. Nag. 50,6 Bezold 1905, 54a l. 6; 67b l. 23; 87b l. 23; 88a l. 2; 115b l. 9 (ed.) L) ርሡእ፡ rǝśuʾ (Lt), ርሱእ፡rǝsuʾ (T), ርሱዕ፡rǝsuʿ (Lt) old, old man, advanced in age Leslau 1987, 475b
+ርሡእ TraCES en rǝśuʾ subst. Pl. ርሡኣን፡ rǝśuʾān bejahrt, Greis ‘auch nach den Sawāsu durch ያረጅ፡ der gealterte erklärt (G.)’ Bezold 1905, xxiva; Kebr. Nag. 50,6 Bezold 1905, 54a l. 6; 67b l. 23; 87b l. 23; 88a l. 2; 115b l. 9 (ed.) L) ርሡእ፡ rǝśuʾ (Lt), ርሱእ፡ rǝsuʾ (T), ርሱዕ፡ rǝsuʿ (Lt) old, old man, advanced in age Leslau 1987, 475b
 
 <http://betamasaheft.eu/Dillmann/lemma/L807c7a0603ba4808b969b119f942987f>
 
@@ -118,33 +118,33 @@ If you need to give a reference to a Biblical text from the Old Testament use th
 
 #### 6. ጽልሑት፡
 
-ጽልሑት፡ TraCES en ṣǝlḥut subst., probably a type of plant, አንበረ፡ ሐሠረ፡ ወክርዳድ፡ ወጽልሑተ፡ ‘pose paglia, erbaccia e ṣelḥut’ Marrassini 2003, 91 (ed), Marrassini 2003, 32 (tr) (‘Qui ጽልሑት፡, «frode, perfidia» in Leslau 1987, 555, mentre qui occorrerebbe il nome di una erbaccia. Esiste ጽልሐት፡ «fuliggine, nerofumo» in Strelcyn 1968, 45, 59, 229 (am. ṭelat).’ Marrassini 2003, 32 n. 159)
+ጽልሑት፡ TraCES en ṣǝlḥut subst., probably a type of plant, አንበረ፡ ሐሠረ፡ ወክርዳድ፡ ወጽልሑተ፡ ‘_pose paglia, erbaccia e ṣelḥut_’ Marrassini 2003, 91 (ed), Marrassini 2003, 32 (tr) 
 
 <http://betamasaheft.eu/Dillmann/lemma/L98fe4ad37174422c969bc7b28673f28a>
 
 #### 7. ገዘወ፡ 
 
-ገዘወ TraCES en gazawa v. sth. like decay ወሶበ፡ ነጸሮ፡ አባ፡ እንጦንስ፡ ለአባ፡ ሳሙኤል፡ ከመ፡ ገዘወ፡ ወማሰነ፡ ኵሉ፡ ሥጋሁ፡ እምብዝኃ፡ ረኃብ፡ ወጽምእ፡ ‘Quand abbā Antoine vit que tout le corps d’abbā Sāmu’ēl était ... et corrompu par l’excès de la faim et de la soif’ Colin 1990, 14 l. 2-4 (ed.), Colin 1990, 11 l. 30-31 - 12 l. 1 (tr.) (‘Ce terme ... doit avoir un sens proche de
+ገዘወ TraCES en gazawa v. sth. like _decay_ ወሶበ፡ ነጸሮ፡ አባ፡ እንጦንስ፡ ለአባ፡ ሳሙኤል፡ ከመ፡ ገዘወ፡ ወማሰነ፡ ኵሉ፡ ሥጋሁ፡ እምብዝኃ፡ ረኃብ፡ ወጽምእ፡ ‘_Quand abbā Antoine vit que tout le corps d’abbā Sāmu’ēl était ... et corrompu par l’excès de la faim et de la soif_’ Colin 1990, 14 l. 2-4 (ed.), Colin 1990, 11 l. 30-31 - 12 l. 1 (tr.) (‘Ce terme ... doit avoir un sens proche de
 celui de {vid.}ማሰነ፡ («être corrompu») qui le suit immédiatement’ Colin 1990, 11 n. 37)
 
 <http://betamasaheft.eu/Dillmann/?mode=none&q=sth.%20like&id=Laea1230a01554af78b05608b3f61b7c4>
 
 #### 8. ሐሴቦናዊ፡ 
 
-ሐሴቦናዊ TraCES en _ḥasebonāwi_ adj. _of Heshbon_ ?, እስመ፡ ክብር፡ ሐሴቦናዊ፡ ውእቱ፡ ‘car elles sont une gloire {ḥasebonāwi}’ Colin 2010, 144 (532) l. 35-36 (ed.); 145 (533) l. 38 (tr.) (‘L’adjectif (ሐሴቦናዊ፡) qui qualifie le mot «gloire» m’est
+ሐሴቦናዊ TraCES en ḥasebonāwi adj. _of Heshbon_ ?, እስመ፡ ክብር፡ ሐሴቦናዊ፡ ውእቱ፡ ‘_car elles sont une gloire {ḥasebonāwi}_’ Colin 2010, 144 (532) l. 35-36 (ed.); 145 (533) l. 38 (tr.) (‘L’adjectif (ሐሴቦናዊ፡) qui qualifie le mot «gloire» m’est
 inconnu.’ Colin 2010, 145 (533) n. 12).
 
 <http://betamasaheft.eu/Dillmann/lemma/Le019e8f29d984e7c9054afe3ca2b33b4>
 
 #### 9. በል
 
-TraCES en በል፡ bal v. 2SgM Imper. ‘come on!, well then!, so then!’ Kane 1990, 1096a, በሉ፡ ትፍኡ፡ ዘበላዕክሙ፡ ‘Su, sputate quel che avete mangiato’ Marrassini 2003, 86 (ed), Marrassini 2003, 30 (tr)
+TraCES en በል፡ bal v. 2SgM Imper. ‘_come on!_, _well then!_, _so then!_’ Kane 1990, 1096a, በሉ፡ ትፍኡ፡ ዘበላዕክሙ፡ ‘S_u, sputate quel che avete mangiato_’ Marrassini 2003, 86 (ed), Marrassini 2003, 30 (tr)
  
 <http://betamasaheft.eu/Dillmann/lemma/L3b4d830677ef46c0beaf9f1c172d2d24>
 
 #### 10. ባቢል
 
-TraCES en bābil subst., meaning unknown in the present context, ወይኩን፡ ሩጸትከ፡ ከማሁ፡ ዘእንበለ፡ ድምፅ፡ ወስርር፡ እምሥራቅ፡ እስከ፡ ምዕራብ፡ እምሰሜን፡ እስከ፡ ደቡብ፡ እምድር፡ እስከ፡ ባቢል፡ ነፋስ፡ ‘e la tua corsa sia come quello, senza rumore; vola dall’oriente, dal settentrione al meridione, dalla terra fino al vento bābil’ Marrassini 2003, 62 (ed), Marrassini 2003, 22 (tr); 
+TraCES en bābil subst., meaning unknown in the present context, ወይኩን፡ ሩጸትከ፡ ከማሁ፡ ዘእንበለ፡ ድምፅ፡ ወስርር፡ እምሥራቅ፡ እስከ፡ ምዕራብ፡ እምሰሜን፡ እስከ፡ ደቡብ፡ እምድር፡ እስከ፡ ባቢል፡ ነፋስ፡ ‘_e la tua corsa sia come quello, senza rumore; vola dall’oriente, dal settentrione al meridione, dalla terra fino al vento bābil_’ Marrassini 2003, 62 (ed), Marrassini 2003, 22 (tr); 
 
 <http://betamasaheft.eu/Dillmann/lemma/L8c8302c9361e45d481c9f40321b2920b>
 
