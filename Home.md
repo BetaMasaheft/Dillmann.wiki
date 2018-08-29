@@ -206,13 +206,13 @@ Add a new “Meaning” to Dillmann when, for instance:
 
 1.     you find a word with a different or new meaning/use (see below ex. 10), new PoS (see ex. 11), alternative forms, etc.
 
-2. if Dillmann does not provide elements like: transcription, PoS (especially for personal and place names), etc.
+2. if Dillmann does not provide components like: transcription, PoS (especially for personal and place names), etc.
 
 3.  if you want to give a cross-reference to other lemmata
 
 4.  in general, if you want to write any kind of comment with additional information (see ex. 12).
 
-N.B. Write the transliteration of the word as the first element, followed (in case) by the alternative forms, PoS, Morphological Information,Translation, Bibliography, Reference (see above I.1., a-g \#).
+N.B. Write the transliteration of the word as the first component, followed (in case) by the alternative forms, PoS, Morphological Information,Translation, Bibliography, Reference (see above I.1., a-g \#).
 
 Don’t assign any part of speech, if Dillmann already provides it in the Dillmann Source.
 
@@ -220,13 +220,13 @@ Don’t assign any part of speech, if Dillmann already provides it in the Dillma
 
 #### 10. መምህር፡
 
- መምህር part. (Dillmann 1857 § 114,a) 1) doctor , magister , praeceptor : መምህረ፡ ሕግ፡ νομοθέτης Ps. 9,21; Ps. 83,7; καθηγητής Matth. 23,8; Matth. 23,10; διδάσκαλος Joh. 3,2; Rom. 2,20; Act. 5,34; 1 Cor. 12,28; Eph. 4,11; Hebr. 5,12; 1 Tim. 2,7; 2 Tim. 1,11; Jac. 3,1; ἐξηγητής Prov. 29,18; ሐዋርያት፡ እሙንቱ፡ መምህራኒክሙ፡ ለትእዛዘ፡ ክርስቶስ፡ II Const. Ap. 4; Did. creberrime; መምህራነ፡ ቤተ፡ ክርስቲያን፡ Patres ecclesiae Sx. Hed. 24; al. Fem. መምህርት፡ Sx. Haml. 25. 2) Titulus honorificus est (tamquam doctor , magister ), ex. gr. priorum monasteriis praepositorum, Lud. Pariter መምህርት፡ fem. 1 Reg. 4,14 titulus matronae esse videtur. TraCES en mamhǝr subst. 1) teacher , instructor , master , head 2) a title used for addressing a teacher 3) ‘ mämhǝr or teacher of a monk is, as a rule, the abbot of the monastery who gives monastic habit when a novice becomes a monk. The monk is däqiq {vid. ደቂቅ፡} or “(spiritual) child” or disciple of the abbot from whom he receives the habit and whom he would call “father”.’ Getatchew Haile 2011, 6 n. 29
+መምህር part. (Dillmann 1857 § 114,a) 1) doctor , magister , praeceptor : መምህረ፡ ሕግ፡ νομοθέτης Ps. 9,21; Ps. 83,7; καθηγητής Matth. 23,8; Matth. 23,10; διδάσκαλος Joh. 3,2; Rom. 2,20; Act. 5,34; 1 Cor. 12,28; Eph. 4,11; Hebr. 5,12; 1 Tim. 2,7; 2 Tim. 1,11; Jac. 3,1; ἐξηγητής Prov. 29,18; ሐዋርያት፡ እሙንቱ፡ መምህራኒክሙ፡ ለትእዛዘ፡ ክርስቶስ፡ II Const. Ap. 4; Did. creberrime; መምህራነ፡ ቤተ፡ ክርስቲያን፡ Patres ecclesiae Sx. Hed. 24; al. Fem. መምህርት፡ Sx. Haml. 25. 2) Titulus honorificus est (tamquam doctor , magister ), ex. gr. priorum monasteriis praepositorum, Lud. Pariter መምህርት፡ fem. 1 Reg. 4,14 titulus matronae esse videtur. TraCES en mamhǝr subst. 1) teacher , instructor , master , head 2) a title used for addressing a teacher 3) ‘ mämhǝr or teacher of a monk is, as a rule, the abbot of the monastery who gives monastic habit when a novice becomes a monk. The monk is däqiq {vid. ደቂቅ፡} or “(spiritual) child” or disciple of the abbot from whom he receives the habit and whom he would call “father”.’ Getatchew Haile 2011, 6 n. 29
 
  <http://betamasaheft.eu/Dillmann/lemma/L288abc0dfba9438d9452055aca6b437b>
 
 #### 11. ዳሞት፡
 
- ዳሞት፡ Damoth, provincia Aeth. TraCES en dāmot 1) n. pr. (place name) Marrassini 1993, 52:8 (ed.) Chron. Am. 6 2) n. pr. (name of regiment) Marrassini 1993, 68:1 (ed.) Chron. Am. 51
+ዳሞት፡ Damoth, provincia Aeth. TraCES en dāmot 1) n. pr. (place name) Marrassini 1993, 52:8 (ed.) Chron. Am. 6 2) n. pr. (name of regiment) Marrassini 1993, 68:1 (ed.) Chron. Am. 51
 
  <http://betamasaheft.eu/Dillmann/lemma/L69990608328f46608ee1137a4a533890>
 
