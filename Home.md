@@ -131,7 +131,7 @@ celui de {vid.}ማሰነ፡ («être corrompu») qui le suit immédiatement’ C
 
 #### 8. ሐሴቦናዊ፡ 
 
-ሐሴቦናዊ TraCES en ḥasebonāwi adj. of Heshbon ?, እስመ፡ ክብር፡ ሐሴቦናዊ፡ ውእቱ፡ ‘car elles sont une gloire {ḥasebonāwi}’ Colin 2010, 144 (532) l. 35-36 (ed.); 145 (533) l. 38 (tr.) (‘L’adjectif (ሐሴቦናዊ፡) qui qualifie le mot «gloire» m’est
+ሐሴቦናዊ TraCES en _ḥasebonāwi_ adj. _of Heshbon_ ?, እስመ፡ ክብር፡ ሐሴቦናዊ፡ ውእቱ፡ ‘car elles sont une gloire {ḥasebonāwi}’ Colin 2010, 144 (532) l. 35-36 (ed.); 145 (533) l. 38 (tr.) (‘L’adjectif (ሐሴቦናዊ፡) qui qualifie le mot «gloire» m’est
 inconnu.’ Colin 2010, 145 (533) n. 12).
 
 <http://betamasaheft.eu/Dillmann/lemma/Le019e8f29d984e7c9054afe3ca2b33b4>
@@ -144,8 +144,7 @@ TraCES en በል፡ bal v. 2SgM Imper. ‘come on!, well then!, so then!’ Kane
 
 #### 10. ባቢል
 
-TraCES en bābil subst., meaning unknown in the present context, ወይኩን፡ ሩጸትከ፡ ከማሁ፡ ዘእንበለ፡ ድምፅ፡ ወስርር፡ እምሥራቅ፡ እስከ፡ ምዕራብ፡ እምሰሜን፡ እስከ፡ ደቡብ፡ እምድር፡ እስከ፡ ባቢል፡ ነፋስ፡ ‘e la tua corsa sia come quello, senza rumore; vola dall’oriente, dal settentrione al meridione, dalla terra fino al vento bābil’ Marrassini 2003, 62 (ed), Marrassini 2003, 22 (tr); ሰሪሮ፡ ከመ፡ ንስር።
-ወዓዲመ፡ በሰረገላ፡ ባቢል፡ ነፋስ፡ ‘volando come un’aquila, e inoltre su un carro di vento bābil’ Marrassini 2003, 114 (ed), Marrassini 2003, 39 (tr)
+TraCES en bābil subst., meaning unknown in the present context, ወይኩን፡ ሩጸትከ፡ ከማሁ፡ ዘእንበለ፡ ድምፅ፡ ወስርር፡ እምሥራቅ፡ እስከ፡ ምዕራብ፡ እምሰሜን፡ እስከ፡ ደቡብ፡ እምድር፡ እስከ፡ ባቢል፡ ነፋስ፡ ‘e la tua corsa sia come quello, senza rumore; vola dall’oriente, dal settentrione al meridione, dalla terra fino al vento bābil’ Marrassini 2003, 62 (ed), Marrassini 2003, 22 (tr); 
 
 <http://betamasaheft.eu/Dillmann/lemma/L8c8302c9361e45d481c9f40321b2920b>
 
