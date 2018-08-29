@@ -39,10 +39,12 @@ The translation is optional (but very much welcome) and can be given in more the
 The English translation should precede any other translations. Attribute the translation to the author/editior of the source material by putting it within ‘…’. The signs are placed outside the pointy brackets, e.g. ‘>it>bello>’.
 
 In case you or the author/editor of the source are not certain about the translation of a lemma you can hedge it by adding the following expressions: ‘(most) probably’ (ex. 6), ‘sth like’ (ex. 7), ‘?’ (ex. 8). Give a comma after ‘?’ to make it clear that it belongs to the translation. Note that the hedges are placed outside the symbols of translation. 
-If your translation is taken from a specific source, provide the bibliography (ex. 9)
+
+If your translation is taken from a specific source, provide the bibliography (ex. 9).
+ 
 If you don't know the meaning of the word, say ‘meaning unknown’, ‘meaning unknown in the present context’ (ex. 10). These expressions should be separated from the preceding and the following string by a comma. 
 
-Translations copied from other dictionaries should be written at the end, after all other information about the lemma. You may also use ; to separate it from the main part. A translation taken from Leslau's “Comparative dictionary of Geʿez” is to be given as follows:
+Translations copied from other dictionaries should be written at the end, after all other information about the lemma. You may also use (;) to separate it from the main part. A translation taken from Leslau's “Comparative dictionary of Geʿez” is to be given as follows:
 
 ##### **Leslau's dictionary.**
  Copy the translation given by Leslau's “Comparative dictionary of Geʿez” (1987) in the following way:
@@ -61,9 +63,8 @@ Translations copied from other dictionaries should be written at the end, after 
 
 The Bibliography contains the title of the source used (tag from Zotero Library) with the page number, line, column (if applicable), etc.
 
-Information about Bibliography is, partly, already present in the guidelines (see “Bibliography”). Here, concerning the indication of the pages, it is said to use the syntax “\[page, 50:3; 51:3-4; 52:6\]bm:…” , in which: the number of the page is given after the comma and the number of the line after the colon; for a range of lines (e.g., when a word starts on a line and ends on the following one) it hyphen is used; a sequence of citation range (different lines on the same page or different pages of the edition where the word is attested) is separated with the semicolumn. After the bm: write the title of the source which must be a unique Tag from Zotero Library.
+Information about Bibliography is, partly, already present in the guidelines (see “Bibliography”). Write down the page number “\[p., 50 l. 3; 51 l. 3-4; 52 l. 6\]bm:…” and the line (but only if it is provided by the editor/author). The line is given after the abbreviation “l.”. Alternativelly, you can use a colon after the page number to indicate the line “\[page, 50:3; 51:3-4; 52:6\]bm:…”; for a range of lines (e.g., when a word starts on a line and ends on the following one) it hyphen is used; a sequence of citation range (different lines on the same page or different pages of the edition where the word is attested) is separated with a semicolon. After the bm: write the title of the source which must be a unique Tag from Zotero Library.
 
- N.B. The syntax above \[page, 50:3; 51:3-4; 52:6\] is used for editions (like “Marrassini1993AmdaSeyon”) where the text edited, as well as the translation, is written only on one column. In case of editions where the text is written with another structure, as e.g. in two columns, the syntax should be different. See, for instance, the syntax used for the edition Bezold 1905, \[page,15a l. 7 (ed.)\], where it is given also the indication of the column “a” or “b” and for the line is used “l.” (see ex. 4).
 If footnotes are assigned to each chapter and start anew, refer to them in the following way: 5/1 (e.g., footnote of chapter 5 number 1). 
 
 To specify whether a lemma (or a passage) is from the edited text or from the translation, write in the syntax “(ed.)” (for the text) and  “(tr.)” (for the translation) after the page and line number; e.g.: “[Bezold 1905, 12
@@ -73,10 +74,10 @@ To specify whether a lemma (or a passage) is from the edited text or from the tr
 Abbreviation of the text with the sentence or chapter number etc., where the word occurs.
 
 ### Comment
-A **comment** referring to the lemma, given in a footnote of the source, should be copied immediately after all basic information about the lemma. Write the comment between round brackets (…) and within single quotation marks, ‘….’. Provide a neccessary bibliography.
+A **comment** referring to the lemma, given in a footnote of the source, should be copied immediately after all basic information about the lemma. Write the comment between round brackets (…) and within single quotation marks, ‘….’. Provide the neccessary bibliography.
 
 ### Quotation
-To signal a quoted word or phrase , use  ‘….’; for quotation within the quotation use “…”. If you want to add your own remark within any quotation put it within curly brackets {…}.
+To signal a quoted word or phrase use  ‘….’; for quotation within the quotation use “…”. If you want to add your own remark within any quotation put it within curly brackets {…}.
 
 ### Cross-reference
 For a cross-reference to another lemma in Dillmann, use “**vid**.” + **lemma in fidal** (see exs. 3, 5); if needed, write other words, such as “e.g.” and “also”, between “vid.” and the lemma: “vid. e.g. ገብረ፡ መስቀል፡”.
