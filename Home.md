@@ -32,7 +32,7 @@ Specific cases:
 -   For an “**adv.**” (= “adverbium”), you can specify if it is an “Interrogative Adverb”, as it is done in the TraCES annotation (see Tagset).
 
 #### d)  (In case) **Morphological information**
-Some morphological information can be provided for a lemma (for the abbreviations see table ?? in the Guidelines). For instance, for a  “**subst.”**, you can, just after it, give information such as: “Acc.” (accusative case) “fem.” (feminine) “Pl.” (plural) etc. To give the plural form of the lemma, write it in fidal in the plural form and transliterate it (see ex. 4).
+For a lemma, if necessary, you can provide more detailed morphological information (for the abbreviations see table ?? in the Guidelines). For instance, for a  “**subst.”**, you can, just after it, give information such as: “Acc.” (accusative case) “fem.” (feminine) “Pl.” (plural) etc. To give the plural form of the lemma, write it in fidal in the plural form and transliterate it (see ex. 4).
 
 #### e)  (In case) **Translation**
 The translation is optional (but very much welcome) and can be given in more then one language: e.g. an English translation and a translation as it occurs in the edition used (ex. 5). You may also report translations given by other dictionaries.
