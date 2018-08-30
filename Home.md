@@ -54,7 +54,7 @@ Translations copied from other dictionaries should be written at the end, after 
     &lt;L&lt;… &gt;L&gt;. The information will be displayed as “**L**) …. ”
     (see ex. 4).
 
--   First write the lemma in fidal and then transliterate it.
+-   First write the lemma in fidal and then transliterate it. Copy the translation(s) but without the single quotation marks that Leslau uses.
 
 -   In the Bibliography (tag from Zotero Library) provide a page number and a column (a, b):
    [Leslau 1987, 471**a**](https://www.zotero.org/groups/ethiostudies/items/tag/bm:leslau1987dic).
