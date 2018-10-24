@@ -88,52 +88,52 @@ If you need to give a reference to a Biblical text from the Old Testament use th
 
 ### Examples 1-5 (copied from pdf and with a link):
 
-#### 1.  ፈጠጋር፡
+#### 1.  ፈጠጋር
 
-ፈጠጋር፡ TraCES en faṭagār n. pr. (place name) Marrassini 1993, 52:10 (ed.) Chron. Am. 7
+TraCES en faṭagār n. pr. (place name) Marrassini 1993, 52:10 (ed.) Chron. Am. 7
 
 <http://betamasaheft.eu/Dillmann/lemma/Lad3dc79d474e4db2a5c5fd0fd9391783>
 
-#### 2.  ሰብረዲን፡
+#### 2.  ሰብረዲን
 
-ሰብረዲን፡ TraCES en sabraddin n. pr. (personal name) e.g. Sabraddin, 11th sultan of the Walasmaʿ dynasty (cf. Marrassini 1993, 51 n.10), Marrassini 1993, 50:15 (ed.); 60:17 (ed.) Chron. Am. 4 Chron. Am. 30
+TraCES en sabraddin n. pr. (personal name) e.g. Sabraddin, 11th sultan of the Walasmaʿ dynasty (cf. Marrassini 1993, 51 n.10), Marrassini 1993, 50:15 (ed.); 60:17 (ed.) Chron. Am. 4 Chron. Am. 30
 
 <http://betamasaheft.eu/Dillmann/lemma/L8f3b3a5db6dd440499eb50fd0cedf052>
 
-#### 3.  ዛር፡
+#### 3.  ዛር
 
-ዛር፡ TraCES en zār , ዘር፡ zar part of n. pr. (place name) vid. e.g. ብቁል፡ ዛር፡
+TraCES en zār , ዘር፡ zar part of n. pr. (place name) vid. e.g. ብቁል፡ ዛር፡
 
 <http://betamasaheft.eu/Dillmann/lemma/Lad3a0f7a49cf4b92a1626200e954385c>
 
-#### 4.  ርሡእ፡
+#### 4.  ርሡእ
 
-ርሡእ TraCES en rǝśuʾ subst. Pl. ርሡኣን፡ rǝśuʾān bejahrt, Greis ‘auch nach den Sawāsu durch ያረጅ፡ der gealterte erklärt (G.)’ Bezold 1905, xxiva; Kebr. Nag. 50,6 Bezold 1905, 54a l. 6; 67b l. 23; 87b l. 23; 88a l. 2; 115b l. 9 (ed.) L) ርሡእ፡ rǝśuʾ (Lt), ርሱእ፡ rǝsuʾ (T), ርሱዕ፡ rǝsuʿ (Lt) old, old man, advanced in age Leslau 1987, 475b
+TraCES en rǝśuʾ subst. Pl. ርሡኣን፡ rǝśuʾān bejahrt, Greis ‘auch nach den Sawāsu durch ያረጅ፡ der gealterte erklärt (G.)’ Bezold 1905, xxiva; Kebr. Nag. 50,6 Bezold 1905, 54a l. 6; 67b l. 23; 87b l. 23; 88a l. 2; 115b l. 9 (ed.) L) ርሡእ፡ rǝśuʾ (Lt), ርሱእ፡ rǝsuʾ (T), ርሱዕ፡ rǝsuʿ (Lt) old, old man, advanced in age Leslau 1987, 475b
 
 <http://betamasaheft.eu/Dillmann/lemma/L807c7a0603ba4808b969b119f942987f>
 
-#### 5.  ውድምዓላ፡
+#### 5.  ውድምዓላ
 
-ውድምዓላ TraCES en wǝdǝmʿālā n. pr. (personal name) ʻWedemʿ ālāʼ Marrassini 1993, 62:19 (ed.) Chron. Am. 40 vid. also ውድም፡, ዓላ፡
+TraCES en wǝdǝmʿālā n. pr. (personal name) ʻWedemʿ ālāʼ Marrassini 1993, 62:19 (ed.) Chron. Am. 40 vid. also ውድም፡, ዓላ፡
 
 <http://betamasaheft.eu/Dillmann/lemma/Ld8946627940e4e10a98eb22400959c95>
 
-#### 6. ጽልሑት፡
+#### 6. ጽልሑት
 
-ጽልሑት፡ TraCES en ṣǝlḥut subst., probably a type of plant, አንበረ፡ ሐሠረ፡ ወክርዳድ፡ ወጽልሑተ፡ ‘_pose paglia, erbaccia e ṣelḥut_’ Marrassini 2003, 91 (ed), Marrassini 2003, 32 (tr) 
+TraCES en ṣǝlḥut subst., probably a type of plant, አንበረ፡ ሐሠረ፡ ወክርዳድ፡ ወጽልሑተ፡ ‘_pose paglia, erbaccia e ṣelḥut_’ Marrassini 2003, 91 (ed), Marrassini 2003, 32 (tr) 
 
 <http://betamasaheft.eu/Dillmann/lemma/L98fe4ad37174422c969bc7b28673f28a>
 
-#### 7. ገዘወ፡ 
+#### 7. ገዘወ 
 
-ገዘወ TraCES en gazawa v. sth. like _decay_ ወሶበ፡ ነጸሮ፡ አባ፡ እንጦንስ፡ ለአባ፡ ሳሙኤል፡ ከመ፡ ገዘወ፡ ወማሰነ፡ ኵሉ፡ ሥጋሁ፡ እምብዝኃ፡ ረኃብ፡ ወጽምእ፡ ‘_Quand abbā Antoine vit que tout le corps d’abbā Sāmu’ēl était ... et corrompu par l’excès de la faim et de la soif_’ Colin 1990, 14 l. 2-4 (ed.), Colin 1990, 11 l. 30-31 - 12 l. 1 (tr.) (‘Ce terme ... doit avoir un sens proche de
+TraCES en gazawa v. sth. like _decay_ ወሶበ፡ ነጸሮ፡ አባ፡ እንጦንስ፡ ለአባ፡ ሳሙኤል፡ ከመ፡ ገዘወ፡ ወማሰነ፡ ኵሉ፡ ሥጋሁ፡ እምብዝኃ፡ ረኃብ፡ ወጽምእ፡ ‘_Quand abbā Antoine vit que tout le corps d’abbā Sāmu’ēl était ... et corrompu par l’excès de la faim et de la soif_’ Colin 1990, 14 l. 2-4 (ed.), Colin 1990, 11 l. 30-31 - 12 l. 1 (tr.) (‘Ce terme ... doit avoir un sens proche de
 celui de {vid.}ማሰነ፡ («être corrompu») qui le suit immédiatement’ Colin 1990, 11 n. 37)
 
 <http://betamasaheft.eu/Dillmann/?mode=none&q=sth.%20like&id=Laea1230a01554af78b05608b3f61b7c4>
 
-#### 8. ሐሴቦናዊ፡ 
+#### 8. ሐሴቦናዊ 
 
-ሐሴቦናዊ TraCES en ḥasebonāwi adj. _of Heshbon_ ?, እስመ፡ ክብር፡ ሐሴቦናዊ፡ ውእቱ፡ ‘_car elles sont une gloire {ḥasebonāwi}_’ Colin 2010, 144 (532) l. 35-36 (ed.); 145 (533) l. 38 (tr.) (‘L’adjectif (ሐሴቦናዊ፡) qui qualifie le mot «gloire» m’est
+TraCES en ḥasebonāwi adj. _of Heshbon_ ?, እስመ፡ ክብር፡ ሐሴቦናዊ፡ ውእቱ፡ ‘_car elles sont une gloire {ḥasebonāwi}_’ Colin 2010, 144 (532) l. 35-36 (ed.); 145 (533) l. 38 (tr.) (‘L’adjectif (ሐሴቦናዊ፡) qui qualifie le mot «gloire» m’est
 inconnu.’ Colin 2010, 145 (533) n. 12).
 
 <http://betamasaheft.eu/Dillmann/lemma/Le019e8f29d984e7c9054afe3ca2b33b4>
@@ -158,9 +158,9 @@ As lemma write all the components. Write the two dots ፡ only between the words
 In the entry provide all information extracted from the text:
 **transcription**, (in case) **alternative variants**, **part of speech**, (in case) **morphological information**, (in case) **translation**, (in case) **a specific example of a person (or a place)** with that name trasliterated with first letter in capital,  **Bibliography** and **Reference**.
 
-#### 6. ገብረ፡ መስቀል፡
+#### 6. ገብረ፡ መስቀል
 
- ገብረ፡ መስቀል፡ TraCES en gabra masqal n. pr. (personal name) e.g. Gabra  Masqal, regnal name of ዓምደ፡ ጽዮን፡ ʿĀmda Ṣǝyon (king of Ethiopia 1314-1344), Marrassini 1993, 51:4 (ed.) Chron. Am. 1 vid. ገብር፡, መስቀል፡
+TraCES en gabra masqal n. pr. (personal name) e.g. Gabra  Masqal, regnal name of ዓምደ፡ ጽዮን፡ ʿĀmda Ṣǝyon (king of Ethiopia 1314-1344), Marrassini 1993, 51:4 (ed.) Chron. Am. 1 vid. ገብር፡, መስቀል፡
 
 <http://betamasaheft.eu/Dillmann/lemma/L9db555b4672341b0a6ca4932ea56d8c4>
 
@@ -168,13 +168,13 @@ If one of the components of the composit Lemma already exists in Dillmann, give,
 
 Under the already existing lemma, add a new Source for TraCES and write there a cross reference to the new Lemma (represented by the whole composit word). Within the entry, after the transliteration of the lemma (not present in Dillmann), write “**part of n. pr. (personal name)**” and give the cross-reference by writing: “vid.” + New Lemma or “vid.” + e.g. New Lemma.
 
-#### 7. ገብር፡
+#### 7. ገብር
 
 TraCES en gabr part of n. pr. (personal name) vid. e.g. ገብረ፡ መስቀል፡
 
 <http://betamasaheft.eu/Dillmann/lemma/La1dde44e977e4102ad0073db0a0588c4>
 
-#### 8. መስቀል፡
+#### 8. መስቀል
 
 TraCES en masqal part of n. pr. (personal name) vid. e.g. ገብረ፡ መስቀል፡
 
@@ -186,7 +186,7 @@ If the components are in the construct state, don’t create a new unique lemma 
 
 If one of the components of the construct state is already in Dillmann, add a new TraCES Source underneath; if none of them exists in Dillmann, creat a new lemma for each component.
 
- #### 9. ጸሐፈ፡ላም፡
+ #### 9. ጸሐፈ፡ላም
 
  For **ጸሐፈ፡[ላም፡](http://betamasaheft.eu/search.html?query=%E1%88%8B%E1%88%9D%E1%8D%A1)** ṣaḥafa lām, we have the information on it under ጸሐፍ፡ (already a Dillmann entry) and under [ላም፡](http://betamasaheft.eu/search.html?query=%E1%88%8B%E1%88%9D%E1%8D%A1) (new Lemma from TraCES):
 
@@ -195,7 +195,7 @@ If one of the components of the construct state is already in Dillmann, add a ne
 
  <http://betamasaheft.eu/Dillmann/lemma/L82f8368a39ef42c4b32a76018f63e341>
 
-**ላም፡** TraCES en lām subst. ጸሐፈ፡ ላም፡ ṣaḥafa lām (role name) Marrassini 1993, 52:16 (ed.); 52:17 (ed.) Chron. Am. 11 vid. also ጸሐፍ፡
+**ላም** TraCES en lām subst. ጸሐፈ፡ ላም፡ ṣaḥafa lām (role name) Marrassini 1993, 52:16 (ed.); 52:17 (ed.) Chron. Am. 11 vid. also ጸሐፍ፡
 
  <http://betamasaheft.eu/Dillmann/lemma/Lc711c52780b9499ca93e01c724911bee>
 
@@ -219,19 +219,19 @@ Don’t assign any part of speech, if Dillmann already provides it in the Dillma
 
 ### Examples 10-12 (pdf and links):
 
-#### 10. መምህር፡
+#### 10. መምህር
 
-መምህር part. (Dillmann 1857 § 114,a) 1) doctor , magister , praeceptor : መምህረ፡ ሕግ፡ νομοθέτης Ps. 9,21; Ps. 83,7; καθηγητής Matth. 23,8; Matth. 23,10; διδάσκαλος Joh. 3,2; Rom. 2,20; Act. 5,34; 1 Cor. 12,28; Eph. 4,11; Hebr. 5,12; 1 Tim. 2,7; 2 Tim. 1,11; Jac. 3,1; ἐξηγητής Prov. 29,18; ሐዋርያት፡ እሙንቱ፡ መምህራኒክሙ፡ ለትእዛዘ፡ ክርስቶስ፡ II Const. Ap. 4; Did. creberrime; መምህራነ፡ ቤተ፡ ክርስቲያን፡ Patres ecclesiae Sx. Hed. 24; al. Fem. መምህርት፡ Sx. Haml. 25. 2) Titulus honorificus est (tamquam doctor , magister ), ex. gr. priorum monasteriis praepositorum, Lud. Pariter መምህርት፡ fem. 1 Reg. 4,14 titulus matronae esse videtur. TraCES en mamhǝr subst. 1) teacher , instructor , master , head 2) a title used for addressing a teacher 3) ‘ mämhǝr or teacher of a monk is, as a rule, the abbot of the monastery who gives monastic habit when a novice becomes a monk. The monk is däqiq {vid. ደቂቅ፡} or “(spiritual) child” or disciple of the abbot from whom he receives the habit and whom he would call “father”.’ Getatchew Haile 2011, 6 n. 29
+part. (Dillmann 1857 § 114,a) 1) doctor , magister , praeceptor : መምህረ፡ ሕግ፡ νομοθέτης Ps. 9,21; Ps. 83,7; καθηγητής Matth. 23,8; Matth. 23,10; διδάσκαλος Joh. 3,2; Rom. 2,20; Act. 5,34; 1 Cor. 12,28; Eph. 4,11; Hebr. 5,12; 1 Tim. 2,7; 2 Tim. 1,11; Jac. 3,1; ἐξηγητής Prov. 29,18; ሐዋርያት፡ እሙንቱ፡ መምህራኒክሙ፡ ለትእዛዘ፡ ክርስቶስ፡ II Const. Ap. 4; Did. creberrime; መምህራነ፡ ቤተ፡ ክርስቲያን፡ Patres ecclesiae Sx. Hed. 24; al. Fem. መምህርት፡ Sx. Haml. 25. 2) Titulus honorificus est (tamquam doctor , magister ), ex. gr. priorum monasteriis praepositorum, Lud. Pariter መምህርት፡ fem. 1 Reg. 4,14 titulus matronae esse videtur. TraCES en mamhǝr subst. 1) teacher , instructor , master , head 2) a title used for addressing a teacher 3) ‘ mämhǝr or teacher of a monk is, as a rule, the abbot of the monastery who gives monastic habit when a novice becomes a monk. The monk is däqiq {vid. ደቂቅ፡} or “(spiritual) child” or disciple of the abbot from whom he receives the habit and whom he would call “father”.’ Getatchew Haile 2011, 6 n. 29
 
  <http://betamasaheft.eu/Dillmann/lemma/L288abc0dfba9438d9452055aca6b437b>
 
-#### 11. ዳሞት፡
+#### 11. ዳሞት
 
-ዳሞት፡ Damoth, provincia Aeth. TraCES en dāmot 1) n. pr. (place name) Marrassini 1993, 52:8 (ed.) Chron. Am. 6 2) n. pr. (name of regiment) Marrassini 1993, 68:1 (ed.) Chron. Am. 51
+ዳሞት Damoth, provincia Aeth. TraCES en dāmot 1) n. pr. (place name) Marrassini 1993, 52:8 (ed.) Chron. Am. 6 2) n. pr. (name of regiment) Marrassini 1993, 68:1 (ed.) Chron. Am. 51
 
  <http://betamasaheft.eu/Dillmann/lemma/L69990608328f46608ee1137a4a533890>
 
-#### 12. ኅንባዝ፡
+#### 12. ኅንባዝ
 
  ንባዝ subst. , m. , tormenti vel equulei genus, instrumentum quo corpus torquetur : አዘዘ፡ ከመ፡ ያዕርግዎሙ፡ መልዕልተ፡ ኅንባዝ፡ እስከ፡ ይውሕዝ፡ ደሞሙ፡ ዲበ፡ ምድር፡ Sx. Mij. 18; አዘዘ፡ ያዕርግዎ፡ መልዕልተ፡ ሕንባዝ፡ ወየዐጽርዎ፡ ሥጋሁ፡ እስከ፡ ውሕዘ፡ ደሙ፡ ከመ፡ ማይ፡ Sx. Genb. 19; አዘዘ፡ ይስቅልዎ፡ ዲበ፡ ኅንባዝ፡ ወየዐጽርዎ፡ በመንኰራኵረ፡ እሳት፡ ዘኀጺን፡ Sx. Sen. 4; angelus ሰበሮ፡ ለኅንባዝ፡ Sx. Sen. 5. TraCES en Dillmann (and same goes for Leslau) does not seem to notice that this word which designates a torture instrument comes from the Arabic بازاله .Without the Arabic dual ending, obviously. The meaning of the word is very obscure and it is certainly not Arabic, but probably Persian. It is normally translated by modern editors as “breaking-wheel,” but I am not sure it’s the right meaning. بازاله is very common in Arabic translations of Coptic martyrdoms, in which it translates an equally difficult GrecoCoptic word, ἑρμητάριον, usually rendered as “torture-bed” (here again the translation is speculative).
 
