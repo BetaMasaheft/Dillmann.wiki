@@ -227,12 +227,12 @@ part. (Dillmann 1857 § 114,a) 1) doctor , magister , praeceptor : መምህረ�
 
 #### 11. ዳሞት
 
-ዳሞት Damoth, provincia Aeth. TraCES en dāmot 1) n. pr. (place name) Marrassini 1993, 52:8 (ed.) Chron. Am. 6 2) n. pr. (name of regiment) Marrassini 1993, 68:1 (ed.) Chron. Am. 51
+Damoth, provincia Aeth. TraCES en dāmot 1) n. pr. (place name) Marrassini 1993, 52:8 (ed.) Chron. Am. 6 2) n. pr. (name of regiment) Marrassini 1993, 68:1 (ed.) Chron. Am. 51
 
  <http://betamasaheft.eu/Dillmann/lemma/L69990608328f46608ee1137a4a533890>
 
 #### 12. ኅንባዝ
 
- ንባዝ subst. , m. , tormenti vel equulei genus, instrumentum quo corpus torquetur : አዘዘ፡ ከመ፡ ያዕርግዎሙ፡ መልዕልተ፡ ኅንባዝ፡ እስከ፡ ይውሕዝ፡ ደሞሙ፡ ዲበ፡ ምድር፡ Sx. Mij. 18; አዘዘ፡ ያዕርግዎ፡ መልዕልተ፡ ሕንባዝ፡ ወየዐጽርዎ፡ ሥጋሁ፡ እስከ፡ ውሕዘ፡ ደሙ፡ ከመ፡ ማይ፡ Sx. Genb. 19; አዘዘ፡ ይስቅልዎ፡ ዲበ፡ ኅንባዝ፡ ወየዐጽርዎ፡ በመንኰራኵረ፡ እሳት፡ ዘኀጺን፡ Sx. Sen. 4; angelus ሰበሮ፡ ለኅንባዝ፡ Sx. Sen. 5. TraCES en Dillmann (and same goes for Leslau) does not seem to notice that this word which designates a torture instrument comes from the Arabic بازاله .Without the Arabic dual ending, obviously. The meaning of the word is very obscure and it is certainly not Arabic, but probably Persian. It is normally translated by modern editors as “breaking-wheel,” but I am not sure it’s the right meaning. بازاله is very common in Arabic translations of Coptic martyrdoms, in which it translates an equally difficult GrecoCoptic word, ἑρμητάριον, usually rendered as “torture-bed” (here again the translation is speculative).
+subst. , m. , tormenti vel equulei genus, instrumentum quo corpus torquetur : አዘዘ፡ ከመ፡ ያዕርግዎሙ፡ መልዕልተ፡ ኅንባዝ፡ እስከ፡ ይውሕዝ፡ ደሞሙ፡ ዲበ፡ ምድር፡ Sx. Mij. 18; አዘዘ፡ ያዕርግዎ፡ መልዕልተ፡ ሕንባዝ፡ ወየዐጽርዎ፡ ሥጋሁ፡ እስከ፡ ውሕዘ፡ ደሙ፡ ከመ፡ ማይ፡ Sx. Genb. 19; አዘዘ፡ ይስቅልዎ፡ ዲበ፡ ኅንባዝ፡ ወየዐጽርዎ፡ በመንኰራኵረ፡ እሳት፡ ዘኀጺን፡ Sx. Sen. 4; angelus ሰበሮ፡ ለኅንባዝ፡ Sx. Sen. 5. TraCES en Dillmann (and same goes for Leslau) does not seem to notice that this word which designates a torture instrument comes from the Arabic بازاله .Without the Arabic dual ending, obviously. The meaning of the word is very obscure and it is certainly not Arabic, but probably Persian. It is normally translated by modern editors as “breaking-wheel,” but I am not sure it’s the right meaning. بازاله is very common in Arabic translations of Coptic martyrdoms, in which it translates an equally difficult GrecoCoptic word, ἑρμητάριον, usually rendered as “torture-bed” (here again the translation is speculative).
 
  <http://betamasaheft.eu/Dillmann/lemma/L9dc37f9891fb418ebfeef5720f9aa322>
