@@ -152,6 +152,7 @@ TraCES en bābil subst., meaning unknown in the present context, ወይኩን፡
 <http://betamasaheft.eu/Dillmann/lemma/L8c8302c9361e45d481c9f40321b2920b>
 
 #### 11. እዳ
+
 <http://betamasaheft.eu/Dillmann/lemma/L30864ad021594009b466f1e38f639316>
 
 ## **I.2.** **For personal and place names composed of two (or more) words**:
