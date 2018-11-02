@@ -75,7 +75,8 @@ To specify whether a lemma (or a passage) is from the edited text or from the tr
 Abbreviation of the text with the sentence or chapter number etc., where the word occurs.
 
 ### Comment
-A **comment** referring to the lemma, given in a footnote of the source, should be copied immediately after all basic information about the lemma. Write the comment between round brackets (…) and within single quotation marks, ‘….’. Provide the neccessary bibliography.
+A **comment** referring to the lemma, given in a footnote of the source, should be copied immediately after all basic information about the lemma. Write the comment between round brackets (…) and within single quotation marks, ‘….’. Provide the neccessary bibliography. 
+If a comment contains a transliterated word or phrase (often written in italics), encode it with the help of >gez!>, even if the transliteration system differes from the TraCES transliteration system. See ex. 11. 
 
 ### Quotation
 To signal a quoted word or phrase use  ‘….’; for quotation within the quotation use “…”. If you want to add your own remark within any quotation put it within curly brackets {…}.
@@ -149,6 +150,9 @@ TraCES en በል፡ bal v. 2SgM Imper. ‘_come on!_, _well then!_, _so then!_�
 TraCES en bābil subst., meaning unknown in the present context, ወይኩን፡ ሩጸትከ፡ ከማሁ፡ ዘእንበለ፡ ድምፅ፡ ወስርር፡ እምሥራቅ፡ እስከ፡ ምዕራብ፡ እምሰሜን፡ እስከ፡ ደቡብ፡ እምድር፡ እስከ፡ ባቢል፡ ነፋስ፡ ‘_e la tua corsa sia come quello, senza rumore; vola dall’oriente, dal settentrione al meridione, dalla terra fino al vento bābil_’ Marrassini 2003, 62 (ed), Marrassini 2003, 22 (tr); 
 
 <http://betamasaheft.eu/Dillmann/lemma/L8c8302c9361e45d481c9f40321b2920b>
+
+#### 11. እዳ
+<http://betamasaheft.eu/Dillmann/lemma/L30864ad021594009b466f1e38f639316>
 
 ## **I.2.** **For personal and place names composed of two (or more) words**:
 
