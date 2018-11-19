@@ -154,6 +154,9 @@ TraCES en bābil subst., meaning unknown in the present context, ወይኩን፡
 <http://betamasaheft.eu/Dillmann/lemma/L8c8302c9361e45d481c9f40321b2920b>
 
 #### 11. እዳ
+TraCES en ʾǝddā subst. family, ‘casata’ እስመ፡ አቡየ፡ ሞተ፡ ወተረፍኩ፡ ባሕቲትየ፡ ለግይርና፡ ወአልብየ፡ እዳ፡ ወኢንዋይ፡ ‘perché mio 
+padre è  morto,  ed  io  sono  rimasto  solo,  nella condizione  di  straniero;  non  he  casata né   beni’ Bausi    2003,    25    §     58    (ed.), Bausi    2003,    19    §    58    (tr.)    (‘«casata»: testo  ʿedda  {...}  vale  in  etiopico  «debito; colpa,   reato»,   vd.   Dillmann   1865,   1011 {vid.   {DiLhttp://betamasaheft.eu/Dillmann/
+lemma/L15fb245ba05148cabf30693667b0afe6}}, ma potrebbe qui trattarsi del tigrino ʾeddā = ʾendā  «casa,  abitazione;  casata,  famiglia, stirpe», vd. Da Bassano 1918, 535; Kane 2000, 1525 (ove ʾedā è da correggere in ʾeddā).’ Bausi 2003, 19 n. 68 )
 
 <http://betamasaheft.eu/Dillmann/lemma/L30864ad021594009b466f1e38f639316>
 
