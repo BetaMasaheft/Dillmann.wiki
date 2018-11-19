@@ -45,6 +45,8 @@ If your translation is taken from a specific source, provide the bibliography (e
  
 If you don't know the meaning of the word, say ‘meaning unknown’, ‘meaning unknown in the present context’ (ex. 10). These expressions should be separated from the preceding and the following string by a comma. 
 
+If the word has a figurative meaning indicate it by ‘fig.’ (ex. 12). 
+
 Translations copied from other dictionaries should be written at the end, after all other information about the lemma. You may also use (;) to separate it from the main part. A translation taken from Leslau's “Comparative dictionary of Geʿez” is to be given as follows:
 
 ##### **Leslau's dictionary.**
@@ -154,6 +156,13 @@ TraCES en bābil subst., meaning unknown in the present context, ወይኩን፡
 #### 11. እዳ
 
 <http://betamasaheft.eu/Dillmann/lemma/L30864ad021594009b466f1e38f639316>
+
+#### 12. ነዌ
+TraCES en nawe  n.  pr.  (place  name)   Niniveh, ﬁg. ‘ricettacolo di ingiustizia’ አንግፈኒ፡ እም፡ ሰይጣን፡ ነዌ፡ 
+‘Liberami da Satana, ricettacolo di  ingiustizia’  Bausi  2003,  210  §  557  (ed.), Bausi  2003,  121  §  557  (tr.)  (‘«ricettacolo di ingiustizia» {...} nawe, la città di Ninive «ricettacolo di ogni ingiustizia», vd. Leslau
+1987, 409.’ Bausi 2003, 121 n. 4)
+
+<http://betamasaheft.eu/Dillmann/lemma/L05b137e95b124140aabfe695e4012582>
 
 ## **I.2.** **For personal and place names composed of two (or more) words**:
 
