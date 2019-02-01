@@ -83,6 +83,9 @@ If a comment contains a transliterated word or phrase (often written in italics)
 ### Quotation
 To signal a quoted word or phrase use  ‘….’; for quotation within the quotation use “…”. If you want to add your own remark within any quotation put it within curly brackets {…}.
 
+### Editorial signs in the edition
+If an editor uses the sign <> to indicate an added text, you can only copy it in the example in the Ethiopic script, but neither in the translation nor in transliteration. It will interfere with signs used for encoding the information. See ex. 13. 
+
 ### Cross-reference
 For a cross-reference to another lemma in Dillmann, use “**vid**.” + **lemma in fidal** (see exs. 3, 5); if needed, write other words, such as “e.g.” and “also”, between “vid.” and the lemma: “vid. e.g. ገብረ፡ መስቀል፡”.
 
@@ -163,6 +166,12 @@ TraCES en nawe  n.  pr.  (place  name)   Niniveh, ﬁg. ‘ricettacolo di ingius
 1987, 409.’ Bausi 2003, 121 n. 4)
 
 <http://betamasaheft.eu/Dillmann/lemma/L05b137e95b124140aabfe695e4012582>
+
+#### 13. ወዓግ
+TraCES en waʿāg small monkey , green monkey (Cercopithecus sabaeus) ‘ piccola scimmia ’ወካዕበ፡ ተብህለ፡ ቦአ፡ ሐለስትዮ፡ እንተ፡ መስኮት፡
+ቤተ፡ ክርስቲያን፡ ወነሥአ፡ እምቅብእ፡ ዘያበርሁ፡ ወፈቀደ፡ ይብላዕ፡ ወሞተ፡ በጊዜሃ፡ ሐ<ለ>ስትዮ፡ ብሂል፡ ወ<ዓግ>፡ ብሂል፡ በነገረ፡ አክሱም፡ ወአውፅእዎ፡ እምቤተ፡ ክርስቲያን፡ ወሰቀልዎ፡ ኀበ፡ ዘይሬእዮ፡ ኵሉ፡ ዘይመጽእ፡ ‘ Inoltre è stato detto — Un ḥalasteyo entrò per la finestra della chiesa e prese dell’olio che usavano per l’illuminazione, volle mangiarne e morì all’istante — ḥa(la)steyo,che nella lingua di ʾAksum si dice: wa(ʿāg) (piccola scimmia) —,lo tirarono fuori dalla chiesa e lo appesero dove chiunque veniva lo potesse vedere. ’ Bausi 2003, 90 § 227 (ed.), Bausi 2003, 55 § 227 (tr.) (‘«lo ḥa(la)steyo ... piccola scimmia»: {...}; si tratta forse di una glossa. Per «piccola scimmia» {witness} C ha waʾageg; è certo il tigrino weʿāg , vd. Da Bassano 1918, 654 «scimmia piccola e assai graziosa colla coda molto lunga e il pelame liscio e il pelame liscio e di colore cenericcio; bertuccia; pl. waʿāgāt (Cercopiticus sabeus, vel griscoviridis)»;...
+
+<http://betamasaheft.eu/Dillmann/lemma/Lf41376d66e244049bac599af952d9271>
 
 ## **I.2.** **For personal and place names composed of two (or more) words**:
 
