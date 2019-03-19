@@ -26,8 +26,23 @@ Write (within the entry) any variant of the lemma after the transliteration of t
 Follow the abbreviations used in Dillmann (see “PoS” in the “Guidelines”): for example, for common noun use “subst.” (= “substantivum”) and for personal and place names “n. pr.” (= “nomen proprium”).
 
 Specific cases:
+1. For a “**n. pr**.”, you need to specify it. The possible labels are: 
+* “personal name” 
+* "epithet"
+* “place name” as the most generic term; you can decide on a more specific label, such as “city”, “town”, "country", "province", "region" 
+* “ethnonym” stands for both a name of an ethnic group and its representative 
+* "religion"
+* "religious group"
+* "military unit"
+* "polity" (empire, kingdom, state)
+* “river”, 
+* “mountain”, 
+* “lake” 
+* "valley"
+* "sea"
+* "island" 
 
--   For a “**n. pr**.”, you need to specify if it is a “personal name”, “place name”, “ethnic group”, “city”, “town” “river”, “mountain”, “lake” etc. Write first the abbreviation “n. pr.” and, afterwards, in round brackets, the specification in English, e.g.: “n. pr. (personal name)”,  “n. pr. (place name)”.
+ Write first the abbreviation “n. pr.” and, afterwards, in round brackets, the specification in English, e.g.: “n. pr. (personal name)”,  “n. pr. (place name)”.
 -   For some “**subst.**”, the so-called proper nouns, you can specify e.g. if it is “rank”, “military unit”, “plant” etc.
 - For a “**v.**”, if needed, specify the category of voice by adding “caus.”, “pass.” or “refl.”
 -   For an “**adv.**” (= “adverbium”), you can specify if it is an “Interrogative Adverb”, as it is done in the TraCES annotation (see Tagset).
