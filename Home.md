@@ -85,7 +85,9 @@ If a comment contains a transliterated word or phrase (often written in italics)
 Any omissions within the comment are indicated with three dots between square brackets [...].We don't indicate any omissions done either on the beginning or at the end of a comment. See ex. 14
 
 ### Quotation
-To signal a quoted word or phrase use  ‘….’; for quotation within the quotation use “…”. If you want to add your own remark within any quotation put it within braces {...}. For instance, in the following quotation the editor used three dots in the translation. They were replaced by {...}. ወስምዕዎ፡ ለዝንቱ፡ ረሐብ፡ ወለይንቱ፡ ፍስሓ፡ ወለዝንቱ፡ ተስፋ፡ በተፀምዶ፡ ኅሊና፡ ‘ Ascoltate questo {raḥab} e questa gioia e questa speranza con mente sottomessait’ 
+To signal a quoted word or phrase use  ‘….’; for quotation within the quotation use “…”. 
+
+If you want to add your own remark within any quotation put it within braces {...}. For instance, in the following quotation the editor used three dots in the translation, which were replaced by {...}: ወስምዕዎ፡ ለዝንቱ፡ ረሐብ፡ ወለይንቱ፡ ፍስሓ፡ ወለዝንቱ፡ ተስፋ፡ በተፀምዶ፡ ኅሊና፡ ‘Ascoltate questo {raḥab} e questa gioia e questa speranza con mente sottomessait’ 
 
 ### Editorial signs in the edition
 If an editor uses the sign <...> to indicate an added text, you can only copy it in the example in the Ethiopic script, but neither in the translation nor in transliteration. It will interfere with signs used for encoding the information. Use instead parentheses (...). See ex. 13. 
