@@ -43,9 +43,9 @@ Specific cases:
 * "island" 
 
  Write first the abbreviation “n. pr.” and, afterwards, in round brackets, the specification in English, e.g.: “n. pr. (personal name)”,  “n. pr. (place name)”.
-1. For some “**subst.**”, the so-called proper nouns, you can specify e.g. if it is “rank”, “military unit”, “plant” etc.
-1. For a “**v.**”, if needed, specify the category of voice by adding “caus.”, “pass.” or “refl.”
-1. For an “**adv.**” (= “adverbium”), you can specify if it is an “Interrogative Adverb”, as it is done in the TraCES annotation (see Tagset).
+2. For some “**subst.**”, the so-called proper nouns, you can specify e.g. if it is “rank”, “military unit”, “plant” etc.
+3. For a “**v.**”, if needed, specify the category of voice by adding “caus.”, “pass.” or “refl.”
+4. For an “**adv.**” (= “adverbium”), you can specify if it is an “Interrogative Adverb”, as it is done in the TraCES annotation (see Tagset).
 
 #### d)  (In case) **Morphological information**
 For a lemma, if necessary, you can provide more detailed morphological information (for the abbreviations see table in the Guidelines). For instance, for a  “**subst.”**, you can, just after it, give information such as: “Acc.” (accusative case) “fem.” (feminine) “Pl.” (plural) etc. To give the plural form of the lemma, write it in fidal in the plural form and transliterate it. It should be separated from the PoS by a comma (see ex. 4).
