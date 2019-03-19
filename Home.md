@@ -30,7 +30,7 @@ Specific cases:
 * “personal name” 
 * "epithet"
 * “place name” as the most generic term; you can decide on a more specific label, such as “city”, “town”, "country", "province", "region" 
-* “ethnonym” stands for both a name of an ethnic group and its representative 
+* “ethnonym” stands for both a name of an ethnic group and its representative; e.g. ሐዲያ፡ ḥadiyya n. pr. (ethnonym), ከነናዊ፡ kananāwi n. pr. (enthonym) Pl. ከንናዊያን፡ kanǝnāwiyān Canaanite 
 * "religion"
 * "religious group"
 * "military unit"
