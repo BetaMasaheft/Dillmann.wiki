@@ -37,6 +37,7 @@ For a lemma, if necessary, you can provide more detailed morphological informati
 
 #### e)  (In case) **Translation**
 The translation is optional (but very much welcome) and can be given in more than one language: e.g. an English translation and a translation as it occurs in the edition used. You may also report translations given by other dictionaries.
+
 The English translation should precede any other translations. Attribute the translation to the author/editior of the source material by putting it within ‘…’. The signs are placed outside the pointy brackets, e.g. ‘>it>bello>’.
 
 In case you or the author/editor of the source are not certain about the translation of a lemma you can hedge it by adding the following expressions: ‘(most) probably’ (ex. 6), ‘sth like’ (ex. 7), ‘?’ (ex. 8). Give a comma after ‘?’ to make it clear that it belongs to the translation. Note that the hedges are placed outside the symbols of translation. 
@@ -79,8 +80,9 @@ Abbreviation of the text with the sentence or chapter number etc., where the wor
 ### Comment
 A **comment** referring to the lemma, given in a footnote of the source, should be copied immediately after all basic information about the lemma. Write the comment between round brackets (…) and within single quotation marks, ‘….’. Provide the neccessary bibliography. 
 
-* If a comment contains a transliterated word or phrase (often written in italics), encode it with the help of >gez!>, even if the transliteration system differes from the TraCES transliteration system. See ex. 11. 
-* Any omissions within the comment are indicated with three dots between square brackets [...].
+If a comment contains a transliterated word or phrase (often written in italics), encode it with the help of >gez!>, even if the transliteration system differes from the TraCES transliteration system. See ex. 11. 
+
+Any omissions within the comment are indicated with three dots between square brackets [...].We don't indicate any omissions done either on the beginning or at the end of a comment. See ex. 14
 
 ### Quotation
 To signal a quoted word or phrase use  ‘….’; for quotation within the quotation use “…”. If you want to add your own remark within any quotation put it within braces {…}.
@@ -173,6 +175,11 @@ TraCES en waʿāg small monkey , green monkey (Cercopithecus sabaeus) ‘ piccol
 ቤተ፡ ክርስቲያን፡ ወነሥአ፡ እምቅብእ፡ ዘያበርሁ፡ ወፈቀደ፡ ይብላዕ፡ ወሞተ፡ በጊዜሃ፡ ሐ<ለ>ስትዮ፡ ብሂል፡ ወ<ዓግ>፡ ብሂል፡ በነገረ፡ አክሱም፡ ወአውፅእዎ፡ እምቤተ፡ ክርስቲያን፡ ወሰቀልዎ፡ ኀበ፡ ዘይሬእዮ፡ ኵሉ፡ ዘይመጽእ፡ ‘ Inoltre è stato detto — Un ḥalasteyo entrò per la finestra della chiesa e prese dell’olio che usavano per l’illuminazione, volle mangiarne e morì all’istante — ḥa(la)steyo,che nella lingua di ʾAksum si dice: wa(ʿāg) (piccola scimmia) —,lo tirarono fuori dalla chiesa e lo appesero dove chiunque veniva lo potesse vedere. ’ Bausi 2003, 90 § 227 (ed.), Bausi 2003, 55 § 227 (tr.) (‘«lo ḥa(la)steyo ... piccola scimmia»: {...}; si tratta forse di una glossa. Per «piccola scimmia» {witness} C ha waʾageg; è certo il tigrino weʿāg , vd. Da Bassano 1918, 654 «scimmia piccola e assai graziosa colla coda molto lunga e il pelame liscio e il pelame liscio e di colore cenericcio; bertuccia; pl. waʿāgāt (Cercopiticus sabeus, vel griscoviridis)»;...
 
 <http://betamasaheft.eu/Dillmann/lemma/Lf41376d66e244049bac599af952d9271>
+
+#### 14. አፅማኢ
+TraCES en ʾaḍmāʾi part. evil ‘malefico’ (‘La tradizione di Et {i.e. Ethiopic version} attesta pressoché unanime il termine ʾaḍmāʾi (ʾāmāḍi «iniquo», cfr. Dillmann 1865, 958, {...}); ʾaḍmāʾi (o ʾaṣmāʾi) è un participio della forma causativa; formalmente è possible una derivazione da ʾaṣmeʾa «assetare» (Dillmann 1865, 1272)
+
+<https://betamasaheft.eu/Dillmann/lemma/Le6d2ba375e184890bcf8529740a8b7a9>
 
 ## **I.2.** **For personal and place names composed of two (or more) words**:
 
