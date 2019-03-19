@@ -44,7 +44,7 @@ Specific cases:
 
   Write first the abbreviation “n. pr.” and, afterwards, in round brackets, the specification in English, e.g.: “n. pr. (personal name)”,  “n. pr. (place name)”.
 
-1. For some “**subst.**”, the so-called proper nouns, you can specify e.g. if it is 
+1. For some “**subst.**”, the so-called proper nouns, you can specify if it is: 
 * "plant" 
 * "animal" 
 * "disease" 
