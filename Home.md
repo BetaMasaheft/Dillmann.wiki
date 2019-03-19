@@ -114,8 +114,7 @@ TraCES en zār , ዘር፡ zar part of n. pr. (place name) vid. e.g. ብቁል�
 
 #### 4.  ርሡእ
 
-TraCES en rǝśuʾ subst. Pl. ርሡኣን፡ rǝśuʾān bejahrt, Greis ‘auch nach den Sawāsu durch ያረጅ፡ der gealterte erklärt (G.)’ Bezold 1905, xxiva; Kebr. Nag. 50,6 Bezold 1905, 54a l. 6; 67b l. 23; 87b l. 23; 88a l. 2; 115b l. 9 (ed.) L) ርሡእ፡ rǝśuʾ (Lt), ርሱእ፡ rǝsuʾ (T), ርሱዕ፡ rǝsuʿ (Lt) old, old man, advanced in age Leslau 1987, 475b
-
+TraCES en rǝśuʾ subst. , Pl. ርሡኣን፡ rǝśuʾān bejahrt, Greis ‘auch nach den Sawāsu durch ያረጅ፡ der gealterte erklärt (G.)’ Bezold 1905, xxiva; Kebr. Nag. 50,6, Kebr. Nag. 60,23 Bezold 1905, 54a l. 6; 67b l. 23; 87b l. 23; 88a l. 2; 115b l. 9 (ed.)
 <http://betamasaheft.eu/Dillmann/lemma/L807c7a0603ba4808b969b119f942987f>
 
 #### 5.  ውድምዓላ
