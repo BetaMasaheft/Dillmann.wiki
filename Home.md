@@ -177,7 +177,7 @@ TraCES en waʿāg small monkey , green monkey (Cercopithecus sabaeus) ‘ piccol
 <http://betamasaheft.eu/Dillmann/lemma/Lf41376d66e244049bac599af952d9271>
 
 #### 14. አፅማኢ
-TraCES en ʾaḍmāʾi part. evil ‘malefico’ (‘La tradizione di Et {i.e. Ethiopic version} attesta pressoché unanime il termine ʾaḍmāʾi (ʾāmāḍi «iniquo», cfr. Dillmann 1865, 958, {...}); ʾaḍmāʾi (o ʾaṣmāʾi) è un participio della forma causativa; formalmente è possible una derivazione da ʾaṣmeʾa «assetare» (Dillmann 1865, 1272)
+TraCES en ʾaḍmāʾi part. evil ‘malefico’ (‘La tradizione di Et {i.e. Ethiopic version} attesta pressoché unanime il termine ʾaḍmāʾi (ʾāmāḍi «iniquo», cfr. Dillmann 1865, 958, [...]); ʾaḍmāʾi (o ʾaṣmāʾi) è un participio della forma causativa; formalmente è possible una derivazione da ʾaṣmeʾa «assetare» (Dillmann 1865, 1272)
 
 <https://betamasaheft.eu/Dillmann/lemma/Le6d2ba375e184890bcf8529740a8b7a9>
 
