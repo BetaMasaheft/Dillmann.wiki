@@ -90,6 +90,8 @@ To signal a quoted word or phrase use  ‘….’; for quotation within the quot
 ### Editorial signs in the edition
 If an editor uses the sign <...> to indicate an added text, you can only copy it in the example in the Ethiopic script, but neither in the translation nor in transliteration. It will interfere with signs used for encoding the information. Use instead parentheses (...). See ex. 13. 
 
+Any kind of interpolations within the quoted passage (e.g. indicating a mistake, explaining an abbreviation, cross-referencing) are enclosed in curly brackets {}. See ex. 15.
+
 ### Cross-reference
 For a cross-reference to another lemma in Dillmann, use “**vid**.” + **lemma in fidal** (see exs. 3, 5); if needed, write other words, such as “e.g.” and “also”, between “vid.” and the lemma: “vid. e.g. ገብረ፡ መስቀል፡”.
 
@@ -180,6 +182,10 @@ TraCES en waʿāg small monkey , green monkey (Cercopithecus sabaeus) ‘ piccol
 TraCES en ʾaḍmāʾi part. evil ‘malefico’ (‘La tradizione di Et {i.e. Ethiopic version} attesta pressoché unanime il termine ʾaḍmāʾi (ʾāmāḍi «iniquo», cfr. Dillmann 1865, 958, [...]); ʾaḍmāʾi (o ʾaṣmāʾi) è un participio della forma causativa; formalmente è possible una derivazione da ʾaṣmeʾa «assetare» (Dillmann 1865, 1272)
 
 <https://betamasaheft.eu/Dillmann/lemma/Le6d2ba375e184890bcf8529740a8b7a9>
+
+#### 15. ጵላጦን፡
+TraCES en ṗlāṭon n. pr. (personal name) Plato ቍልቍያኖስ፡ ይቤሎ፡ ከመ፡ አንተ፡ ትብልኬ፡ እምጵላጦንሂ፡ ይኄይስ። ‘Culciano gli disse: «Intendi dire che era superiore anche a Platone?» ’ Bausi 2002, 33 (ed.); p. 46 (tr.) (‘«Platone»: la forma Ṗlāṭon di Et {i.e. the Ethiopic version} contrasta con la forma comune nella tradizione letteraria etiopica, che è Aflāṭon {vid. አፍላጦን} , di derivazione araba.’ Bausi 2002, 46 n. 23)
+<https://betamasaheft.eu/Dillmann/lemma/L8ac2a923df104d129fabc7099a442ef6>
 
 ## **I.2.** **For personal and place names composed of two (or more) words**:
 
