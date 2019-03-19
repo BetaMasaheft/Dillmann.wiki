@@ -78,8 +78,9 @@ Abbreviation of the text with the sentence or chapter number etc., where the wor
 
 ### Comment
 A **comment** referring to the lemma, given in a footnote of the source, should be copied immediately after all basic information about the lemma. Write the comment between round brackets (…) and within single quotation marks, ‘….’. Provide the neccessary bibliography. 
-*If a comment contains a transliterated word or phrase (often written in italics), encode it with the help of >gez!>, even if the transliteration system differes from the TraCES transliteration system. See ex. 11. 
-*Any omissions within the comment are indicated with three dots between square brackets [...].
+
+* If a comment contains a transliterated word or phrase (often written in italics), encode it with the help of >gez!>, even if the transliteration system differes from the TraCES transliteration system. See ex. 11. 
+* Any omissions within the comment are indicated with three dots between square brackets [...].
 
 ### Quotation
 To signal a quoted word or phrase use  ‘….’; for quotation within the quotation use “…”. If you want to add your own remark within any quotation put it within braces {…}.
