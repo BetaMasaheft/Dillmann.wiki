@@ -62,6 +62,8 @@ The translation is optional (but very much welcome) and can be given in more tha
 
 The English translation should precede any other translations. Attribute the translation to the author/editior of the source material by putting it within ‘…’. The signs are placed outside the pointy brackets, e.g. ‘>it>bello>’.
 
+If you have synonymous translations in the same language, code each of them separately and separate them with a comma, see ex. 16.
+
 In case you or the author/editor of the source are not certain about the translation of a lemma you can hedge it by adding the following expressions: ‘(most) probably’ (ex. 6), ‘sth like’ (ex. 7), ‘?’ (ex. 8). Give a comma after ‘?’ to make it clear that it belongs to the translation. Note that the hedges are placed outside the symbols of translation. 
 
 If your translation is taken from a specific source, provide the bibliography (ex. 9).
@@ -211,6 +213,11 @@ TraCES en ʾaḍmāʾi part. evil ‘malefico’ (‘La tradizione di Et {i.e. E
 TraCES en ṗlāṭon n. pr. (personal name) Plato ቍልቍያኖስ፡ ይቤሎ፡ ከመ፡ አንተ፡ ትብልኬ፡ እምጵላጦንሂ፡ ይኄይስ። ‘Culciano gli disse: «Intendi dire che era superiore anche a Platone?» ’ Bausi 2002, 33 (ed.); p. 46 (tr.) (‘«Platone»: la forma Ṗlāṭon di Et {i.e. the Ethiopic version} contrasta con la forma comune nella tradizione letteraria etiopica, che è Aflāṭon {vid. አፍላጦን} , di derivazione araba.’ Bausi 2002, 46 n. 23)
 <https://betamasaheft.eu/Dillmann/lemma/L8ac2a923df104d129fabc7099a442ef6>
 
+#### 16. ጹዓጤ
+TraCES en ṣuʿāṭe subst. embalming, perfuming አባ፡ አባ፡ አፈወ፡ መዓዛ፡ ዕፉር፡ ኅሩመ፡ ጹዓጤ፡ ዘበምድር ‘Father, father! Aroma of good scent, consecrated to be a perfume on earth’ Tedros Abraha 2015, 136 (432) l. 7-8 (ed.); 137 (433) l. 7-8 (tr.) (‘The substantive ṣuʿaṭe is not registered in the lexica. The whole of the sentence is tautological and the translation is
+approximate’ Tedros Abraha 2015, 137 (433) n. 291)
+<https://betamasaheft.eu/Dillmann/lemma/La0c201e3febf4c74b6ba18cae008458e>
+
 ## **I.2.** **For personal and place names composed of two (or more) words**:
 
 ### Lemma
@@ -297,3 +304,5 @@ Damoth, provincia Aeth. TraCES en dāmot 1) n. pr. (place name) Marrassini 1993,
 subst. , m. , tormenti vel equulei genus, instrumentum quo corpus torquetur : አዘዘ፡ ከመ፡ ያዕርግዎሙ፡ መልዕልተ፡ ኅንባዝ፡ እስከ፡ ይውሕዝ፡ ደሞሙ፡ ዲበ፡ ምድር፡ Sx. Mij. 18; አዘዘ፡ ያዕርግዎ፡ መልዕልተ፡ ሕንባዝ፡ ወየዐጽርዎ፡ ሥጋሁ፡ እስከ፡ ውሕዘ፡ ደሙ፡ ከመ፡ ማይ፡ Sx. Genb. 19; አዘዘ፡ ይስቅልዎ፡ ዲበ፡ ኅንባዝ፡ ወየዐጽርዎ፡ በመንኰራኵረ፡ እሳት፡ ዘኀጺን፡ Sx. Sen. 4; angelus ሰበሮ፡ ለኅንባዝ፡ Sx. Sen. 5. TraCES en Dillmann (and same goes for Leslau) does not seem to notice that this word which designates a torture instrument comes from the Arabic بازاله .Without the Arabic dual ending, obviously. The meaning of the word is very obscure and it is certainly not Arabic, but probably Persian. It is normally translated by modern editors as “breaking-wheel,” but I am not sure it’s the right meaning. بازاله is very common in Arabic translations of Coptic martyrdoms, in which it translates an equally difficult GrecoCoptic word, ἑρμητάριον, usually rendered as “torture-bed” (here again the translation is speculative).
 
  <http://betamasaheft.eu/Dillmann/lemma/L9dc37f9891fb418ebfeef5720f9aa322>
+
+***
