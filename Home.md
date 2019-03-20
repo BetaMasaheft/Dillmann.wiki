@@ -6,6 +6,8 @@
 ### Lemma
 Write a single **Lemma** without the two dots **፡** after it. 
 The two dots should be written after each single fidal word within the entry.
+If there is a compound noun (not a proper name) or a collocation, the main entry is under the head noun. 
+
 ### Source
 As **Source** always select “TraCES”. Then, specify English as the language of the entry. For translation of a lemma and any other fidal word provided within the entry use the language of the source material. For instance, if a quotation is taken from a French edition, you specify the language of the translation as French. 
 
@@ -248,7 +250,7 @@ TraCES en masqal part of n. pr. (personal name) vid. e.g. ገብረ፡ መስቀ
 
 <http://betamasaheft.eu/Dillmann/lemma/L99f5aea2fc8947488f414e51e89fe0f2>
 
-## **I.3. For ranks and titles composed of two (or more) words:**
+## **I.3. For titles composed of two (or more) words:**
 
 If the components are in the construct state, don’t create a new unique lemma with both words (as we do for personal and place names, like “Gabra Masqal”, “Takla Haymanot”), but insert each component as a separate lemma, giving a cross-reference to the other one with “vid.”
 
