@@ -223,6 +223,7 @@ approximate’ Tedros Abraha 2015, 137 (433) n. 291)
 
 #### 16. ደዌ፡
 TraCES en dawe for ሕማመ፡ ደዌ፡ vid. ሕማም፡ (TraCES)
+<https://betamasaheft.eu/Dillmann/lemma/Lbc0690a3a14c496bbdc927d6130425e6>
 
 ## **I.2.** **For personal and place names composed of two (or more) words**:
 
