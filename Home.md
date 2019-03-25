@@ -122,6 +122,7 @@ Any kind of interpolations within the quoted passage (e.g. indicating a mistake,
 
 ### Cross-reference
 For a cross-reference to another lemma in Dillmann, use “**vid**.” + **lemma in fidal** (see exs. 3, 5); if needed, write other words, such as “e.g.” and “also”, between “vid.” and the lemma: “vid. e.g. ገብረ፡ መስቀል፡”.
+For cross-referencing for a compound word say: "for (entry) ((vid.)) (entry) (TraCES)". See ex.17.
 
 ### Reference to a Biblical text
 If you need to give a reference to a Biblical text from the Old Testament use the numeration of chapters and verses as in Dillmann's edition. Link: https://www.tau.ac.il/~hacohen/Biblia.html
@@ -219,6 +220,9 @@ TraCES en ṗlāṭon n. pr. (personal name) Plato ቍልቍያኖስ፡ ይቤ�
 TraCES en ṣuʿāṭe subst. embalming, perfuming አባ፡ አባ፡ አፈወ፡ መዓዛ፡ ዕፉር፡ ኅሩመ፡ ጹዓጤ፡ ዘበምድር ‘Father, father! Aroma of good scent, consecrated to be a perfume on earth’ Tedros Abraha 2015, 136 (432) l. 7-8 (ed.); 137 (433) l. 7-8 (tr.) (‘The substantive ṣuʿaṭe is not registered in the lexica. The whole of the sentence is tautological and the translation is
 approximate’ Tedros Abraha 2015, 137 (433) n. 291)
 <https://betamasaheft.eu/Dillmann/lemma/La0c201e3febf4c74b6ba18cae008458e>
+
+#### 16. ደዌ፡
+TraCES en dawe for ሕማመ፡ ደዌ፡ vid. ሕማም፡ (TraCES)
 
 ## **I.2.** **For personal and place names composed of two (or more) words**:
 
