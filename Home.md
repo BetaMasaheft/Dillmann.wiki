@@ -64,7 +64,7 @@ The translation is optional (but very much welcome) and can be given in more tha
 
 The English translation should precede any other translations. Attribute the translation to the author/editior of the source material by putting it within ‘…’. The signs are placed outside the pointy brackets, e.g. ‘>it>bello>’.
 
-If you have synonymous translations in the same language, code each of them separately and separate them with a comma, see ex. 16. Translations into difefrent languages (e.g. English and Italian) have no separator in between.
+If you have synonymous translations in the same language, code each of them separately and separate them with a comma, see ex. 16. Translations into two or more different languages (e.g. English and Italian) have no separator in between.
 
 In case you or the author/editor of the source are not certain about the translation of a lemma you can hedge it by adding the following expressions: ‘(most) probably’ (ex. 6), ‘sth like’ (ex. 7), ‘?’ (ex. 8). Give a comma after ‘?’ to make it clear that it belongs to the translation. Note that the hedges are placed outside the symbols of translation. 
 
