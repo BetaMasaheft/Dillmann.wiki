@@ -267,7 +267,8 @@ TraCES en ṣaḥaf ጸሐፈ፡ ላም፡ ṣaḥafa lām , ጸሓፈ፡ ላም
 
 <http://betamasaheft.eu/Dillmann/lemma/L82f8368a39ef42c4b32a76018f63e341>
 
-#### 2. ላም፡ TraCES en lām for ጸሐፈ፡ ላም፡ vid. ጸሐፍ፡
+#### 2. ላም፡ 
+TraCES en lām for ጸሐፈ፡ ላም፡ vid. ጸሐፍ፡
 
 <http://betamasaheft.eu/Dillmann/lemma/Lc711c52780b9499ca93e01c724911bee>
 
