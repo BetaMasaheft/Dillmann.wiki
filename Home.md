@@ -44,7 +44,7 @@ Specific cases:
 * "sea"
 * "island" 
 
-  Write first the abbreviation “n. pr.” and, afterwards, in round brackets, the specification in English, e.g.: “n. pr. (personal name)”,  “n. pr. (place name)”.
+Write first the abbreviation “n. pr.” and, afterwards, in round brackets, the specification in English, e.g.: “n. pr. (personal name)”,  “n. pr. (place name)”.
 
 1. For some “**subst.**”, the so-called proper nouns, you can specify if it is a: 
 * "plant" 
@@ -231,7 +231,8 @@ TraCES en dawe for ሕማመ፡ ደዌ፡ vid. ሕማም፡ (TraCES)
 As lemma write all the components. Write the two dots ፡ only between the words (not at the end). 
 
 In the entry provide all information extracted from the text:
-**transcription**, (in case) **alternative variants**, **part of speech**, (in case) **morphological information**, (in case) **translation**, (in case) **a specific example of a person (or a place)** with that name trasliterated with first letter in capital,  **Bibliography** and **Reference**.
+**transcription**, (in case) **alternative variants**, **part of speech**, **gender**, (in case) **translation**, (in case) **a specific example of a person (or a place)** with that name trasliterated with first letter in capital,  **Bibliography** and **Reference**.
+ 
 
 #### 6. ገብረ፡ መስቀል
 
@@ -257,24 +258,17 @@ TraCES en masqal part of n. pr. (personal name) vid. e.g. ገብረ፡ መስቀ
 
 ## **I.3. For titles composed of two (or more) words:**
 
-If the components are in the construct state, don’t create a new unique lemma with both words (as we do for personal and place names, like “Gabra Masqal”, “Takla Haymanot”), but insert each component as a separate lemma, giving a cross-reference to the other one with “vid.”
+In general, the main entry is placed under the head noun with a cross-reference to the dependent word (and vice versa). If not already there, create a new entry for the dependent word.
+In example 1, the main entry for ጸሐፈ፡ ላም is under ጸሐፍ፡
+ #### 1. ጸሐፍ፡
+TraCES en ṣaḥaf ጸሐፈ፡ ላም፡ ṣaḥafa lām , ጸሓፈ፡ ላም፡ ṣaḥāfa lām (title) Marrassini 1993, 52:16 (ed.); 52:17 (ed.) Chron. Am. 11; ወኀልቁ፡ ብዙኃን፡ ወሞቱ፡ ኅዱግ፡ ራስ፡ ማኅፀንቶ፡ ወገብረ፡ መድኅን፡ ዓምዱ፡ ሸዋ፡ ጸሓፈላም፡ ‘Viele fielen, so der Ḫǝdug-Rās Māḥṣanto, Gabra-Madḫan,
+ʿĀmdu der Šawā-Ṣaḥafa-Lāhm’ {Note that in the translit. there is ‘Lāhm’, and not ‘Lām’ as in the original sentence} Kropp 1988, 13 l. 7-8 (ed.), Kropp 1988, 12 l. 15-16 (tr.), vid. ላም፡
 
-If one of the components of the construct state is already in Dillmann, add a new TraCES Source underneath; if none of them exists in Dillmann, creat a new lemma for each component.
+<http://betamasaheft.eu/Dillmann/lemma/L82f8368a39ef42c4b32a76018f63e341>
 
- #### 9. ጸሐፈ፡ላም
+**ላም** TraCES en lām for ጸሐፈ፡ ላም፡ vid. ጸሐፍ፡
 
- For **ጸሐፈ፡[ላም፡](http://betamasaheft.eu/search.html?query=%E1%88%8B%E1%88%9D%E1%8D%A1)** ṣaḥafa lām, we have the information on it under ጸሐፍ፡ (already a Dillmann entry) and under [ላም፡](http://betamasaheft.eu/search.html?query=%E1%88%8B%E1%88%9D%E1%8D%A1) (new Lemma from TraCES):
-
- **ጸሐፍ** subst. descriptio i.e. census : ἀπογραφή Luc. 2,2; cognovit
- Herodes ከመ፡ በመዋዕለ፡ ጸሐፍ፡ ተወልደ፡ Lud. e Vit. Mar. TraCES en ṣaḥaf ጸሐፈ፡ ላም፡ ṣaḥafa lām (role name) Marrassini 1993, 52:16 (ed.); 52:17 (ed.) Chron. Am. 11 vid. also ላም፡
-
- <http://betamasaheft.eu/Dillmann/lemma/L82f8368a39ef42c4b32a76018f63e341>
-
-**ላም** TraCES en lām subst. ጸሐፈ፡ ላም፡ ṣaḥafa lām (role name) Marrassini 1993, 52:16 (ed.); 52:17 (ed.) Chron. Am. 11 vid. also ጸሐፍ፡
-
- <http://betamasaheft.eu/Dillmann/lemma/Lc711c52780b9499ca93e01c724911bee>
-
-If the two words which compose the role name are not in the construct state, we have to find another way of inserting them (still to define).
+<http://betamasaheft.eu/Dillmann/lemma/Lc711c52780b9499ca93e01c724911bee>
 
 # II.  Adding a new TraCES Source to an already existing lemma
 
