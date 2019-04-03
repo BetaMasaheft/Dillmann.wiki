@@ -258,15 +258,16 @@ TraCES en masqal part of n. pr. (personal name) vid. e.g. ገብረ፡ መስቀ
 
 ## **I.3. For titles composed of two (or more) words:**
 
-In general, the main entry is placed under the head noun with a cross-reference to the dependent word (and vice versa). If not already there, create a new entry for the dependent word.
-In example 1, the main entry for ጸሐፈ፡ ላም is under ጸሐፍ፡
- #### 1. ጸሐፍ፡
+In general, the main entry is placed under the head noun with a cross-reference to the dependent word (and vice versa). If needed, create a new entry for the head nound and the dependent word.
+In example 1, the main entry for ጸሐፈ፡ ላም is under ጸሐፍ፡. Ex. 2 shows cross-referencing.
+
+#### 1. ጸሐፍ፡
 TraCES en ṣaḥaf ጸሐፈ፡ ላም፡ ṣaḥafa lām , ጸሓፈ፡ ላም፡ ṣaḥāfa lām (title) Marrassini 1993, 52:16 (ed.); 52:17 (ed.) Chron. Am. 11; ወኀልቁ፡ ብዙኃን፡ ወሞቱ፡ ኅዱግ፡ ራስ፡ ማኅፀንቶ፡ ወገብረ፡ መድኅን፡ ዓምዱ፡ ሸዋ፡ ጸሓፈላም፡ ‘Viele fielen, so der Ḫǝdug-Rās Māḥṣanto, Gabra-Madḫan,
 ʿĀmdu der Šawā-Ṣaḥafa-Lāhm’ {Note that in the translit. there is ‘Lāhm’, and not ‘Lām’ as in the original sentence} Kropp 1988, 13 l. 7-8 (ed.), Kropp 1988, 12 l. 15-16 (tr.), vid. ላም፡
 
 <http://betamasaheft.eu/Dillmann/lemma/L82f8368a39ef42c4b32a76018f63e341>
 
-**ላም** TraCES en lām for ጸሐፈ፡ ላም፡ vid. ጸሐፍ፡
+#### 2. ላም፡ TraCES en lām for ጸሐፈ፡ ላም፡ vid. ጸሐፍ፡
 
 <http://betamasaheft.eu/Dillmann/lemma/Lc711c52780b9499ca93e01c724911bee>
 
