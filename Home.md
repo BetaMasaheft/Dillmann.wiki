@@ -88,8 +88,10 @@ Translations copied from other dictionaries should be written at the end, after 
 -   In the Bibliography (tag from Zotero Library) provide a page number and a column (a, b):
    [Leslau 1987, 471**a**](https://www.zotero.org/groups/ethiostudies/items/tag/bm:leslau1987dic).
 
+####  f) **Example sentence** 
+First copy the Geez example and then the translation. The translation should be given within single quotation signs ‘>en>....>’. Provide references for the Geez original and the translation, see below. 
 
-#### f)  **Bibliography**
+#### g)  **Bibliography**
 
 The Bibliography contains the title of the source used (tag from Zotero Library) with the page number, line, column (if applicable), etc.
 
@@ -98,9 +100,9 @@ Information about Bibliography is, partly, already present in the guidelines (se
 If footnotes are assigned to each chapter and start anew, refer to them in the following way: 5/1 (e.g., footnote of chapter 5 number 1). 
 
 To specify whether a lemma (or a passage) is from the edited text or from the translation, write in the syntax “(ed.)” (for the text) and  “(tr.)” (for the translation) after the page and line number; e.g.: “[Bezold 1905, 12
-(tr.)](https://www.zotero.org/groups/ethiostudies/items/tag/bm:Bezold1905KebraN)”; “[Marrassini 1993, 68:5 (ed.); 69   (tr.)](https://www.zotero.org/groups/ethiostudies/items/tag/bm:Marrassini1993AmdaSeyon)”.
+(tr.)](https://www.zotero.org/groups/ethiostudies/items/tag/bm:Bezold1905KebraN)”; “[Marrassini 1993, 68:5 (ed.); 69   (tr.)](https://www.zotero.org/groups/ethiostudies/items/tag/bm:Marrassini1993AmdaSeyon)”. If the Geez text comes from the apparatus, use the following syntax, e.g. Kropp 1988, 12 n. 1, 4 (app.). 
 
-#### g)  (In case) **Reference**
+#### h)  (In case) **Reference**
 Abbreviation of the text with the sentence or chapter number etc., where the word occurs.
 
 ### Comment
