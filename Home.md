@@ -62,8 +62,10 @@ For a lemma, if necessary, you can provide more detailed morphological informati
 #### e)  (In case) **Translation**
 The translation is optional (but very much welcome) and can be given in more than one language: e.g. an English translation and a translation as it occurs in the edition used. You may also report translations given by other dictionaries.
 
-The English translation should precede any other translations. Attribute the translation to the author/editior of the source material by putting it within ‘…’. The signs are placed outside the pointy brackets, e.g. ‘>it>bello>’.
+The English translation should precede any other translations. Attribute the translation to the author/editor of the source material by putting it within ‘…’. The signs are placed outside the pointy brackets, e.g. ‘>it>bello>’. Remember to specify the language in which the translation is given in the source, according to the ISO 639-1 code for languages (concerning this point see "Data entry support" in https://betamasaheft.eu/Dillmann/newentry.html). In the example ‘>it>bello>’, "it" is the code for the Italian language. 
 
+If the quotation of the translation taken from a specific source contains a transliteration, leave the word(s) as it is transliterated in the source, and don't encode it.
+ 
 If you have synonymous translations in the same language, code each of them separately and separate them with a comma, see ex. 16. Translations into two or more different languages (e.g. English and Italian) have no separator in between.
 
 In case you or the author/editor of the source are not certain about the translation of a lemma you can hedge it by adding the following expressions: ‘(most) probably’ (ex. 6), ‘sth like’ (ex. 7), ‘?’ (ex. 8). Give a comma after ‘?’ to make it clear that it belongs to the translation. Note that the hedges are placed outside the symbols of translation. 
@@ -73,6 +75,7 @@ If your translation is taken from a specific source, provide the bibliography (e
 If you don't know the meaning of the word, say ‘meaning unknown’, ‘meaning unknown in the present context’ (ex. 10). These expressions should be separated from the preceding and the following string by a comma. 
 
 If the word has a figurative meaning indicate it by ‘fig.’ (ex. 12). 
+
 
 Translations copied from other dictionaries should be written at the end, after all other information about the lemma. You may also use (;) to separate it from the main part. A translation taken from Leslau's “Comparative dictionary of Geʿez” is to be given as follows:
 
