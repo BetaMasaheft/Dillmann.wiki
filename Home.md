@@ -53,7 +53,7 @@ Write first the abbreviation “n. pr.” and, afterwards, in round brackets, th
 * "rank (civil, military)" 
 * "title" (religious, honorific, professional)
 
-1. For a “**v.**” provide the pattern (e.g. I, 1) and if needed, specify the category of voice by adding “caus.”, “pass.” or “refl.”
+1. For a “**v.**” provide the pattern (e.g. I, 1) just after the symbol [v.] and if needed, specify the category of voice by adding “caus.”, “pass.” or “refl.”
 1. For an “**adv.**” (= “adverbium”), you can specify if it is an “Interrogative Adverb”, as it is done in the TraCES annotation (see Tagset).
 
 #### d)  (In case) **Morphological information**
