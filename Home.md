@@ -29,7 +29,7 @@ Follow the abbreviations used in Dillmann (see “PoS” in the “Guidelines”
 
 Specific cases:
 1. For a “**n. pr**.”, you need to specify it. The possible labels are: 
-* “personal name” 
+* “personal name” (specify whether it is a female or a male name, using the "Gender" option)
 * "epithet"
 * “place name” as the most generic term; you can decide on a more specific label, such as “city”, “town”, "country", "province", "region" 
 * “ethnonym” stands for both a name of an ethnic group and its representative; e.g. ሐዲያ፡ ḥadiyya n. pr. (ethnonym), ከነናዊ፡ kananāwi n. pr. (enthonym)
