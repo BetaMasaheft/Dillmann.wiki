@@ -65,6 +65,8 @@ The translation is optional (but very much welcome) and can be given in more tha
 The English translation should precede any other translations. Attribute the translation to the author/editor of the source material by putting it within ‘…’. The signs are placed outside the pointy brackets, e.g. ‘>it>bello>’. Remember to specify the language in which the translation is given in the source, according to the ISO 639-1 code for languages (concerning this point see "Data entry support" in https://betamasaheft.eu/Dillmann/newentry.html). In the example ‘>it>bello>’, "it" is the code for the Italian language. 
 
 If the quotation of the translation taken from a specific source contains a transliteration, leave the word(s) as it is transliterated in the source, and don't encode it.
+
+Latin names (encoded as such) of plants and animals should be mentioned first, before their common names.
  
 If you have synonymous translations in the same language, code each of them separately and separate them with a comma, see ex. 16. Translations into two or more different languages (e.g. English and Italian) have no separator in between.
 
