@@ -128,8 +128,10 @@ Any kind of interpolations within the quoted passage (e.g. indicating a mistake,
 
 ### **Cross-reference**
 There are two basic ways of cross-referencing:
-#### Cross-referencing from the head of a compound word or collocation to its dependent component. Give a comma at the end of the entry followed by “vid.” + lemma in fidal (see exs. 3, 5); if needed, write other words, such as “e.g.” and “also”, between “vid.” and the lemma: “vid. e.g. ገብረ፡ መስቀል፡”.
-#### Cross-referencing from the dependent component to the whole compound or collocation. This is encoded in a separate line under the heading “Cross-references” with the following syntax “<C< for (entry) ((vid.)) (entry) (TraCES)>C>”. See ex. 17.
+
+a. Cross-referencing from the head of a compound word or collocation to its dependent component. Give a comma at the end of the entry followed by “vid.” + lemma in fidal (see exs. 3, 5); if needed, write other words, such as “e.g.” and “also”, between “vid.” and the lemma: “vid. e.g. ገብረ፡ መስቀል፡”.
+
+b. Cross-referencing from the dependent component to the whole compound or collocation. This is encoded in a separate line under the heading “Cross-references” with the following syntax “<C< for (entry) ((vid.)) (entry) (TraCES)>C>”. See ex. 17.
 
 ### Reference to a Biblical text
 If you need to give a reference to a Biblical text from the Old Testament use the numeration of chapters and verses as in Dillmann's edition. Link: https://www.tau.ac.il/~hacohen/Biblia.html
