@@ -131,7 +131,10 @@ There are two basic ways of cross-referencing:
 
 a. Cross-referencing from the head of a compound word or collocation to its dependent component. Give a comma at the end of the entry followed by “vid.” + lemma in fidal (see exs. 3, 5); if needed, write other words, such as “e.g.” and “also”, between “vid.” and the lemma: “vid. e.g. ገብረ፡ መስቀል፡”.
 
-b. Cross-referencing from the dependent component to the whole compound or collocation. This is encoded in a separate line under the heading “Cross-references” with the following syntax “<C< for (entry) ((vid.)) (entry) (TraCES)>C>”. See ex. 17.
+b. Cross-referencing from the dependent component to the whole compound or collocation. This is encoded in a separate line under the heading “Cross-references” with the following syntax “<C< for (entry) ((vid.)) (entry) (TraCES)>C>”. 
+#### ደዌ፡
+for ሕማመ፡ ደዌ፡ vid. ሕማም፡ (TraCES)
+<https://betamasaheft.eu/Dillmann/lemma/Lbc0690a3a14c496bbdc927d6130425e6>
 
 ### Reference to a Biblical text
 If you need to give a reference to a Biblical text from the Old Testament use the numeration of chapters and verses as in Dillmann's edition. Link: https://www.tau.ac.il/~hacohen/Biblia.html
@@ -230,9 +233,6 @@ TraCES en ṣuʿāṭe subst. embalming, perfuming አባ፡ አባ፡ አፈወ
 approximate’ Tedros Abraha 2015, 137 (433) n. 291)
 <https://betamasaheft.eu/Dillmann/lemma/La0c201e3febf4c74b6ba18cae008458e>
 
-#### 17. ደዌ፡
-TraCES en dawe for ሕማመ፡ ደዌ፡ vid. ሕማም፡ (TraCES)
-<https://betamasaheft.eu/Dillmann/lemma/Lbc0690a3a14c496bbdc927d6130425e6>
 
 ## **I.2.** **For personal and place names composed of two (or more) words**:
 
