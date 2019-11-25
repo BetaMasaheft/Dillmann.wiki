@@ -2,7 +2,6 @@
 # I.  How to create a new entry
 
 ## I.1. For a single-word lemma:
-
 ### Lemma
 Write a single **Lemma** without the two dots **፡** after it. 
 The two dots should be written after each single fidal word within the entry.
@@ -110,14 +109,14 @@ To specify whether a lemma (or a passage) is from the edited text or from the tr
 #### h)  (In case) **Reference**
 Abbreviation of the text with the sentence or chapter number etc., where the word occurs.
 
-### Comment
+### **Comment**
 A **comment** referring to the lemma, given in a footnote of the source, should be copied immediately after all basic information about the lemma. Write the comment between round brackets (…) and within single quotation marks, ‘….’. Provide the neccessary bibliography. 
 
 If a comment contains a transliterated word or phrase (often written in italics), encode it with the help of >gez!>, even if the transliteration system differes from the TraCES transliteration system. See ex. 11. 
 
 Any omissions within the comment are indicated with three dots between square brackets [...].We don't indicate any omissions done either on the beginning or at the end of a comment. See ex. 14
 
-### Quotation
+### **Quotation**
 To signal a quoted word or phrase use  ‘….’; for quotation within the quotation use “…”. 
 
 If you want to add your own remark within any quotation put it within braces {...}. For instance, in the following quotation the editor used three dots in the translation, which were replaced by {...}: ወስምዕዎ፡ ለዝንቱ፡ ረሐብ፡ ወለይንቱ፡ ፍስሓ፡ ወለዝንቱ፡ ተስፋ፡ በተፀምዶ፡ ኅሊና፡ ‘Ascoltate questo {raḥab} e questa gioia e questa speranza con mente sottomessait’ 
@@ -127,10 +126,10 @@ If an editor uses the sign <...> to indicate an added text, you can only copy it
 
 Any kind of interpolations within the quoted passage (e.g. indicating a mistake, explaining an abbreviation, cross-referencing) are enclosed in braces {...}. See ex. 15.
 
-### Cross-reference
+### **Cross-reference**
 There are two basic ways of cross-referencing:
 #### a)  Cross-referencing from the head of a compound word or collocation to its dependent component. Give a comma at the end of the entry followed by “**vid**.” + **lemma in fidal** (see exs. 3, 5); if needed, write other words, such as “e.g.” and “also”, between “vid.” and the lemma: “vid. e.g. ገብረ፡ መስቀል፡”.
-#### b) Cross-referencing from the dependent component to the whole compound or collocation. This is encoded in a separate line under the heading “Cross-references” with the following syntax <C< for (entry) ((vid.)) (entry) (TraCES) >C>. See ex. 17.
+#### b) Cross-referencing from the dependent component to the whole compound or collocation. This is encoded in a separate line under the heading “**Cross-references**” with the following syntax “**<C< for (entry) ((vid.)) (entry) (TraCES)>C>**”. See ex. 17.
 
 ### Reference to a Biblical text
 If you need to give a reference to a Biblical text from the Old Testament use the numeration of chapters and verses as in Dillmann's edition. Link: https://www.tau.ac.il/~hacohen/Biblia.html
