@@ -127,15 +127,15 @@ If an editor uses the sign <...> to indicate an added text, you can only copy it
 Any kind of interpolations within the quoted passage (e.g. indicating a mistake, explaining an abbreviation, cross-referencing) are enclosed in braces {...}. See ex. 15.
 
 ### **Cross-reference**
-There are two basic ways of cross-referencing:
+- Cross-referencing from the head of a compound word or collocation to its dependent component. Give a comma at the end of the entry followed by “**vid.**” + **lemma in fidal** 
+TraCES en a) ሊቀ፡ ምኔት liqa mǝnet subst. (title) ሊቀ፡ ምኔት፡ ደብረ፡ ሊባኖስ፡ እሞን፡ ለምኔታተ፡ ኢትዮጵያ፡ ‘the chief of the monastery of Däbrä Libanos — mother of the monastries of Ethiopia’ Solomon Gebreyes 2019, 59 § 109 (ed.), Solomon Gebreyes 2019, 34 § 109 (tr.), vid. ምኔት፡
+<https://betamasaheft.eu/Dillmann/lemma/Lef4ed3d79c8d44339fd73c7283d0123f>
 
-a. Cross-referencing from the head of a compound word or collocation to its dependent component. Give a comma at the end of the entry followed by “vid.” + lemma in fidal (see exs. 3, 5); if needed, write other words, such as “e.g.” and “also”, between “vid.” and the lemma: “vid. e.g. ገብረ፡ መስቀል፡”.
-
-b. Cross-referencing from the dependent component to the whole compound or collocation. This is encoded in a separate line under the heading “Cross-references” with the following syntax “<C< for (entry) ((vid.)) (entry) (TraCES)>C>”. 
+- Cross-referencing from the dependent component to the whole compound or collocation. This is encoded in a separate line under the heading “Cross-references” with the following syntax “<C< for (entry) ((vid.)) (entry) (TraCES)>C>”. 
 #### ደዌ፡
 for ሕማመ፡ ደዌ፡ vid. ሕማም፡ (TraCES)
 <https://betamasaheft.eu/Dillmann/lemma/Lbc0690a3a14c496bbdc927d6130425e6>
-
+For cross-referencing of proper names see below.
 ### Reference to a Biblical text
 If you need to give a reference to a Biblical text from the Old Testament use the numeration of chapters and verses as in Dillmann's edition. Link: https://www.tau.ac.il/~hacohen/Biblia.html
 
@@ -250,6 +250,12 @@ TraCES en gabra masqal n. pr. (personal name) e.g. Gabra  Masqal, regnal name of
 <http://betamasaheft.eu/Dillmann/lemma/L9db555b4672341b0a6ca4932ea56d8c4>
 
 If one of the components of the composit Lemma already exists in Dillmann, give, within this same entry, a cross-   reference to that word, using “**vid.**” + **the word in fidal** (see again ex. “ገብረ፡ መስቀል፡“ above).
+
+Cross-referencing from the components of to the compound proper name.
+If needed, write other words, such as “e.g.” and “also”, between “vid.” and the lemma: “vid. e.g. ገብረ፡ መስቀል፡”. 
+TraCES en gabr part of n. pr. (personal name) vid. e.g. ገብረ፡ መስቀል፡
+<https://betamasaheft.eu/Dillmann/lemma/La1dde44e977e4102ad0073db0a0588c4> 
+Cross-referencing to the compound proper name requires to give the link.
 
 Under the already existing lemma, add a new Source for TraCES and write there a cross reference to the new Lemma (represented by the whole composit word). Within the entry, after the transliteration of the lemma (not present in Dillmann), write “**part of n. pr. (personal name)**” and give the cross-reference by writing: “vid.” + New Lemma or “vid.” + e.g. New Lemma.
 
