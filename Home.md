@@ -131,15 +131,20 @@ Any kind of interpolations within the quoted passage (e.g. indicating a mistake,
 - Cross-referencing from the head of a compound word or collocation to its dependent component. Give a comma at the end of the entry followed by “**vid.**” + **lemma in fidal** 
 #### Ex: ሊቀ፡ ምኔት
 TraCES en a) ሊቀ፡ ምኔት liqa mǝnet subst. (title) ሊቀ፡ ምኔት፡ ደብረ፡ ሊባኖስ፡ እሞን፡ ለምኔታተ፡ ኢትዮጵያ፡ ‘the chief of the monastery of Däbrä Libanos — mother of the monastries of Ethiopia’ Solomon Gebreyes 2019, 59 § 109 (ed.), Solomon Gebreyes 2019, 34 § 109 (tr.), vid. ምኔት፡
+
 <https://betamasaheft.eu/Dillmann/lemma/Lef4ed3d79c8d44339fd73c7283d0123f>
 
 - Cross-referencing from the dependent component to the whole compound or collocation. This is encoded in a separate line under the heading “Cross-references” with the following syntax “**<C< for (entry) ((vid.)) (entry) (TraCES)>C>**”. 
+
 #### Ex: ደዌ፡
 for ሕማመ፡ ደዌ፡ vid. ሕማም፡ (TraCES)
+
 <https://betamasaheft.eu/Dillmann/lemma/Lbc0690a3a14c496bbdc927d6130425e6>
+
 For cross-referencing of proper names see below.
 
-Cross-references from dependent compounds and parts of compound proper names are placed at the end under “Cross-references”. Each new cross-reference is marked with a bullet point. First come references to proper names, then come references to other compounds.
+Cross-references from dependent compounds and parts of compound proper names are placed at the end under “Cross-references” <C< ... >C>. Each new cross-reference is marked with a bullet point. First come references to proper names, then come references to other compounds.
+
 #### Ex: ባሕር፡
 Cross-references ● part of n. pr. (personal name) vid. e.g. ባሕር፡ ሰገድ፡, ባሕረ፡ አስግድ፡ ● part of n. pr. (lake) vid. ባሕረ፡ ሳፍ፡ ● part of n. pr. (sea) vid. ባሕረ፡ ኢያሪኮ፡ ● for ሥዩመ፡ ባሕር፡ vid. ሥዩም፡ (TraCES) ● for አተረ፡ ባሕር፡ vid. ዐተር፡ (TraCES) ● for ማእከለ፡ ባሕር፡ vid. ማእከል፡ (TraCES)
 <https://betamasaheft.eu/Dillmann/lemma/L015fb11cc2a74db1816932c3e52e2874>
