@@ -45,15 +45,19 @@ Specific cases:
 
 Write first the abbreviation “n. pr.” and, afterwards, in round brackets, the specification in English, e.g.: “n. pr. (personal name)”,  “n. pr. (place name)”.
 
-1. For some “**subst.**”, the so-called proper nouns, you can specify if it is a: 
+2. For some “**subst.**”, the so-called proper nouns, you can specify if it is a: 
 * "plant" 
 * "animal" 
 * "disease" 
 * "rank (civil, military)" 
 * "title" (religious, honorific, professional)
 
-1. For a “**v.**” provide the pattern (e.g. I, 1) just after the symbol “[v.]”
-1. For an “**adv.**” (= “adverbium”), you can specify if it is an “Interrogative Adverb”, as it is done in the TraCES annotation (see Tagset).
+3. For a “**v.**” provide the pattern (e.g. I, 1) just after the symbol “[v.]”
+4. For an “**adv.**” (= “adverbium”), you can specify if it is an “Interrogative Adverb”, as it is done in the TraCES annotation (see Tagset).
+5. Lexical entities ending with -āwi and regularly derived from substantives could function either as relative adjectives (adj. rel.) or as nominalized from of these (subst.). Choose one of these labels depending on the evidence provided by an example sentence.
+#### Ex: ሐቀላዊ፡ 
+
+https://betamasaheft.eu/Dillmann/lemma/Lca452d220c3046dc9f7c102e1f60ee72
 
 #### d)  (In case) **Morphological information**
 For a lemma, if necessary, you can provide more detailed morphological information (for the abbreviations see table in the Guidelines). For instance, for a  “**subst.”**, you can, just after it, give information such as: “Acc.” (accusative case) “fem.” (feminine) “Pl.” (plural) etc. To give the plural form of the lemma, write it in fidal in the plural form and transliterate it. It should be separated from the PoS by a comma (see ex. 4).
