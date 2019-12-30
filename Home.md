@@ -5,7 +5,7 @@
 ### Lemma
 Write a single **Lemma** without the two dots **፡** after it. 
 The two dots should be written after each single fidal word within the entry.
-If there is a compound noun (not a proper name) or a collocation, the main entry is under the head noun. 
+In the case of a compound noun (not a proper name) or a collocation, the main entry is usually under the head noun. 
 
 ### Source
 As **Source** always select “TraCES”. Then, specify English as the language of the entry. For translation of a lemma and any other fidal word provided within the entry use the language of the source material. For instance, if a quotation is taken from a French edition, you specify the language of the translation as French. 
@@ -16,13 +16,28 @@ The entry should contain, as a running text without any punctuation sign in-betw
 #### a)  **Transliteration (transcription) of the lemma**
 
 For transliterating words written in the Ethiopic script use the TraCES system.
-Start the transliteration of a lemma with a small-case letter (see ex. 1); for a personal name, if you give an example of a specific person bearing that name, transliterate it with the first letter capitalized (see ex. 2).
+Start the transliteration of a lemma with a small-case letter (see the ex. below); for a personal name, if you give an example of a specific person bearing that name, transliterate it with the first letter capitalized (see the ex. below).
+#### ፈጠጋር
 
-#### b)  (In case) **Other variants of the lemma**
+TraCES en faṭagār n. pr. (place name) Marrassini 1993, 52:10 (ed.) Chron. Am. 7
 
-Write (within the entry) any variant of the lemma after the transliteration of the lemma; separate the variant by a comma, give the fidal version and transliteration (see ex. 3).
+<http://betamasaheft.eu/Dillmann/lemma/Lad3dc79d474e4db2a5c5fd0fd9391783>
+#### ሰብረዲን
 
-#### c)  **PoS (Part of Speech)**
+TraCES en sabraddin n. pr. (personal name) e.g. Sabraddin, 11th sultan of the Walasmaʿ dynasty (cf. Marrassini 1993, 51 n.10), Marrassini 1993, 50:15 (ed.); 60:17 (ed.) Chron. Am. 4 Chron. Am. 30
+
+<http://betamasaheft.eu/Dillmann/lemma/L8f3b3a5db6dd440499eb50fd0cedf052>
+
+#### b) **Other variants of the lemma**
+
+Write (within the entry) any variant of the lemma after the transliteration of the lemma; separate the variant by a comma, give the fidal version and transliteration.
+#### እንስት
+
+TraCES en ʾǝnsǝt, ህንሰት፡ hǝnsat subst. Ensete ventricosum, Ethiopian banana, false banana
+
+<https://betamasaheft.eu/Dillmann/lemma/L25f8228a318a4aba9ecc78a5d0c6f588>
+
+#### c) **PoS (Part of Speech)**
 
 Follow the abbreviations used in Dillmann (see “PoS” in the “Guidelines”): for example, for common noun use “subst.” (= “substantivum”) and for personal and place names “n. pr.” (= “nomen proprium”).
 
@@ -43,7 +58,7 @@ Specific cases:
 * "sea"
 * "island" 
 
-Write first the abbreviation “n. pr.” and, afterwards, in round brackets, the specification in English, e.g.: “n. pr. (personal name)”,  “n. pr. (place name)”.
+First write the abbreviation “n. pr.” and, afterwards, in parentheses, the specification in English, e.g.: “n. pr. (personal name)”,  “n. pr. (place name)”.
 
 2. For some “**subst.**”, the so-called proper nouns, you can specify if it is a: 
 * "plant" 
@@ -53,27 +68,57 @@ Write first the abbreviation “n. pr.” and, afterwards, in round brackets, th
 * "title" (religious, honorific, professional)
 
 3. For a “**v.**” provide the pattern (e.g. I, 1) just after the symbol “[v.]”
-4. For an “**adv.**” (= “adverbium”), you can specify if it is an “Interrogative Adverb”, as it is done in the TraCES annotation (see Tagset).
-5. Lexical entities ending with -āwi and regularly derived from substantives could function either as relative adjectives (adj. rel.) or as nominalized from of these (subst.). Choose one of these labels depending on the evidence provided by an example sentence.
+4. For an “**adv.**” (= “adverbium”), you can specify if it is an “interrogative adverb”, as it is done in the TraCES annotation (see Tagset).
+5. Lexical entities ending with -āwi and regularly derived from substantives could function either as relative adjectives (adj. rel.) or as nominalized form of these (subst.). Choose one of these labels depending on the evidence provided by an example sentence.
 #### Ex: ሐቀላዊ፡ 
 
 https://betamasaheft.eu/Dillmann/lemma/Lca452d220c3046dc9f7c102e1f60ee72
 
-#### d)  (In case) **Morphological information**
-For a lemma, if necessary, you can provide more detailed morphological information (for the abbreviations see table in the Guidelines). For instance, for a  “**subst.”**, you can, just after it, give information such as: “Acc.” (accusative case) “fem.” (feminine) “Pl.” (plural) etc. To give the plural form of the lemma, write it in fidal in the plural form and transliterate it. It should be separated from the PoS by a comma (see ex. 4).
+#### d)  **Morphological information**
+For a lemma, if necessary, you can provide more detailed morphological information (for the abbreviations see table in the Guidelines). For instance, for a  “**subst.”**, you can, just after it, give information such as: “Acc.” (accusative case) “fem.” (feminine) “Pl.” (plural) etc. To give the plural form of the lemma, write it in fidal in the plural form and transliterate it. It should be separated from the PoS by a comma as in the example below.
+#### ርሡእ
 
-#### e)  (In case) **Translation**
-The translation is optional (but very much welcome) and can be given in more than one language: e.g. an English translation and a translation as it occurs in the edition used. You may also report translations given by other dictionaries.
+TraCES en rǝśuʾ subst. , Pl. ርሡኣን፡ rǝśuʾān bejahrt, Greis ‘auch nach den Sawāsu durch ያረጅ፡ der gealterte erklärt (G.)’ Bezold 1905, xxiva; Kebr. Nag. 50,6, Kebr. Nag. 60,23 Bezold 1905, 54a l. 6; 67b l. 23; 87b l. 23; 88a l. 2; 115b l. 9 (ed.)
 
-The English translation should precede any other translations. Attribute the translation to the author/editor of the source material by putting it within ‘…’. The signs are placed outside the pointy brackets, e.g. ‘>it>bello>’. Remember to specify the language in which the translation is given in the source, according to the ISO 639-1 code for languages (concerning this point see "Data entry support" in https://betamasaheft.eu/Dillmann/newentry.html). In the example ‘>it>bello>’, "it" is the code for the Italian language. 
+<http://betamasaheft.eu/Dillmann/lemma/L807c7a0603ba4808b969b119f942987f>
+
+#### e) **Translation**
+The translation can be given in more than one language: e.g. an English translation and a translation as it occurs in the edition used. 
+
+The English translation should precede any other translations. Attribute the translation to the author/editor of the source material by putting it within ‘…’. The signs are placed outside the pointy brackets, e.g. ‘>it>bello>’. Remember to specify the language in which the translation is given in the source, according to the ISO 639-1 code for languages (see the Guidlines). In the example ‘>it>bello>’, "it" is the code for the Italian language. 
 
 If the quotation of the translation taken from a specific source contains a transliteration, leave the word(s) as it is transliterated in the source, and don't encode it.
 
 Latin names (encoded as such) of plants and animals should be mentioned first, before their common names.
- 
-If you have synonymous translations in the same language, code each of them separately and separate them with a comma, see ex. 16. Translations into two or more different languages (e.g. English and Italian) have no separator in between.
+#### እንስት
 
-In case you or the author/editor of the source are not certain about the translation of a lemma you can hedge it by adding the following expressions: ‘(most) probably’ (ex. 6), ‘sth like’ (ex. 7), ‘?’ (ex. 8). Give a comma after ‘?’ to make it clear that it belongs to the translation. Note that the hedges are placed outside the symbols of translation. 
+<https://betamasaheft.eu/Dillmann/lemma/L25f8228a318a4aba9ecc78a5d0c6f588>
+ 
+If you have synonymous translations in the same language, code each of them separately and separate them with a comma. Translations into two or more different languages (e.g. English and Italian) have no separator in between.
+#### 13. ወዓግ
+TraCES en waʿāg subst. Cercopithecus sabaeus green monkey, small monkey ‘piccola scimmia’
+<https://betamasaheft.eu/Dillmann/lemma/Lf41376d66e244049bac599af952d9271>
+
+In case you or the author/editor of the source are not certain about the translation of a lemma you can hedge it by adding the following expressions: ‘(most) probably’ (ex. 1), ‘sth like’ (ex. 2), ‘?’ (ex. 3). Give a comma after ‘?’ to make it clear that it belongs to the translation. Note that the hedges are placed outside the symbols of translation. 
+#### 1. ጽልሑት
+
+TraCES en ṣǝlḥut subst., probably a type of plant, አንበረ፡ ሐሠረ፡ ወክርዳድ፡ ወጽልሑተ፡ ‘_pose paglia, erbaccia e ṣelḥut_’ Marrassini 2003, 91 (ed), Marrassini 2003, 32 (tr) 
+
+<http://betamasaheft.eu/Dillmann/lemma/L98fe4ad37174422c969bc7b28673f28a>
+
+#### 2. ገዘወ 
+
+TraCES en gazawa v. sth. like _decay_ ወሶበ፡ ነጸሮ፡ አባ፡ እንጦንስ፡ ለአባ፡ ሳሙኤል፡ ከመ፡ ገዘወ፡ ወማሰነ፡ ኵሉ፡ ሥጋሁ፡ እምብዝኃ፡ ረኃብ፡ ወጽምእ፡ ‘_Quand abbā Antoine vit que tout le corps d’abbā Sāmu’ēl était ... et corrompu par l’excès de la faim et de la soif_’ Colin 1990, 14 l. 2-4 (ed.), Colin 1990, 11 l. 30-31 - 12 l. 1 (tr.) (‘Ce terme ... doit avoir un sens proche de
+celui de {vid.}ማሰነ፡ («être corrompu») qui le suit immédiatement’ Colin 1990, 11 n. 37)
+
+<http://betamasaheft.eu/Dillmann/?mode=none&q=sth.%20like&id=Laea1230a01554af78b05608b3f61b7c4>
+
+#### 3. ሐሴቦናዊ 
+
+TraCES en ḥasebonāwi adj. _of Heshbon_ ?, እስመ፡ ክብር፡ ሐሴቦናዊ፡ ውእቱ፡ ‘_car elles sont une gloire {ḥasebonāwi}_’ Colin 2010, 144 (532) l. 35-36 (ed.); 145 (533) l. 38 (tr.) (‘L’adjectif (ሐሴቦናዊ፡) qui qualifie le mot «gloire» m’est
+inconnu.’ Colin 2010, 145 (533) n. 12).
+
+<http://betamasaheft.eu/Dillmann/lemma/Le019e8f29d984e7c9054afe3ca2b33b4>
 
 If your translation is taken from a specific source, provide the bibliography (ex. 9).
  
@@ -158,22 +203,6 @@ If you need to give a reference to a Biblical text from the Old Testament use th
 
 ### Examples 1-5 (copied from pdf and with a link):
 
-#### 1.  ፈጠጋር
-
-TraCES en faṭagār n. pr. (place name) Marrassini 1993, 52:10 (ed.) Chron. Am. 7
-
-<http://betamasaheft.eu/Dillmann/lemma/Lad3dc79d474e4db2a5c5fd0fd9391783>
-
-#### 2.  ሰብረዲን
-
-TraCES en sabraddin n. pr. (personal name) e.g. Sabraddin, 11th sultan of the Walasmaʿ dynasty (cf. Marrassini 1993, 51 n.10), Marrassini 1993, 50:15 (ed.); 60:17 (ed.) Chron. Am. 4 Chron. Am. 30
-
-<http://betamasaheft.eu/Dillmann/lemma/L8f3b3a5db6dd440499eb50fd0cedf052>
-
-#### 4.  ርሡእ
-
-TraCES en rǝśuʾ subst. , Pl. ርሡኣን፡ rǝśuʾān bejahrt, Greis ‘auch nach den Sawāsu durch ያረጅ፡ der gealterte erklärt (G.)’ Bezold 1905, xxiva; Kebr. Nag. 50,6, Kebr. Nag. 60,23 Bezold 1905, 54a l. 6; 67b l. 23; 87b l. 23; 88a l. 2; 115b l. 9 (ed.)
-<http://betamasaheft.eu/Dillmann/lemma/L807c7a0603ba4808b969b119f942987f>
 
 #### 5.  ውድምዓላ
 
@@ -181,25 +210,7 @@ TraCES en wǝdǝmʿālā n. pr. (personal name) ʻWedemʿ ālāʼ Marrassini 199
 
 <http://betamasaheft.eu/Dillmann/lemma/Ld8946627940e4e10a98eb22400959c95>
 
-#### 6. ጽልሑት
 
-TraCES en ṣǝlḥut subst., probably a type of plant, አንበረ፡ ሐሠረ፡ ወክርዳድ፡ ወጽልሑተ፡ ‘_pose paglia, erbaccia e ṣelḥut_’ Marrassini 2003, 91 (ed), Marrassini 2003, 32 (tr) 
-
-<http://betamasaheft.eu/Dillmann/lemma/L98fe4ad37174422c969bc7b28673f28a>
-
-#### 7. ገዘወ 
-
-TraCES en gazawa v. sth. like _decay_ ወሶበ፡ ነጸሮ፡ አባ፡ እንጦንስ፡ ለአባ፡ ሳሙኤል፡ ከመ፡ ገዘወ፡ ወማሰነ፡ ኵሉ፡ ሥጋሁ፡ እምብዝኃ፡ ረኃብ፡ ወጽምእ፡ ‘_Quand abbā Antoine vit que tout le corps d’abbā Sāmu’ēl était ... et corrompu par l’excès de la faim et de la soif_’ Colin 1990, 14 l. 2-4 (ed.), Colin 1990, 11 l. 30-31 - 12 l. 1 (tr.) (‘Ce terme ... doit avoir un sens proche de
-celui de {vid.}ማሰነ፡ («être corrompu») qui le suit immédiatement’ Colin 1990, 11 n. 37)
-
-<http://betamasaheft.eu/Dillmann/?mode=none&q=sth.%20like&id=Laea1230a01554af78b05608b3f61b7c4>
-
-#### 8. ሐሴቦናዊ 
-
-TraCES en ḥasebonāwi adj. _of Heshbon_ ?, እስመ፡ ክብር፡ ሐሴቦናዊ፡ ውእቱ፡ ‘_car elles sont une gloire {ḥasebonāwi}_’ Colin 2010, 144 (532) l. 35-36 (ed.); 145 (533) l. 38 (tr.) (‘L’adjectif (ሐሴቦናዊ፡) qui qualifie le mot «gloire» m’est
-inconnu.’ Colin 2010, 145 (533) n. 12).
-
-<http://betamasaheft.eu/Dillmann/lemma/Le019e8f29d984e7c9054afe3ca2b33b4>
 
 #### 9. በል
 
@@ -224,9 +235,7 @@ TraCES en nawe  n.  pr.  (place  name)   Niniveh, ﬁg. ‘ricettacolo di ingius
 
 <http://betamasaheft.eu/Dillmann/lemma/L05b137e95b124140aabfe695e4012582>
 
-#### 13. ወዓግ
-TraCES en waʿāg small monkey , green monkey (Cercopithecus sabaeus) ‘ piccola scimmia ’ወካዕበ፡ ተብህለ፡ ቦአ፡ ሐለስትዮ፡ እንተ፡ መስኮት፡
-ቤተ፡ ክርስቲያን፡ ወነሥአ፡ እምቅብእ፡ ዘያበርሁ፡ ወፈቀደ፡ ይብላዕ፡ ወሞተ፡ በጊዜሃ፡ ሐ<ለ>ስትዮ፡ ብሂል፡ ወ<ዓግ>፡ ብሂል፡ በነገረ፡ አክሱም፡ ወአውፅእዎ፡ እምቤተ፡ ክርስቲያን፡ ወሰቀልዎ፡ ኀበ፡ ዘይሬእዮ፡ ኵሉ፡ ዘይመጽእ፡ ‘ Inoltre è stato detto — Un ḥalasteyo entrò per la finestra della chiesa e prese dell’olio che usavano per l’illuminazione, volle mangiarne e morì all’istante — ḥa(la)steyo,che nella lingua di ʾAksum si dice: wa(ʿāg) (piccola scimmia) —,lo tirarono fuori dalla chiesa e lo appesero dove chiunque veniva lo potesse vedere. ’ Bausi 2003, 90 § 227 (ed.), Bausi 2003, 55 § 227 (tr.) (‘«lo ḥa(la)steyo ... piccola scimmia»: {...}; si tratta forse di una glossa. Per «piccola scimmia» {witness} C ha waʾageg; è certo il tigrino weʿāg , vd. Da Bassano 1918, 654 «scimmia piccola e assai graziosa colla coda molto lunga e il pelame liscio e il pelame liscio e di colore cenericcio; bertuccia; pl. waʿāgāt (Cercopiticus sabeus, vel griscoviridis)»;...
+
 
 <http://betamasaheft.eu/Dillmann/lemma/Lf41376d66e244049bac599af952d9271>
 
