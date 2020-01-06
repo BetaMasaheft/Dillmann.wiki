@@ -230,7 +230,16 @@ Cross-references from dependent compounds and parts of compound proper names are
 Cross-references ● part of n. pr. (personal name) vid. e.g. ባሕር፡ ሰገድ፡, ባሕረ፡ አስግድ፡ ● part of n. pr. (lake) vid. ባሕረ፡ ሳፍ፡ ● part of n. pr. (sea) vid. ባሕረ፡ ኢያሪኮ፡ ● for ሥዩመ፡ ባሕር፡ vid. ሥዩም፡ (TraCES) ● for አተረ፡ ባሕር፡ vid. ዐተር፡ (TraCES) ● for ማእከለ፡ ባሕር፡ vid. ማእከል፡ (TraCES)
 <https://betamasaheft.eu/Dillmann/lemma/L015fb11cc2a74db1816932c3e52e2874>
 
-#### m) Reference to a Biblical text
+#### m) Comparative and etymological data
+This section is devoted to any information concerning related forms in other languages and etymology. You encode it by means of <E<.....>E>. If comments contain already some information of this type, you can repeat it here in a more structured way. 
+#### Ex. በረካ፡
+TraCES en barakā subst. hermitage, ʻeremoʼ ወእምድኅረዝ፡ ኵሉ፡ አተዉ፡ በረካ፡ መካኖሙ፡ ደብረ፡ ማርያም። ʻ E dopo tutto questo ritornarono
+all’eremo, loro abitazione, Däbrä Maryam.ʼ Tedros Abraha 2009, 114 (194) l. 17 (ed.); 115 (195) l. 18-19 (tr.) (ʻEsistono invece i termini በረኻ in tigrino e በረሃ in amarico. በረኻ/በረሃ significa «luogo deserto, disabitato». Cf. Francesco da Bassano 1918, 320. Si veda anche Leslau 1987, 104b-105a.ʼ Tedros Abraha 2009, 115 (195) n. 14)  
+E) Amharic በረሃ barahā wilderness, wild region Kane 1990, 8756b; Tigrinya በረኻ baraḵā, Coulbeaux et al. 1915 በራሓ barāḥā desert, wilderness Kane 2000, 1127a
+
+<https://betamasaheft.eu/Dillmann/lemma/L8c88b3ecd0644a04b332a23d502e4eae>
+
+#### n) Reference to a Biblical text
 If you need to give a reference to a Biblical text from the Old Testament use the numeration of chapters and verses as in Dillmann's edition. Link: https://www.tau.ac.il/~hacohen/Biblia.html
 
 ## **I.2.** **For personal and place names composed of two (or more) words**:
