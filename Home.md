@@ -231,7 +231,8 @@ Cross-references ● part of n. pr. (personal name) vid. e.g. ባሕር፡ ሰ�
 <https://betamasaheft.eu/Dillmann/lemma/L015fb11cc2a74db1816932c3e52e2874>
 
 #### m) Comparative and etymological data
-This section is devoted to any information concerning related forms in other languages and etymology. You encode it by means of <E<.....>E>. If comments contain already some information of this type, you can repeat it here in a more structured way. 
+This section is devoted to any information concerning related forms in other languages and etymology. You encode it by means of <E<.....>E>. If comments contain already some information of this type, you can repeat it here in a more structured way. First give the direct etymology, e.g. “from Amharic ...” and then cognates if available. Provide bibliography. 
+
 #### Ex. በረካ፡
 TraCES en barakā subst. hermitage, ʻeremoʼ ወእምድኅረዝ፡ ኵሉ፡ አተዉ፡ በረካ፡ መካኖሙ፡ ደብረ፡ ማርያም። ʻ E dopo tutto questo ritornarono
 all’eremo, loro abitazione, Däbrä Maryam.ʼ Tedros Abraha 2009, 114 (194) l. 17 (ed.); 115 (195) l. 18-19 (tr.) (ʻEsistono invece i termini በረኻ in tigrino e በረሃ in amarico. በረኻ/በረሃ significa «luogo deserto, disabitato». Cf. Francesco da Bassano 1918, 320. Si veda anche Leslau 1987, 104b-105a.ʼ Tedros Abraha 2009, 115 (195) n. 14)  
