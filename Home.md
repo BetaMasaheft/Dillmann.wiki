@@ -66,6 +66,7 @@ First write the abbreviation “n. pr.” and, afterwards, in parentheses, the s
 * "disease" 
 * "rank (civil, military)" 
 * "title" (religious, honorific, professional)
+* "unit of measurement"
 
 3. For a “**v.**” provide the pattern (e.g. I, 1) just after the symbol “[v.]”
 4. For an “**adv.**” (= “adverbium”), you can specify if it is an “interrogative adverb”, as it is done in the TraCES annotation (see Tagset).
