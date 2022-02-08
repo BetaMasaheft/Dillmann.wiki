@@ -210,7 +210,7 @@ TraCES en ʾawfāri subst. meaning unknown አኮ፡ በቃለ፡ ሐፄ፡ ወ�
 
 <https://betamasaheft.eu/Dillmann/lemma/L736dbf378f4148518ffba58d8ac81e1c>
 
-Any kind of interpolations on your side within the quoted passage (e.g. indicating a mistake, explaining an abbreviation, cross-referencing) are enclosed in braces {...}. 
+Any kind of interpolations on your side within the quoted passage (e.g. indicating a mistake, explaining an abbreviation, cross-referencing) are enclosed in braces {...}. In the Ex. ጫን below, the dictionary editor has reconstructed the word, and not the editor of the text. Hence the braces are used within the Ethiopic text.  
 
 #### Ex. ጵላጦን
 
