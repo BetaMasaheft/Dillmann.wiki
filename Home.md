@@ -200,6 +200,10 @@ If you want to add your own remark within any quotation put it within braces {..
 
 #### k) **Editorial signs in the edition**
 If an editor uses the sign <...> to indicate an added text, you can only copy it in the example in the Ethiopic script, but neither in the translation nor in transliteration. It will interfere with signs used for encoding the information. Use instead parentheses (...).  
+If you, as an editor, want to add or reconstruct an Ethiopic text, use square brackets [].
+#### Ex. ጫን
+TraCES en
+č̣ān subst. ‘measure of grain equivalent to 30 qunna-measures in Shoa or 100 qunna-measures in Gondar and Simien’ Kane 1990, 2228b ከላዳ፡ ጫን ፡ ከ፯፡ ማ[ድጋ]፡ ‘De Lādā: un č̣ān et 7 mādeggā’ Conti Rossini 1909, 17 l. 9 (ed.), Conti Rossini 1910, 19 l. 9–10 (tr.)
 
 Any kind of interpolations within the quoted passage (e.g. indicating a mistake, explaining an abbreviation, cross-referencing) are enclosed in braces {...}. 
 #### Ex. ጵላጦን
