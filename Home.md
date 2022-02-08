@@ -198,19 +198,30 @@ To signal a quoted word or phrase use  ‘….’; for quotation within the quot
 
 If you want to add your own remark within any quotation put it within braces {...}. For instance, in the following quotation the editor used three dots in the translation, which were replaced by {...}: ወስምዕዎ፡ ለዝንቱ፡ ረሐብ፡ ወለይንቱ፡ ፍስሓ፡ ወለዝንቱ፡ ተስፋ፡ በተፀምዶ፡ ኅሊና፡ ‘Ascoltate questo {raḥab} e questa gioia e questa speranza con mente sottomessait’ 
 
+
+
 #### k) **Editorial signs in the edition**
 If an editor uses the sign <...> to indicate an added text, you can only copy it in the example in the Ethiopic script, but neither in the translation nor in transliteration. It will interfere with signs used for encoding the information. Use instead parentheses (...).  
-If you, as an editor, want to add or reconstruct an Ethiopic text, use square brackets [].
-#### Ex. ጫን
-TraCES en
-č̣ān subst. ‘measure of grain equivalent to 30 qunna-measures in Shoa or 100 qunna-measures in Gondar and Simien’ Kane 1990, 2228b ከላዳ፡ ጫን ፡ ከ፯፡ ማ[ድጋ]፡ ‘De Lādā: un č̣ān et 7 mādeggā’ Conti Rossini 1909, 17 l. 9 (ed.), Conti Rossini 1910, 19 l. 9–10 (tr.)
 
-Any kind of interpolations within the quoted passage (e.g. indicating a mistake, explaining an abbreviation, cross-referencing) are enclosed in braces {...}. 
+Square brackets, [], are used whenever an editor of the text adds or reconstructs a letter/word/passage. In the following example the editor, Conti Rossini, indicated the words added in the translation by italicizing them. 
+
+#### Ex. አውፋሪ
+TraCES en ʾawfāri subst. meaning unknown አኮ፡ በቃለ፡ ሐፄ፡ ወአኮ፡ በመኰንን፡ ወበአውፋሪ፡ አላ፡ በቃለ፡ አፉየ፡ ጐለትኩ፡ ወወሰንኩ፡ ጕልታ፡ ለገበዘ፡ አክሱም፡ ‘[J’ai donné ces fiefs] non par le moyen d’un porte-parole royal, ni par le gouverneur ou l’awfāri; mais de ma propre bouche j’ai donné les fiefs et je les ai réglés pour la cathédrale d’Aksoum ’ Conti Rossini 1909, 21 l. 1–2 (ed.), Conti Rossini 1910, 23 l. 12–15 (tr.)
+
+<https://betamasaheft.eu/Dillmann/lemma/L736dbf378f4148518ffba58d8ac81e1c>
+
+Any kind of interpolations on your side within the quoted passage (e.g. indicating a mistake, explaining an abbreviation, cross-referencing) are enclosed in braces {...}. 
+
 #### Ex. ጵላጦን
 
 TraCES en ṗlāṭon n. pr. (personal name) Plato ቍልቍያኖስ፡ ይቤሎ፡ ከመ፡ አንተ፡ ትብልኬ፡ እምጵላጦንሂ፡ ይኄይስ። ‘Culciano gli disse: «Intendi dire che era superiore anche a Platone?» ’ Bausi 2002, 33 (ed.); p. 46 (tr.) (‘«Platone»: la forma Ṗlāṭon di Et {i.e. the Ethiopic version} contrasta con la forma comune nella tradizione letteraria etiopica, che è Aflāṭon {vid. አፍላጦን} , di derivazione araba.’ Bausi 2002, 46 n. 23)
 
 <https://betamasaheft.eu/Dillmann/lemma/L8ac2a923df104d129fabc7099a442ef6>
+
+#### Ex. ጫን
+TraCES en č̣ān subst. ‘measure of grain equivalent to 30 qunna-measures in Shoa or 100 qunna-measures in Gondar and Simien’ Kane 1990, 2228b ከላዳ፡ ጫን ፡ ከ፯፡ ማ{ድጋ}፡ ‘De Lādā: un č̣ān et 7 mādeggā’ Conti Rossini 1909, 17 l. 9 (ed.), Conti Rossini 1910, 19 l. 9–10 (tr.)
+
+<https://betamasaheft.eu/Dillmann/lemma/L02175739604b4caf8fc69e1434d65994>
 
 #### l) **Cross-reference**
 
