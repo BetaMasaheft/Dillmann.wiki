@@ -224,6 +224,7 @@ TraCES en č̣ān subst. ‘measure of grain equivalent to 30 qunna-measures in 
 <https://betamasaheft.eu/Dillmann/lemma/L02175739604b4caf8fc69e1434d65994>
 
 #### l) **Cross-reference**
+In a string of cross-references each of them is separated by means of a bullet point ●. The first cross-reference in a string is always that which referes to another variant, such as here:Cross-references ● vid. also ሐፄ፡ ● for ቀሰ፡ ሐፀይ፡ vid. ቀስ፡
 
 - Cross-referencing from the head of a compound word or collocation to its dependent component. Give a comma at the end of the entry followed by “**vid.**” + **lemma in fidal** 
 #### Ex. ሊቀ፡ ምኔት
