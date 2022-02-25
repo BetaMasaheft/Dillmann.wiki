@@ -76,7 +76,7 @@ First write the abbreviation “n. pr.” and, afterwards, in parentheses, the s
 https://betamasaheft.eu/Dillmann/lemma/Lca452d220c3046dc9f7c102e1f60ee72
 
 #### d)  **Morphological information**
-For a lemma, if necessary, you can provide more detailed morphological information (for the abbreviations see table in the Guidelines). For instance, for a  “**subst.”**, you can, just after it, give information such as: “Acc.” (accusative case) “fem.” (feminine) “Pl.” (plural) etc. To give the plural form of the lemma, write it in fidal in the plural form and transliterate it. It should be separated from the PoS by a comma as in the example below.
+For a lemma, if necessary, you can provide more detailed morphological information (for the abbreviations see the table in the Guidelines). For instance, for a  “**subst.”**, you can, just after it, give information concerning the grammatical case and the gender such as: “Acc.” (accusative case) “fem.” (feminine). The appropriate encoding is shown under "PoS". The abbraviations for "plural, Pl."  and "status constructus, st.c." should be encoded by means of the "label, ((…))". To give the plural form of the lemma, write it in fidal in the plural form and transliterate it. It should be separated from the PoS by a comma as in the example below.
 #### Ex. ርሡእ
 
 TraCES en rǝśuʾ subst. , Pl. ርሡኣን፡ rǝśuʾān bejahrt, Greis ‘auch nach den Sawāsu durch ያረጅ፡ der gealterte erklärt (G.)’ Bezold 1905, xxiva; Kebr. Nag. 50,6, Kebr. Nag. 60,23 Bezold 1905, 54a l. 6; 67b l. 23; 87b l. 23; 88a l. 2; 115b l. 9 (ed.)
