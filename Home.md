@@ -180,18 +180,22 @@ To specify whether a lemma (or a passage) is from the edited text or from the tr
 Abbreviation of the text with the sentence or chapter number etc., where the word occurs.
 
 #### i) **Comment**
-A **comment** referring to the lemma, given in a footnote of the source, should be copied immediately after all basic information about the lemma. Write the comment between parentheses (…) and within single quotation marks, ‘….’. Provide the neccessary bibliography. 
+A **comment** referring to the lemma and provided by the original editor in a footnote of the source can be placed either after the relevant example sentence or at the end of all example sentences. If the comment refers specifically to the quoted sentence then write it immediately after it. If it concerns the meaning shared by all the example sentences, place it at the end. Make a signpost at the beginning, after the translation, of the form “(see also the comment below/above)”. Write the comment between parentheses (…) and within single quotation marks, ‘….’. Provide the neccessary bibliography. 
 
 If a comment contains a transliterated word or phrase (often written in italics), encode it with the help of >gez!>, even if the transliteration system differes from the TraCES transliteration system. 
+
+#### Ex. ቀለታ
+TraCES en qallatā subst. ‘aid, help, gift’ Dästa Täklä Wäld 1969, 1070b (see also the comment below) ወበጽራዕሂ፡ ሥዩማኒሆሙ፡ ወዘታሕቴሆሙ፡ ኅዱግ፡ ወአፈ፡ ሹም፡ በስምዕ፡
+ወበአንበሳ፡ ወበመዓር፡ ወበቀለታ፡ ወበሕዳድ፡ አሕረምነ፡ ከመ፡ ኢይባኡ፡፡ ‘Dans le Ṣerāʿ, nous avons défendu d’y entrer aux chefs des pays et à leurs subordonnés, les vicaires et les porte-parole des chefs, pour la cire, le lion, le miel, pour l’aumône et le ḥedād’ Conti Rossini 1909, 40 l. 11–13 (ed.), Conti Rossini 1910, 47 l. 23–26 (tr.) (‘Je traduis qalatā «aumône», d’après l’amharique qallata «faire l’aumône à une personne tombée en misère par un accident imprévu, tel qu’un
+incendie, une incursion de bandits, ect.»’ Conti Rossini 1910, 48 n. 2)
+
+https://betamasaheft.eu/Dillmann/lemma/L750d407d6d84431caf981de66be91af6
+
 #### Ex. እዳ
 
 <http://betamasaheft.eu/Dillmann/lemma/L30864ad021594009b466f1e38f639316>
 
 Any omissions within the comment are indicated with three dots between square brackets [...].We don't indicate any omissions done either on the beginning or at the end of a comment. 
-#### Ex. አፅማኢ
-TraCES en ʾaḍmāʾi part. evil ‘malefico’ (‘La tradizione di Et {i.e. Ethiopic version} attesta pressoché unanime il termine ʾaḍmāʾi (ʾāmāḍi «iniquo», cfr. Dillmann 1865, 958, [...]); ʾaḍmāʾi (o ʾaṣmāʾi) è un participio della forma causativa; formalmente è possible una derivazione da ʾaṣmeʾa «assetare» (Dillmann 1865, 1272)
-
-<https://betamasaheft.eu/Dillmann/lemma/Le6d2ba375e184890bcf8529740a8b7a9>
 
 #### j) **Quotation and editorial remarks**
 To signal a quoted word or phrase use  ‘….’; for quotation within the quotation use “…”. 
