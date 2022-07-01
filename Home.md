@@ -30,7 +30,7 @@ TraCES en sabraddin n. pr. (personal name) e.g. Sabraddin, 11th sultan of the Wa
 
 #### b) **Other variants of the lemma**
 
-Write (within the entry) any variant of the lemma after the transliteration of the lemma; separate the variant by a comma, give the fidal version and transliteration. If there are variants which are not exemplified with a sentence, give the bibliographical information about their sources. For instence, in the following example, two variants are taken from Guidi’s Amharic dictionary. They are separated by a semi-colon.
+Write (within the entry) any variant of the lemma after the transliteration of the lemma; separate the variant by a comma, give the fidal version and transliteration. If there are variants which are not exemplified with a sentence, give the bibliographical information about their sources. For instance, in the following example, two variants are taken from Guidi’s Amharic dictionary; they are separated from the other variants by a semi-colon.
 
 #### Ex. ኅዱግ፡
 
