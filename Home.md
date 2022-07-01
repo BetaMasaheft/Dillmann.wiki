@@ -19,23 +19,25 @@ For transliterating words written in the Ethiopic script use the TraCES system.
 Start the transliteration of a lemma with a small-case letter (see the ex. below); for a personal name, if you give an example of a specific person bearing that name, transliterate it with the first letter capitalized (see the ex. below).
 #### Ex. ፈጠጋር
 
-TraCES en faṭagār n. pr. (place name) Marrassini 1993, 52:10 (ed.) Chron. Am. 7
+TraCES en faṭagār n. pr. (place name) Marrassini 1993, 52 l. 10 (ed.) Chron. Am. 7
 
 <http://betamasaheft.eu/Dillmann/lemma/Lad3dc79d474e4db2a5c5fd0fd9391783>
 #### Ex. ሰብረዲን
 
-TraCES en sabraddin n. pr. (personal name) e.g. Sabraddin, 11th sultan of the Walasmaʿ dynasty (cf. Marrassini 1993, 51 n.10), Marrassini 1993, 50:15 (ed.); 60:17 (ed.) Chron. Am. 4 Chron. Am. 30
+TraCES en sabraddin n. pr. (personal name) e.g. Sabraddin, 11th sultan of the Walasmaʿ dynasty (cf. Marrassini 1993, 51 n.10), Marrassini 1993, 50 l. 15 (ed.); 60 l. 17 (ed.) Chron. Am. 4 Chron. Am. 30
 
 <http://betamasaheft.eu/Dillmann/lemma/L8f3b3a5db6dd440499eb50fd0cedf052>
 
 #### b) **Other variants of the lemma**
 
-Write (within the entry) any variant of the lemma after the transliteration of the lemma; separate the variant by a comma, give the fidal version and transliteration.
-#### Ex. እንስት
+Write (within the entry) any variant of the lemma after the transliteration of the lemma; separate the variant by a comma, give the fidal version and transliteration. If there are variants which are not exemplified with a sentence, give the bibliographical information about their sources. For instence, in the following example, two variants are taken from Guidi’s Amharic dictionary. They are separated by a semi-colon.
 
-TraCES en ʾǝnsǝt, ህንሰት፡ hǝnsat subst. Ensete ventricosum, Ethiopian banana, false banana
+#### Ex. ኅዱግ፡
 
-<https://betamasaheft.eu/Dillmann/lemma/L25f8228a318a4aba9ecc78a5d0c6f588>
+TraCES en ḫǝdug, ሕዱግ፡ ḥǝdug; እዱግ፡ ǝdug, ዱግ፡ dug Guidi 1901, 688 subst. Pl. ኃደግት፡ ḫādagǝt 1) representative deputy (see also example sentences
+in 2))
+
+<https://betamasaheft.eu/Dillmann/lemma/Lc169798f4e8c4a9c854be95b36421d15>
 
 #### c) **PoS (Part of Speech)**
 
