@@ -189,7 +189,12 @@ Leslau
 <https://betamasaheft.eu/Dillmann/lemma/L8c88b3ecd0644a04b332a23d502e4eae>
 
 ####  f) **Example sentence** 
-First copy the Geez example and then the translation. The translation should be given within single quotation signs ‘>en>....>’. Provide references for the Geez original and the translation, see below. 
+First copy the Geez example and then the translation. The translation should be given within single quotation signs ‘>en>....>’. Provide references for the Geez original and the translation, see below. Example sentences from different sources should be recorded, if possible, in an chronological order. Each text used as a source of examples should be added to the list of texts arranged chronologically. 
+
+#### Ex. ቢትወደድ፡
+
+
+<https://betamasaheft.eu/Dillmann/lemma/Lbe39736b0aa049aa900f6c2a82ba92ba>
 
 #### g)  **Bibliography**
 
