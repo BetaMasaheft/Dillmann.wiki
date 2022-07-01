@@ -6,6 +6,13 @@
 Write a single **Lemma** without the two dots **፡** after it. 
 The two dots should be written after each single fidal word within the entry.
 In the case of a compound noun (not a proper name) or a collocation, the main entry is usually under the head noun. 
+If there are more variants of a given lexeme, conduct a standardization, i.e., write as a lemma the word that is considered as standard, most frequent, used currently in Amharic, used as headwords in other dictionaries. Avoid historical ortography.
+
+#### Ex. ጌታ፡
+
+TraCES en getā, ጔታ፡ gʷetā subst. Pl. ጌቶች፡ getočč 
+
+<https://betamasaheft.eu/Dillmann/lemma/Ldc8c69eda00b4756a7a533d684abcdd3>
 
 ### Source
 As **Source** always select “TraCES”. Then, specify English as the language of the entry. For translation of a lemma and any other fidal word provided within the entry use the language of the source material. For instance, if a quotation is taken from a French edition, you specify the language of the translation as French. 
@@ -38,6 +45,14 @@ TraCES en ḫǝdug, ሕዱግ፡ ḥǝdug; እዱግ፡ ǝdug, ዱግ፡ dug Gui
 in 2))
 
 <https://betamasaheft.eu/Dillmann/lemma/Lc169798f4e8c4a9c854be95b36421d15>
+
+Another example:
+
+#### Ex. ሌታቀን፡
+
+TraCES en letāqan, ሊታቅን፡ litāqǝn; ሌተቀን፡ letaqan, ሌተቀንዕ፡ letaqanǝʾ, ሌትቀን፡ letqan Abbadie 1881, 34; ሌታ፡ ቀን፡ letā qan Kane 1990, 1918b
+
+<https://betamasaheft.eu/Dillmann/lemma/L92f49fc85eb849d3babb6e400e865a70>
 
 You can also register variants given in the apparatus. In that case provide the bibliographical information (no need to specify that it is an edition) and the number of the note (n.) under which the variant occurs: 
 
