@@ -39,6 +39,14 @@ in 2))
 
 <https://betamasaheft.eu/Dillmann/lemma/Lc169798f4e8c4a9c854be95b36421d15>
 
+You can also register variants given in the apparatus. In that case provide the bibliographical information (no need to specify that it is an edition) and the number of the note (n.) under which the variant occurs: 
+
+#### Ex. ተኵስ
+
+TraCES en takʷs, ተኳሴ፡ takʷāse Conti Rossini 1909, 74 n. 12 
+
+<https://betamasaheft.eu/Dillmann/lemma/L8b696905cc3342dfa56b4c3a77f9c8e2>
+
 #### c) **PoS (Part of Speech)**
 
 Follow the abbreviations used in Dillmann (see “PoS” in the “Guidelines”): for example, for common noun use “subst.” (= “substantivum”) and for personal and place names “n. pr.” (= “nomen proprium”).
