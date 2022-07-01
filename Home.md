@@ -54,6 +54,7 @@ TraCES en letāqan, ሊታቅን፡ litāqǝn; ሌተቀን፡ letaqan, ሌተ�
 
 <https://betamasaheft.eu/Dillmann/lemma/L92f49fc85eb849d3babb6e400e865a70>
 
+Because we are trying to compile a lexicon based on historical principles, if possible list the variants from the oldest to the youngest one, just as you do with example sentences. 
 You can also register variants given in the apparatus. In that case provide the bibliographical information (no need to specify that it is an edition) and the number of the note (n.) under which the variant occurs: 
 
 #### Ex. ተኵስ
