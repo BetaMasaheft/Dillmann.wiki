@@ -110,13 +110,18 @@ TraCES en rǝśuʾ subst. , Pl. ርሡኣን፡ rǝśuʾān bejahrt, Greis ‘au
 <http://betamasaheft.eu/Dillmann/lemma/L807c7a0603ba4808b969b119f942987f>
 
 #### e) **Translation**
-The translation can be given in more than one language: e.g. an English translation and a translation as it occurs in the edition used. 
+The translation should be given first of all in English. Translations into other languages occur only if the English translation does not seem transparent enough, or there are any particular reasons for providing them. In that latter case, attribute the translation to the author/editor of the source material by putting it within ‘…’. The signs are placed outside the pointy brackets, e.g. ‘>it>bello>’. Remember to specify the language in which the translation is given in the source, according to the ISO 639-1 code for languages (see the Guidlines). In the example ‘>it>bello>’, "it" is the code for the Italian language. 
 
-The English translation should precede any other translations. Attribute the translation to the author/editor of the source material by putting it within ‘…’. The signs are placed outside the pointy brackets, e.g. ‘>it>bello>’. Remember to specify the language in which the translation is given in the source, according to the ISO 639-1 code for languages (see the Guidlines). In the example ‘>it>bello>’, "it" is the code for the Italian language. 
+If the quotation of the translation taken from a specific source contains a transliteration, leave the word(s) as it is transliterated in the source, and don't encode it. 
+You might first give a literal translation of the word in which case you write “lit.” and then simply give the meaning without encoding it in any way.
 
-If the quotation of the translation taken from a specific source contains a transliteration, leave the word(s) as it is transliterated in the source, and don't encode it.
+#### Ex. ቤት
+TraCES en Compounds በረከት፡ ቤት፡ barakat bet, ቤተ፡ በረከት፡ beta barakat lit. house of gifts, probably a room (a tent) where gifts given to the king were stored
+
+<https://betamasaheft.eu/Dillmann/lemma/L1e32e08f156f4486bc3949b3fca5eeb8>
 
 Latin names (encoded as such) of plants and animals should be mentioned first, before their common names.
+
 #### Ex. እንስት
 
 <https://betamasaheft.eu/Dillmann/lemma/L25f8228a318a4aba9ecc78a5d0c6f588>
