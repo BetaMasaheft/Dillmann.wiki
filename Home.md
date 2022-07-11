@@ -216,7 +216,7 @@ To specify whether a lemma (or a passage) is from the edited text or from the tr
 Abbreviation of the text with the sentence or chapter number etc., where the word occurs.
 
 #### i) **Comment**
-A **comment** referring to the lemma and provided by the original editor in a footnote of the source can be placed either after the relevant example sentence or at the end of all example sentences. If the comment refers specifically to the quoted sentence then write it immediately after it. If it concerns the meaning shared by all the example sentences, place it at the end. Make a signpost at the beginning, after the translation, of the form “(see also the comment below/above)”. Write the comment between parentheses (…) and within single quotation marks, ‘….’. Provide the neccessary bibliography. 
+A **comment** referring to the lemma and provided by the original editor in a footnote of the source can be placed either after the relevant example sentence or at the end of all example sentences. If the comment refers specifically to the quoted sentence then write it immediately after it (ex. እዳ). If it concerns the meaning shared by all the example sentences, place it at the end (ex. ቀለታ). Make a signpost at the beginning, after the translation, of the form “(see also the comment below/above)”. Write the comment between parentheses (…) and within single quotation marks, ‘….’. Provide the neccessary bibliography. 
 
 If a comment contains a transliterated word or phrase (often written in italics), encode it with the help of >gez!>, even if the transliteration system differes from the TraCES transliteration system. 
 
@@ -231,7 +231,7 @@ https://betamasaheft.eu/Dillmann/lemma/L750d407d6d84431caf981de66be91af6
 
 <http://betamasaheft.eu/Dillmann/lemma/L30864ad021594009b466f1e38f639316>
 
-Any omissions within the comment are indicated with three dots between square brackets [...].We don't indicate any omissions done either on the beginning or at the end of a comment. 
+Any omissions within the comment are indicated with three dots between curly brackets {...}.We don't indicate any omissions done either on the beginning or at the end of a comment. 
 
 #### j) **Quotation and editorial remarks**
 To signal a quoted word or phrase use  ‘….’; for quotation within the quotation use “…”. 
