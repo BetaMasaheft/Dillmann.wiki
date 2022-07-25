@@ -315,7 +315,7 @@ TraCES en gabra masqal n. pr. (personal name) e.g. Gabra  Masqal, regnal name of
 
 The components of a lemma should be cross-referenced. 
 
-Under the already existing lemma, add a new Source for TraCES and write there a cross reference to the new Lemma (represented by the whole compound word). Within the entry, after the transliteration of the lemma (not present in Dillmann), write “**part of n. pr. (personal name)**” and give the cross-reference by writing: “vid.” + New Lemma or “vid.” + e.g. New Lemma.
+Under the already existing lemma, add a new Source for TraCES and write there a cross reference to the new Lemma (represented by the whole compound word). Within the entry, after the transliteration of the lemma (not present in Dillmann), write “**part of n. pr. (personal name)**” and give the cross-reference by writing: “vid.” + New Lemma or “vid.” + e.g. New Lemma. It is treated as a new meaning marked with 1), 2) etc. and placed at the end of the entry after all the other meanings.
 
 #### Ex. ገብር
 
