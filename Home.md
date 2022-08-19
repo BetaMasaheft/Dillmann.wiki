@@ -23,10 +23,18 @@ The entry may contain, as a running text without any punctuation sign in-between
 #### a)  **Transliteration (transcription) of the lemma**
 
 For transliterating words written in the Ethiopic script use the TraCES system.
-Start the transliteration of a lemma with a small-case letter (see the ex. below); for a personal name, if you give an example of a specific person bearing that name, transliterate it with the first letter capitalized (see the ex. below).
+Start the transliteration of a lemma with a small-case letter.
+
 #### Ex. ፈጠጋር
 
 TraCES en faṭagār n. pr. (place name) Marrassini 1993, 52 l. 10 (ed.) Chron. Am. 7
+
+If there are more variants of transliteration/pronunciation write them down, specifying the source:
+
+#### Ex. ሥዩም
+<https://betamasaheft.eu/Dillmann/lemma/L153553e0e5e0448f9ba1221d2cf70045>
+
+For a personal name, if you give an example of a specific person bearing that name, transliterate it with the first letter capitalized (see the ex. below).
 
 <http://betamasaheft.eu/Dillmann/lemma/Lad3dc79d474e4db2a5c5fd0fd9391783>
 #### Ex. ሰብረዲን
