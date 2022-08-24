@@ -194,7 +194,7 @@ Translations copied from other dictionaries should be written at the end, after 
 -   First write the lemma in fidal and then transliterate it. Copy the translation(s) but without the single quotation marks that Leslau uses. Each English equivalent should be encoded separately, separated by a comma. 
 
 -   Leslau indicates sources that he uses. If it is possible provide the exact bibliographical information, withing parantheses) from Zotero. This is not possible when he writes "Lt." (literature). In that case write "Lt." anyway. He distinguishes between Kidanä Wäld Kǝflä and Kidanä Wäld Kǝflä*. In the second case put the asteriks after the bibl. note after a space: (bm:KidanaWK1955Dictionary *). The same goes for other authors marked with asterisk. 
-- With some words he provides only the info that it is a derivative of a certain another word, given by him in transliteration. In that case write "vid." and give the word first in fidal and tghan transliterated. 
+- With some words he provides only the info that it is a derivative of a certain other word, given by him in transliteration. In that case write "vid." and give the word first in fidal and than transliterated. 
 #### Ex. ሀያጲ
 Leslau
 ሀያጲ hayāp̣i (Grébaut 1952, 13) act. part. of vid. ሄጰ hep̣a Leslau 1987, 221b
