@@ -192,6 +192,7 @@ Translations copied from other dictionaries should be written at the end, after 
     &lt;L&lt;… &gt;L&gt;. The information will be displayed as “**L**) …. ”
     
 -   First write the lemma in fidal and then transliterate it. If Leslau first provides the radicals, encode them with the help of transliteration (see ex. ኄጠ). Copy the translation(s) but without the single quotation marks that Leslau uses. In case of verbs: if the subjunctive form is given, write it in parenthesis after the transliterated verb (see ex. ኄጠ). Each English equivalent should be encoded separately, separated by a comma. 
+- Leslau puts certain derivates within parenthesis. Copy a derivate below the source word without any parenthesis but keeping in the transliteration the hyphen that separates morphemes (see ex. ልማድ). 
 
 -   Leslau indicates sources that he uses. If it is possible provide the exact bibliographical information, withing parantheses) from Zotero. This is not possible when he writes "Lt." (literature). In that case write "Lt." anyway. He distinguishes between Kidanä Wäld Kǝflä and Kidanä Wäld Kǝflä*. In the second case put the asteriks after the bibl. note after a space: (bm:KidanaWK1955Dictionary *). The same goes for other authors marked with asterisk. 
 - With some words he provides only the info that it is a derivative of a certain other word, given by him in transliteration. In that case write "vid." and give the word first in fidal and than transliterated.
@@ -199,6 +200,11 @@ Translations copied from other dictionaries should be written at the end, after 
 #### Ex. ኄጠ
 Leslau
 ḫyṭ, ኄጠ ḫeṭa (yǝḫiṭ), (Grébaut 1952, 458) ኀየጠ፡ ḫayaṭa, (Tāyya, <i>ʾAlaqā</i> 1965–1966) ሄጠ፡ heṭa deceive, cheat, seduce, corrupt, entice, persuade, convince, flatter, urge (with words) Leslau 1987, 270b
+
+#### Ex. ልማድ 
+Leslau
+ልማድ፡ lǝmād custom, habit, usage
+ዘልማድ፡ za-lǝmād habitual, customary Leslau 1987, 315a
  
 #### Ex. ሀያጲ
 Leslau
