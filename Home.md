@@ -183,7 +183,14 @@ TraCES en nawe  n.  pr.  (place  name)   Niniveh, ﬁg. ‘ricettacolo di ingius
 
 <http://betamasaheft.eu/Dillmann/lemma/L05b137e95b124140aabfe695e4012582>
 
-Translations copied from other dictionaries should be written at the end, after all other information about the lemma. You may also use (;) to separate it from the main part. A translation taken from Leslau's “Comparative dictionary of Geʿez” is to be given as follows:
+Translations copied from other dictionaries should be written at the end, after all other information about the lemma. You may also use (;) to separate it from the main part. 
+
+#### **Grébaut's dictionary.**
+Copy the entry contained in “Supplément” (1952) in the following way:
+- Write the lemma in fidel (with two separting dots) and then transliterate it. Copy additional grammatical information given by Grébaut: verb class, e.g. I,1 and verbal forms in the imperfective and jussive, e.g. ይለብብ፡ , ይልብብ፡. Then comes the translation into French or Latin. 
+
+#### Ex. ለበበ 
+Grébaut ለበበ፡ labbaba I,1 ይለብብ፡, ይልብብ፡ «faire attention» ― ልብ፡ አደረገ፡ Ms. {DiLBNFabb217}, fol. 15r. Grébaut 1952, 34.
 
 #### **Leslau's dictionary.**
  Copy the translation given by Leslau's “Comparative dictionary of Geʿez” (1987) in the following way:
