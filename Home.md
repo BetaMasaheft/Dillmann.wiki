@@ -276,6 +276,8 @@ If you want to add your own remark within any quotation put it within braces {..
 #### k) **Editorial signs in the edition**
 If an editor uses the sign <...> to indicate an added text, you can only copy it in the example in the Ethiopic script, but neither in the translation nor in transliteration. It will interfere with signs used for encoding the information. Use instead parentheses (...).  
 
+Italicized words should be written in single quotation marks.  
+
 Square brackets, [], are used whenever an editor of the text adds or reconstructs a letter/word/passage. In the following example the editor, Conti Rossini, indicated the words added in the translation by italicizing them. 
 
 #### Ex. አውፋሪ
