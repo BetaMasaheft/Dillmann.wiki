@@ -191,6 +191,18 @@ Copy the entry contained in “Supplément” (1952) in the following way:
 
 #### Ex. ለበበ 
 Grébaut ለበበ፡ labbaba I,1 ይለብብ፡, ይልብብ፡ «faire attention» ― ልብ፡ አደረገ፡ Ms. {DiLBNFabb217}, fol. 15r. Grébaut 1952, 34.
+- Grébaut provides cooccuring forms for some participles. Make an entry for the first form (usually with the prefix a-) and give a cross reference to the second form (with the prefix m-), Ex. አልካዊ. Create an entry for the second form: provide the transliteration followed by ((vid.)) ‘the form’, Ex. መልከዊ. 
+
+#### Ex. አልካዊ
+Grébaut አልካዊ፡ ʾalkāwi, Pl. አልካውያን፡ ʾalkāwǝyān et መልከዊ፡ malkawi, Pl. መልከውያን፡ malkawǝyān (formes concurrentes) «affaiblissant (vue)» ―
+አፈዛዢ፡ Ms. {DiLBNFabb217}, fol. 16v. Grébaut 1952, 37
+Leslau
+አልካዊ ʾalkāwi, መልከዊ malkawi (Grébaut 1952, 37) that weakens the eyesight Leslau 1987, 313b
+Cross-references
+vid. also መልከዊ፡
+
+#### Ex. መልከዊ
+malkawi vid. አልካዊ፡
 
 #### **Leslau's dictionary.**
  Copy the translation given by Leslau's “Comparative dictionary of Geʿez” (1987) in the following way:
