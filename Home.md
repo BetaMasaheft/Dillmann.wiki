@@ -213,25 +213,31 @@ Leslau መለብው malabbǝw teacher; also part. of vid. አለበወ፡ ʾalab
 -   Write the translation at the end of TraCES entry (after Grébaut, before Etymology) between
     &lt;L&lt;… &gt;L&gt;. The information will be displayed as “**L**) …. ”
     
--   First write the lemma in fidal and then transliterate it. If Leslau first provides the radicals, encode them with the help of transliteration (see ex. ኄጠ). Copy the translation(s) but without the single quotation marks that Leslau uses. In case of verbs: if the subjunctive form is given, write it in parenthesis after the transliterated verb (see ex. ኄጠ). Each English equivalent should be encoded separately, separated by a comma. 
-
-- Leslau puts certain derivates within parenthesis. Copy a derivate below the source word without the parenthesis, but keep in the transliteration the hyphen that separates morphemes (see ex. ልማድ). 
-
--   Leslau indicates sources that he uses. If it is possible provide the exact bibliographical information, withing parantheses) from Zotero. This is not possible when he writes "Lt" (literature). In that case write "Lt" anyway. He distinguishes between Kidanä Wäld Kǝflä and Kidanä Wäld Kǝflä*. In the second case put the asteriks after the bibl. note after a space: (bm:KidanaWK1955Dictionary *). The same goes for other authors marked with asterisk. 
-- With some words he provides only the info that it is a derivative of a certain other word, given by him in transliteration. In that case write "vid." and give the word first in fidal and than transliterated.
+-   First write the lemma in fidal and then transliterate it. If Leslau first provides the radicals, encode them with the help of transliteration (see ex. ኄጠ). Copy the translation(s) but without the single quotation marks that Leslau uses. In case of verbs: if the subjunctive form is given, write it in parenthesis after the transliterated verb (see ex. ኄጠ). Each English equivalent should be encoded separately, separated by a comma.
 
 #### Ex. ኄጠ
 Leslau
 ḫyṭ, ኄጠ ḫeṭa (yǝḫiṭ), (Grébaut 1952, 458) ኀየጠ፡ ḫayaṭa, (Tāyya, <i>ʾAlaqā</i> 1965–1966) ሄጠ፡ heṭa deceive, cheat, seduce, corrupt, entice, persuade, convince, flatter, urge (with words) Leslau 1987, 270b
 
+#### Ex. ሀያጲ
+Leslau
+ሀያጲ hayāp̣i (Grébaut 1952, 13) act. part. of vid. ሄጰ hep̣a Leslau 1987, 221b
+
+- Leslau indicates two alternative forms using parenthesis: ḫallayo(t). Copy the entry exactly as he does, the entry in fidäl contains also the parenthesis: ኀለዮ(ት).
+
+#### Ex. ኀለዮት
+ኀለዮት TraCES en ḫallayot, ኀለዮ ḫallayo
+Leslau ኀለዮ(ት) ḫallayo(t) opinion, intellect, mind, meditation Leslau 1987, 262a
+
+- Leslau puts certain derivates within parenthesis. Copy a derivate below the source word without the parenthesis, but keep in the transliteration the hyphen that separates morphemes (see ex. ልማድ). 
+
 #### Ex. ልማድ 
 Leslau
 ልማድ፡ lǝmād custom, habit, usage
 ዘልማድ፡ za-lǝmād habitual, customary Leslau 1987, 315a
- 
-#### Ex. ሀያጲ
-Leslau
-ሀያጲ hayāp̣i (Grébaut 1952, 13) act. part. of vid. ሄጰ hep̣a Leslau 1987, 221b
+
+-   Leslau indicates sources that he uses. If it is possible provide the exact bibliographical information, withing parantheses) from Zotero. This is not possible when he writes "Lt" (literature). In that case write "Lt" anyway. He distinguishes between Kidanä Wäld Kǝflä and Kidanä Wäld Kǝflä*. In the second case put the asteriks after the bibl. note after a space: (bm:KidanaWK1955Dictionary *). The same goes for other authors marked with asterisk. 
+- With some words he provides only the info that it is a derivative of a certain other word, given by him in transliteration. In that case write "vid." and give the word first in fidal and than transliterated.
 
 -   In the Bibliography (tag from Zotero Library) provide a page number and a column (a, b):
    [Leslau 1987, 471**a**](https://www.zotero.org/groups/ethiostudies/items/tag/bm:leslau1987dic).
