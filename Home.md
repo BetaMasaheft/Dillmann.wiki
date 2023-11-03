@@ -357,8 +357,8 @@ E) Amharic በረሃ barahā wilderness, wild region Kane 1990, 8756b; Tigrinya 
 If you need to give a reference to a Biblical text from the Old Testament use the numeration of chapters and verses as in Dillmann's edition. Link: https://www.tau.ac.il/~hacohen/Biblia.html
 
 ## **I.2.** **Compounds and collocations**:
-As a rule, the main entry is placed under the head noun with a cross-reference to the dependent word (and vice versa). If needed, create a new entry for the head nound and the dependent word. Leslau is not always inconsistent in recording compounds: sometimes there are placed under the head, sometimes under the dependet. You register them consistently under the head noun.
-In the case of verbal + noun collocations, register them under the noun and cross refer it under the verb. If you find it reasonable, you may place such a collocation under both the noun and the verb.
+As a rule, the main entry is placed under the head noun with a cross-reference to the dependent word (and vice versa). If needed, create a new entry for the head nound and the dependent word. Leslau is not always inconsistent in recording compounds: sometimes there are placed under the head, sometimes under the dependent. You register them consistently under the head noun.
+In the case of verbal + noun collocations, register them under the noun and cross refer them under the verb. If you find it reasonable, you may place such a collocation under both the noun and the verb.
 
 #### Ex. በልዐ፡ መሐላ
 <https://betamasaheft.eu/Dillmann/lemma/L4b0802a6e48f4dc79ee8e6d6b3031cb4>
