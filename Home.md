@@ -335,7 +335,8 @@ TraCES en a) ሊቀ፡ ምኔት liqa mǝnet subst. (title) ሊቀ፡ ምኔት�
 for ሕማመ፡ ደዌ፡ vid. ሕማም፡ (TraCES)
 
 <https://betamasaheft.eu/Dillmann/lemma/Lbc0690a3a14c496bbdc927d6130425e6>
-- In the entries coming from Les
+
+- In the entries coming from Leslau, if you want to cross reference to dependents, after the entry write comma, then ((vid.)) the word and then, after a comma follows the bibliographic nore referring to Leslau, see entry ታቦት.   
 
 For cross-referencing of proper names see below.
 
