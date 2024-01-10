@@ -223,10 +223,10 @@ Leslau
 Leslau
 ሀያጲ hayāp̣i (Grébaut 1952, 13) act. part. of vid. ሄጰ hep̣a Leslau 1987, 221b
 
-- Leslau indicates two alternative forms using parenthesis: ḫallayo(t). Copy the entry exactly as he does, the entry in fidäl contains also the parenthesis: ኀለዮ(ት).
+- Leslau indicates two alternative forms using parenthesis: ḫallayo(t). Copy the entry exactly as he does, the entry in fidäl contains also the parenthesis: ኀለዮ(ት). But in the main entry put the basic form ending with -o. In the entry, mention the second form with -t in the string for variants
 
-#### Ex. ኀለዮት
-ኀለዮት TraCES en ḫallayot, ኀለዮ ḫallayo
+#### Ex. ኀለዮ
+TraCES en ḫallayo, ኀለዮት ḫallayot
 Leslau ኀለዮ(ት) ḫallayo(t) opinion, intellect, mind, meditation Leslau 1987, 262a
 
 - Leslau puts certain derivates within parenthesis. Copy a derivate below the source word without the parenthesis, but keep in the transliteration the hyphen that separates morphemes (see ex. ልማድ). 
