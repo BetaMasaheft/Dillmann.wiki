@@ -323,6 +323,7 @@ TraCES en č̣ān subst. ‘measure of grain equivalent to 30 qunna-measures in 
 In a string of cross-references each of them is separated by means of a bullet point ●. The first cross-reference in a string is always that which referes to another variant, such as here:Cross-references ● vid. also ሐፄ፡ ● for ቀሰ፡ ሐፀይ፡ vid. ቀስ፡
 
 - Cross-referencing from the head of a compound word or collocation to its dependent component. Give a comma at the end of the entry followed by “**vid.**” + **lemma in fidal** 
+
 #### Ex. ሊቀ፡ ምኔት
 TraCES en a) ሊቀ፡ ምኔት liqa mǝnet subst. (title) ሊቀ፡ ምኔት፡ ደብረ፡ ሊባኖስ፡ እሞን፡ ለምኔታተ፡ ኢትዮጵያ፡ ‘the chief of the monastery of Däbrä Libanos — mother of the monastries of Ethiopia’ Solomon Gebreyes 2019, 59 § 109 (ed.), Solomon Gebreyes 2019, 34 § 109 (tr.), vid. ምኔት፡
 
@@ -334,6 +335,7 @@ TraCES en a) ሊቀ፡ ምኔት liqa mǝnet subst. (title) ሊቀ፡ ምኔት�
 for ሕማመ፡ ደዌ፡ vid. ሕማም፡ (TraCES)
 
 <https://betamasaheft.eu/Dillmann/lemma/Lbc0690a3a14c496bbdc927d6130425e6>
+- In the entries coming from Les
 
 For cross-referencing of proper names see below.
 
