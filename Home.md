@@ -207,6 +207,11 @@ malkawi vid. አልካዊ፡
 #### Ex. መለብው
 Leslau መለብው malabbǝw teacher; also part. of vid. አለበወ፡ ʾalabbawa Leslau 1987, 306b Cross-references vid. also አለባዊ፡
 
+- For quadriliteral verbs there is no special encoding (^...^ does not work in this case). While copying the siglum from Grébaut write ‘quadrl. I’ between commas. 
+
+#### Ex. መሥረተ
+Grébaut መስረተ፡ masrata, quadrl. I, ይመሰርት፡, ይመስርት፡ «poser les fondements, creuser les fondements» ― በገረ፡, መሰረተ፡ Ms. {DiLBNFabb217}, fol. 38r. Grébaut 1952, 89.
+
 #### **Leslau's dictionary.**
  Copy the translation given by Leslau's “Comparative dictionary of Geʿez” (1987) in the following way:
 
@@ -291,7 +296,6 @@ Any omissions within the comment are indicated with three dots between curly bra
 To signal a quoted word or phrase use  ‘….’; for quotation within the quotation use “…”. 
 
 If you want to add your own remark within any quotation put it within braces {...}. For instance, in the following quotation the editor used three dots in the translation, which were replaced by {...}: ወስምዕዎ፡ ለዝንቱ፡ ረሐብ፡ ወለይንቱ፡ ፍስሓ፡ ወለዝንቱ፡ ተስፋ፡ በተፀምዶ፡ ኅሊና፡ ‘Ascoltate questo {raḥab} e questa gioia e questa speranza con mente sottomessait’ 
-
 
 
 #### k) **Editorial signs in the edition**
