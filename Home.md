@@ -241,7 +241,10 @@ Leslau
 ልማድ፡ lǝmād custom, habit, usage
 ዘልማድ፡ za-lǝmād habitual, customary Leslau 1987, 315a
 
--   Leslau indicates sources that he uses. If it is possible provide the exact bibliographical information, withing parantheses) from Zotero. This is not possible when he writes "Lt" (literature). In that case write "Lt" anyway. He distinguishes between Kidanä Wäld Kǝflä and Kidanä Wäld Kǝflä*. In the second case put the asteriks after the bibl. note after a space: (bm:KidanaWK1955Dictionary *). The same goes for other authors marked with asterisk. 
+-   Leslau indicates sources that he uses. If it is possible provide the exact bibliographical information, withing parantheses) from Zotero. This is not possible when he writes "Lt" (literature). In that case write "Lt" anyway. He distinguishes between Kidanä Wäld Kǝflä and Kidanä Wäld Kǝflä*. In the second case put the asteriks after the bibl. note after a space: (bm:KidanaWK1955Dictionary *). The same goes for other authors marked with asterisk.
+
+- Leslau puts a plus-sign in the bibliohraphical info concerning the additions in Alaqā Tāyya’s books. In that case, write [page, 6–14 Add.]bm:AlaqaTayya1965MSawasew.
+
 - With some words he provides only the info that it is a derivative of a certain other word, given by him in transliteration. In that case write "vid." and give the word first in fidal and than transliterated.
 
 -   In the Bibliography (tag from Zotero Library) provide a page number and a column (a, b):
